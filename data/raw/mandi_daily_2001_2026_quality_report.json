@@ -1,0 +1,18 @@
+{
+  "source_id": "kaggle_mandi_daily_2001_2026",
+  "checked_at_utc": "2026-11-08T18:49:00+00:00",
+  "report_counts": {
+    "rows": 75984017,
+    "files": 26,
+    "bytes": 671862637,
+    "estimated_tokens": 7521151282,
+    "token_note": "estimated = rows x avg jsonl-token density from 300-row sample; full conversion deferred (parquet/CSV is training-format of record)"
+  },
+  "checks": {
+    "files_positive": true,
+    "rows_positive": true,
+    "tokens_positive": true,
+    "no_leftovers": true
+  },
+  "all_passed": true
+}

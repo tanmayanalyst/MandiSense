@@ -1,0 +1,163 @@
+{
+  "source_id": "kaggle_mandi_daily_2001_2026",
+  "source_name": "khandelwalmanas/daily-commodity-prices-india",
+  "stated_source": "Kaggle mirror of data.gov.in Agmarknet daily market prices (GODL-India)",
+  "stated_url": "https://www.kaggle.com/datasets/khandelwalmanas/daily-commodity-prices-india",
+  "owner": "Government of India / Agmarknet",
+  "license": "GODL-India 1.0 (NDSAP)",
+  "attribution": "Agmarknet daily market prices via data.gov.in (GODL-India); Kaggle mirror khandelwalmanas/daily-commodity-prices-india, retrieved 2026-11-08.",
+  "fetched_at_utc": "2026-11-08",
+  "built_at_utc": "2026-11-08T18:48:42+00:00",
+  "collector": {
+    "script": "tools/scrape_kaggle_agri.py",
+    "python_version": "3.14.4"
+  },
+  "counts": {
+    "rows": 75984017,
+    "files": 26,
+    "bytes": {
+      "parquet_files": 671862637,
+      "note": "redundant csv/ duplicate deleted 2026-11-09 (parquet is the canonical copy)"
+    },
+    "estimated_tokens": 7521151282,
+    "token_note": "estimated = rows x avg jsonl-token density from 300-row sample; full conversion deferred (parquet/CSV is training-format of record)"
+  },
+  "outputs": [
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/kagglehandle.txt",
+      "bytes": 45,
+      "sha256": "c9911372a62e65ae085646ff5b8dc4f1c4ce909dc23f840651e9f9edad4e4f29"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2001.parquet",
+      "bytes": 111232,
+      "sha256": "cbbf88558bd9978f166a7216270c6cfde07c06ee7feda83e11982d0624d10883"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2002.parquet",
+      "bytes": 2174489,
+      "sha256": "ccc6b76452b0097c5873f0964ae0de1232dcb978a6a472e3cf292ee03fe75fae"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2003.parquet",
+      "bytes": 6134241,
+      "sha256": "0cf47e2aa7883a56e6c24c25924ee8e451fa56a6388ade6cebb5b0031f50f8b6"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2004.parquet",
+      "bytes": 6256886,
+      "sha256": "974b63c3889ab2c698fba518c09be20aed39e81560042e72b748da990a30e5bb"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2005.parquet",
+      "bytes": 9438906,
+      "sha256": "b287db9d3bbd0c88f817f87a67a63a6d8f8a1f466bbeac715fe3909f62d321ab"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2006.parquet",
+      "bytes": 16668090,
+      "sha256": "e89f1f2697f903862b1e44ddd7dfa04c18230fd914397fa68bb3d819252cb6bd"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2007.parquet",
+      "bytes": 19292664,
+      "sha256": "bfad1c8ffbffbad7b3ee0918e2813f62f5c4345827975bdf3a3832263b48245f"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2008.parquet",
+      "bytes": 20949240,
+      "sha256": "57a1d72aefee669e84d11fdb990c5d8af4ba2482b743dbe220b1d03e6800a62b"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2009.parquet",
+      "bytes": 21096221,
+      "sha256": "103f2623ba92e1073a540dc82bfbcff60ac8315bf44c5640b4751d7b8d3e140e"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2010.parquet",
+      "bytes": 22869128,
+      "sha256": "47dd30ad2a61901350a3821f8da854bf04a1b5c3f62efce7b18c55b4d1fa2a41"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2011.parquet",
+      "bytes": 24678960,
+      "sha256": "5fa5bd073a35e4dcba0cad5e4dd97241cbff431f56038fa75ec312d5ee4738d4"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2012.parquet",
+      "bytes": 27216436,
+      "sha256": "b38ce6a3fe0039d9e259da1748983ac8662cff3c9822d8cec1cd4d1bfd580bb0"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2013.parquet",
+      "bytes": 27890039,
+      "sha256": "c7d11474fa870daf8e1256ec40cbf28535cc93941fceac4a63d9b16119f6c233"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2014.parquet",
+      "bytes": 28117758,
+      "sha256": "9cc5ee92189303bd270fce5f8e0a7797f2187c3234c2ef42794d24d2186250a0"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2015.parquet",
+      "bytes": 32449613,
+      "sha256": "376d32df9c2258e810149c154be4da4ec10a61b5d6333943b869e3301e709524"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2016.parquet",
+      "bytes": 32009859,
+      "sha256": "553ee6cdebfb21c552891cffd5e698c1cec9a5129739ead24cd76c2ff2bcc720"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2017.parquet",
+      "bytes": 36124670,
+      "sha256": "8d45fd5058fd9e97b02faeef3a4e557aed33d2b79365ae8e45e86987c5a80b7d"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2018.parquet",
+      "bytes": 37942243,
+      "sha256": "1798cc66756145ab2abf8b46fc708237abb22a8b0ff2a2e20b1efa9c1601b338"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2019.parquet",
+      "bytes": 38248817,
+      "sha256": "3088e6f8f14a53188b2a31c176e634692f2f7bb2f8225e9f6c1b90cab013e46f"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2020.parquet",
+      "bytes": 31005367,
+      "sha256": "6b8621a84d4dc1c28351df9144c1a446556c0491b122c0c8a2067f80c8609332"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2021.parquet",
+      "bytes": 33252468,
+      "sha256": "2f471ceaca3c6b2d0ae77cea46b6697be91cad28fab79a6b529521f57689d74e"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2022.parquet",
+      "bytes": 39466646,
+      "sha256": "f9c14732c462349fa66efd5f5c9ec16b084a31cc75af15c0b27d97c3d2144984"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2023.parquet",
+      "bytes": 38856693,
+      "sha256": "cd273530a70b948974ba2d2afbe149d07f71e3f4aa7bc2189edd3477feaa0fce"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2024.parquet",
+      "bytes": 46578485,
+      "sha256": "199863fd6e9c4e4838a453d20b75c0143516a23adb5749fd7d97ef57ae7d067d"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2025.parquet",
+      "bytes": 65758648,
+      "sha256": "6a5f576d9ffad08bfee6f541bcde6c8d6f7f0df366b124a223bcf49abed37374"
+    },
+    {
+      "file": "data/ujwal/kaggle_open_agri/mandi_daily_2001_2026/parquet/2026.parquet",
+      "bytes": 7274838,
+      "sha256": "f02fa42ce358a35669c9d5786c15c04aa3665dba3ae762448ee18d26bbceb35a"
+    }
+  ],
+  "notes": "csv/ duplicate removed; parquet per-year files retained (GODL-India)"
+}
