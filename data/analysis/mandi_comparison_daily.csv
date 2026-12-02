@@ -1,0 +1,1128 @@
+commodity,date,n_mandis,best_mandi,worst_mandi,best_modal,worst_modal,spread_rs,spread_pct
+Garlic,2025-01-01,5,Ratlam,Bhopal,19600.0,5000.0,14600.0,292.0
+Garlic,2025-01-02,5,Ratlam,Indore,18900.0,10000.0,8900.0,89.0
+Garlic,2025-01-03,5,Ratlam,Ujjain,17900.0,10000.0,7900.0,79.0
+Garlic,2025-01-04,5,Mandsaur,Indore,16000.0,10000.0,6000.0,60.0
+Garlic,2025-01-06,5,Mandsaur,Indore,16000.0,10000.0,6000.0,60.0
+Garlic,2025-01-07,5,Mandsaur,Indore,28000.0,10000.0,18000.0,180.0
+Garlic,2025-01-08,5,Mandsaur,Indore,20300.0,7000.0,13300.0,190.0
+Garlic,2025-01-10,5,Ujjain,Indore,15000.0,12000.0,3000.0,25.0
+Garlic,2025-01-13,5,Bhopal,Indore,12000.0,2000.0,10000.0,500.0
+Garlic,2025-01-15,5,Mandsaur,Ujjain,15000.0,9000.0,6000.0,66.7
+Garlic,2025-01-16,5,Ratlam,Ujjain,12800.0,7000.0,5800.0,82.9
+Garlic,2025-01-17,5,Ratlam,Mandsaur,16000.0,8000.0,8000.0,100.0
+Garlic,2025-01-18,5,Ratlam,Ujjain,12000.0,6300.0,5700.0,90.5
+Garlic,2025-01-20,5,Ratlam,Bhopal,14100.0,10000.0,4100.0,41.0
+Garlic,2025-01-21,5,Mandsaur,Ujjain,20001.0,8000.0,12001.0,150.0
+Garlic,2025-01-22,5,Ratlam,Indore,13700.0,4000.0,9700.0,242.5
+Garlic,2025-01-23,4,Ratlam,Indore,17200.0,5000.0,12200.0,244.0
+Garlic,2025-01-24,4,Bhopal,Indore,10000.0,2000.0,8000.0,400.0
+Garlic,2025-01-27,5,Ratlam,Ujjain,7400.0,500.0,6900.0,1380.0
+Garlic,2025-01-28,5,Ujjain,Indore,7000.0,1500.0,5500.0,366.7
+Garlic,2025-01-29,4,Bhopal,Indore,6000.0,1500.0,4500.0,300.0
+Garlic,2025-01-30,5,Ujjain,Indore,12301.0,4500.0,7801.0,173.4
+Garlic,2025-01-31,5,Bhopal,Indore,6000.0,800.0,5200.0,650.0
+Garlic,2025-02-01,4,Ratlam,Bhopal,6100.0,3000.0,3100.0,103.3
+Garlic,2025-02-04,5,Mandsaur,Bhopal,8000.0,4000.0,4000.0,100.0
+Garlic,2025-02-05,5,Ratlam,Bhopal,9401.0,5000.0,4401.0,88.0
+Garlic,2025-02-06,5,Mandsaur,Bhopal,9000.0,5000.0,4000.0,80.0
+Garlic,2025-02-07,5,Mandsaur,Bhopal,8500.0,1600.0,6900.0,431.3
+Garlic,2025-02-10,5,Mandsaur,Ujjain,8000.0,1500.0,6500.0,433.3
+Garlic,2025-02-11,5,Mandsaur,Ujjain,8400.0,3500.0,4900.0,140.0
+Garlic,2025-02-13,4,Ratlam,Ujjain,8000.0,2000.0,6000.0,300.0
+Garlic,2025-02-14,4,Ratlam,Indore,6451.0,4000.0,2451.0,61.3
+Garlic,2025-02-15,5,Bhopal,Indore,5800.0,1500.0,4300.0,286.7
+Garlic,2025-02-17,5,Mandsaur,Ujjain,5800.0,3000.0,2800.0,93.3
+Garlic,2025-02-18,5,Bhopal,Ujjain,5000.0,2000.0,3000.0,150.0
+Garlic,2025-02-19,5,Ujjain,Ratlam,5301.0,3000.0,2301.0,76.7
+Garlic,2025-02-20,5,Mandsaur,Ujjain,4200.0,2000.0,2200.0,110.0
+Garlic,2025-02-21,5,Mandsaur,Indore,5300.0,1500.0,3800.0,253.3
+Garlic,2025-02-24,5,Mandsaur,Ujjain,5000.0,3300.0,1700.0,51.5
+Garlic,2025-02-25,5,Indore,Bhopal,4500.0,2850.0,1650.0,57.9
+Garlic,2025-02-27,4,Bhopal,Ratlam,5000.0,4500.0,500.0,11.1
+Garlic,2025-02-28,5,Mandsaur,Ujjain,5000.0,1500.0,3500.0,233.3
+Garlic,2025-03-01,5,Bhopal,Mandsaur,6000.0,4000.0,2000.0,50.0
+Garlic,2025-03-03,5,Bhopal,Ujjain,6450.0,2500.0,3950.0,158.0
+Garlic,2025-03-04,5,Ujjain,Bhopal,6400.0,4000.0,2400.0,60.0
+Garlic,2025-03-05,5,Bhopal,Ratlam,6000.0,3900.0,2100.0,53.8
+Garlic,2025-03-06,5,Bhopal,Ratlam,5700.0,2200.0,3500.0,159.1
+Garlic,2025-03-07,5,Mandsaur,Indore,5000.0,3000.0,2000.0,66.7
+Garlic,2025-03-10,5,Bhopal,Ujjain,4500.0,2000.0,2500.0,125.0
+Garlic,2025-03-11,5,Bhopal,Ujjain,4000.0,1500.0,2500.0,166.7
+Garlic,2025-03-12,5,Mandsaur,Indore,4000.0,1500.0,2500.0,166.7
+Garlic,2025-03-13,4,Indore,Ujjain,5000.0,3000.0,2000.0,66.7
+Garlic,2025-03-15,4,Bhopal,Ujjain,5300.0,2000.0,3300.0,165.0
+Garlic,2025-03-17,5,Bhopal,Indore,5200.0,1500.0,3700.0,246.7
+Garlic,2025-03-18,5,Mandsaur,Indore,4000.0,1500.0,2500.0,166.7
+Garlic,2025-03-20,5,Mandsaur,Ujjain,4600.0,2000.0,2600.0,130.0
+Garlic,2025-03-21,5,Bhopal,Indore,6300.0,3000.0,3300.0,110.0
+Garlic,2025-03-24,5,Mandsaur,Indore,4400.0,2000.0,2400.0,120.0
+Garlic,2025-03-25,5,Mandsaur,Indore,3300.0,2000.0,1300.0,65.0
+Garlic,2025-03-26,5,Ujjain,Ratlam,4500.0,2400.0,2100.0,87.5
+Garlic,2025-03-27,5,Mandsaur,Ujjain,3600.0,2000.0,1600.0,80.0
+Garlic,2025-04-02,5,Mandsaur,Ujjain,4200.0,2000.0,2200.0,110.0
+Garlic,2025-04-03,5,Bhopal,Ujjain,2800.0,1000.0,1800.0,180.0
+Garlic,2025-04-04,5,Ratlam,Ujjain,3450.0,1500.0,1950.0,130.0
+Garlic,2025-04-07,5,Ratlam,Ujjain,2800.0,2000.0,800.0,40.0
+Garlic,2025-04-08,5,Ratlam,Indore,5001.0,1500.0,3501.0,233.4
+Garlic,2025-04-09,5,Ratlam,Indore,3000.0,1500.0,1500.0,100.0
+Garlic,2025-04-11,5,Mandsaur,Ujjain,3200.0,1500.0,1700.0,113.3
+Garlic,2025-04-15,5,Bhopal,Ujjain,6200.0,2000.0,4200.0,210.0
+Garlic,2025-04-16,5,Mandsaur,Ujjain,3000.0,2000.0,1000.0,50.0
+Garlic,2025-04-17,5,Mandsaur,Ratlam,4000.0,2200.0,1800.0,81.8
+Garlic,2025-04-19,5,Ratlam,Indore,7000.0,2000.0,5000.0,250.0
+Garlic,2025-04-21,5,Mandsaur,Indore,3000.0,2100.0,900.0,42.9
+Garlic,2025-04-22,5,Ratlam,Indore,4000.0,2300.0,1700.0,73.9
+Garlic,2025-04-23,5,Ratlam,Ujjain,8001.0,2000.0,6001.0,300.1
+Garlic,2025-04-24,5,Mandsaur,Ujjain,3000.0,1500.0,1500.0,100.0
+Garlic,2025-04-25,4,Bhopal,Ujjain,3000.0,2000.0,1000.0,50.0
+Garlic,2025-04-28,5,Ratlam,Indore,4300.0,2000.0,2300.0,115.0
+Garlic,2025-04-29,5,Mandsaur,Ratlam,4000.0,2000.0,2000.0,100.0
+Garlic,2025-05-02,5,Mandsaur,Ujjain,4211.0,2200.0,2011.0,91.4
+Garlic,2025-05-03,5,Mandsaur,Ratlam,3200.0,1910.0,1290.0,67.5
+Garlic,2025-05-05,5,Ratlam,Ujjain,4001.0,1500.0,2501.0,166.7
+Garlic,2025-05-06,5,Ratlam,Indore,5000.0,2200.0,2800.0,127.3
+Garlic,2025-05-07,5,Bhopal,Ujjain,6000.0,2000.0,4000.0,200.0
+Garlic,2025-05-08,5,Mandsaur,Ujjain,4000.0,1500.0,2500.0,166.7
+Garlic,2025-05-09,5,Mandsaur,Ujjain,8000.0,2000.0,6000.0,300.0
+Garlic,2025-05-13,5,Ratlam,Indore,6201.0,2500.0,3701.0,148.0
+Garlic,2025-05-14,5,Ratlam,Indore,4000.0,2700.0,1300.0,48.1
+Garlic,2025-05-15,5,Ratlam,Indore,4800.0,2500.0,2300.0,92.0
+Garlic,2025-05-16,5,Ratlam,Ujjain,4301.0,2000.0,2301.0,115.1
+Garlic,2025-05-17,5,Mandsaur,Bhopal,3800.0,1900.0,1900.0,100.0
+Garlic,2025-05-19,5,Ratlam,Ujjain,4900.0,3000.0,1900.0,63.3
+Garlic,2025-05-20,5,Ratlam,Ujjain,7700.0,2600.0,5100.0,196.2
+Garlic,2025-05-21,5,Ujjain,Indore,4000.0,2500.0,1500.0,60.0
+Garlic,2025-05-22,5,Ratlam,Ujjain,6600.0,3000.0,3600.0,120.0
+Garlic,2025-05-23,5,Ratlam,Indore,4500.0,2500.0,2000.0,80.0
+Garlic,2025-05-26,4,Bhopal,Indore,3500.0,2500.0,1000.0,40.0
+Garlic,2025-05-27,5,Indore,Ujjain,6300.0,2400.0,3900.0,162.5
+Garlic,2025-05-28,5,Ratlam,Ujjain,6000.0,3000.0,3000.0,100.0
+Garlic,2025-05-30,5,Bhopal,Indore,6000.0,2500.0,3500.0,140.0
+Garlic,2025-05-31,5,Ratlam,Indore,11001.0,2500.0,8501.0,340.0
+Garlic,2025-06-02,5,Mandsaur,Ujjain,4800.0,1500.0,3300.0,220.0
+Garlic,2025-06-03,5,Ratlam,Ujjain,5500.0,2000.0,3500.0,175.0
+Garlic,2025-06-05,4,Mandsaur,Ujjain,3700.0,1800.0,1900.0,105.6
+Garlic,2025-06-06,5,Bhopal,Indore,4000.0,2400.0,1600.0,66.7
+Garlic,2025-06-09,4,Ratlam,Ujjain,3910.0,3000.0,910.0,30.3
+Garlic,2025-06-10,5,Ratlam,Ujjain,3700.0,2000.0,1700.0,85.0
+Garlic,2025-06-11,5,Indore,Ujjain,5500.0,3000.0,2500.0,83.3
+Garlic,2025-06-12,5,Ujjain,Indore,4000.0,3000.0,1000.0,33.3
+Garlic,2025-06-13,5,Bhopal,Ujjain,5350.0,3000.0,2350.0,78.3
+Garlic,2025-06-16,5,Indore,Ujjain,5500.0,2000.0,3500.0,175.0
+Garlic,2025-06-17,5,Indore,Ujjain,6300.0,3000.0,3300.0,110.0
+Garlic,2025-06-18,5,Bhopal,Ujjain,5000.0,2000.0,3000.0,150.0
+Garlic,2025-06-19,5,Ratlam,Ujjain,3800.0,2000.0,1800.0,90.0
+Garlic,2025-06-20,5,Indore,Bhopal,4000.0,2500.0,1500.0,60.0
+Garlic,2025-06-21,5,Ratlam,Ujjain,5000.0,2600.0,2400.0,92.3
+Garlic,2025-06-23,5,Ratlam,Bhopal,4300.0,2500.0,1800.0,72.0
+Garlic,2025-06-24,5,Bhopal,Ujjain,5600.0,2700.0,2900.0,107.4
+Garlic,2025-06-25,4,Bhopal,Mandsaur,6200.0,2800.0,3400.0,121.4
+Garlic,2025-06-26,5,Bhopal,Ujjain,5300.0,3000.0,2300.0,76.7
+Garlic,2025-06-27,5,Mandsaur,Ujjain,6701.0,1400.0,5301.0,378.6
+Garlic,2025-06-30,5,Ratlam,Indore,4000.0,2500.0,1500.0,60.0
+Garlic,2025-07-01,5,Ratlam,Ujjain,5000.0,2000.0,3000.0,150.0
+Garlic,2025-07-02,5,Ratlam,Mandsaur,6901.0,2000.0,4901.0,245.0
+Garlic,2025-07-03,5,Ratlam,Mandsaur,3400.0,2000.0,1400.0,70.0
+Garlic,2025-07-04,5,Bhopal,Ujjain,6400.0,2000.0,4400.0,220.0
+Garlic,2025-07-05,5,Bhopal,Ujjain,6200.0,2100.0,4100.0,195.2
+Garlic,2025-07-08,5,Indore,Ujjain,3000.0,2000.0,1000.0,50.0
+Garlic,2025-07-09,5,Mandsaur,Bhopal,3300.0,1500.0,1800.0,120.0
+Garlic,2025-07-11,5,Mandsaur,Indore,2800.0,1500.0,1300.0,86.7
+Garlic,2025-07-14,5,Bhopal,Mandsaur,4100.0,2000.0,2100.0,105.0
+Garlic,2025-07-15,5,Mandsaur,Bhopal,2611.0,2000.0,611.0,30.6
+Garlic,2025-07-16,5,Mandsaur,Ujjain,3300.0,2200.0,1100.0,50.0
+Garlic,2025-07-17,5,Ratlam,Indore,2300.0,1500.0,800.0,53.3
+Garlic,2025-07-18,5,Mandsaur,Indore,5600.0,1500.0,4100.0,273.3
+Garlic,2025-07-19,4,Indore,Bhopal,2500.0,1500.0,1000.0,66.7
+Garlic,2025-07-21,5,Indore,Ujjain,4500.0,1600.0,2900.0,181.3
+Garlic,2025-07-22,5,Indore,Ujjain,3000.0,1000.0,2000.0,200.0
+Garlic,2025-07-23,5,Bhopal,Ujjain,4500.0,2000.0,2500.0,125.0
+Garlic,2025-07-25,5,Ujjain,Bhopal,6780.0,2300.0,4480.0,194.8
+Garlic,2025-07-28,5,Ratlam,Ujjain,2600.0,2000.0,600.0,30.0
+Garlic,2025-07-29,4,Indore,Mandsaur,4305.0,2000.0,2305.0,115.3
+Garlic,2025-07-30,5,Ratlam,Ujjain,2000.0,1500.0,500.0,33.3
+Garlic,2025-07-31,5,Indore,Ujjain,2700.0,2000.0,700.0,35.0
+Garlic,2025-08-01,5,Bhopal,Indore,4700.0,1500.0,3200.0,213.3
+Garlic,2025-08-02,5,Ratlam,Indore,2700.0,1500.0,1200.0,80.0
+Garlic,2025-08-05,5,Mandsaur,Indore,3200.0,1800.0,1400.0,77.8
+Garlic,2025-08-06,5,Ujjain,Ratlam,2600.0,2400.0,200.0,8.3
+Garlic,2025-08-07,5,Bhopal,Indore,3000.0,1500.0,1500.0,100.0
+Garlic,2025-08-08,5,Ratlam,Ujjain,6000.0,2200.0,3800.0,172.7
+Garlic,2025-08-11,5,Indore,Ujjain,5200.0,2000.0,3200.0,160.0
+Garlic,2025-08-12,5,Bhopal,Ujjain,5350.0,1500.0,3850.0,256.7
+Garlic,2025-08-13,5,Bhopal,Ujjain,5700.0,2200.0,3500.0,159.1
+Garlic,2025-08-14,5,Bhopal,Ujjain,4500.0,2400.0,2100.0,87.5
+Garlic,2025-08-18,4,Ratlam,Indore,6450.0,2760.0,3690.0,133.7
+Garlic,2025-08-19,5,Ratlam,Ujjain,3000.0,2700.0,300.0,11.1
+Garlic,2025-08-20,4,Mandsaur,Bhopal,5000.0,2600.0,2400.0,92.3
+Garlic,2025-08-21,4,Ratlam,Ujjain,4000.0,2600.0,1400.0,53.8
+Garlic,2025-08-22,5,Ratlam,Bhopal,7700.0,2300.0,5400.0,234.8
+Garlic,2025-08-25,5,Bhopal,Indore,4000.0,2000.0,2000.0,100.0
+Garlic,2025-08-26,5,Ratlam,Indore,5000.0,2000.0,3000.0,150.0
+Garlic,2025-08-28,5,Ratlam,Bhopal,3300.0,2000.0,1300.0,65.0
+Garlic,2025-08-29,5,Mandsaur,Bhopal,4000.0,2000.0,2000.0,100.0
+Garlic,2025-08-30,4,Ratlam,Ujjain,4902.0,2400.0,2502.0,104.3
+Garlic,2025-09-01,5,Mandsaur,Indore,2800.0,2000.0,800.0,40.0
+Garlic,2025-09-02,4,Ujjain,Indore,2350.0,2000.0,350.0,17.5
+Garlic,2025-09-03,5,Ujjain,Mandsaur,2500.0,2000.0,500.0,25.0
+Garlic,2025-09-04,5,Mandsaur,Indore,5000.0,2000.0,3000.0,150.0
+Garlic,2025-09-08,5,Bhopal,Mandsaur,4000.0,2100.0,1900.0,90.5
+Garlic,2025-09-09,5,Bhopal,Indore,4000.0,2000.0,2000.0,100.0
+Garlic,2025-09-10,5,Bhopal,Indore,3000.0,2000.0,1000.0,50.0
+Garlic,2025-09-11,5,Ratlam,Ujjain,2200.0,2000.0,200.0,10.0
+Garlic,2025-09-12,5,Mandsaur,Indore,2100.0,1500.0,600.0,40.0
+Garlic,2025-09-15,5,Mandsaur,Ujjain,2200.0,1500.0,700.0,46.7
+Garlic,2025-09-16,4,Mandsaur,Indore,3400.0,1500.0,1900.0,126.7
+Garlic,2025-09-17,5,Ratlam,Bhopal,2000.0,1000.0,1000.0,100.0
+Garlic,2025-09-18,5,Mandsaur,Indore,2400.0,1300.0,1100.0,84.6
+Garlic,2025-09-19,5,Mandsaur,Ujjain,2200.0,1500.0,700.0,46.7
+Garlic,2025-09-20,5,Mandsaur,Ujjain,2100.0,1500.0,600.0,40.0
+Garlic,2025-09-23,5,Bhopal,Indore,3000.0,1200.0,1800.0,150.0
+Garlic,2025-09-24,5,Mandsaur,Ujjain,2100.0,1000.0,1100.0,110.0
+Garlic,2025-09-25,5,Mandsaur,Ujjain,3300.0,1500.0,1800.0,120.0
+Garlic,2025-09-26,4,Ratlam,Bhopal,6301.0,2300.0,4001.0,174.0
+Garlic,2025-09-29,5,Bhopal,Ujjain,3000.0,2000.0,1000.0,50.0
+Garlic,2025-10-04,5,Ratlam,Ujjain,3400.0,2000.0,1400.0,70.0
+Garlic,2025-10-06,5,Bhopal,Ujjain,3000.0,2000.0,1000.0,50.0
+Garlic,2025-10-08,5,Mandsaur,Indore,3300.0,2000.0,1300.0,65.0
+Garlic,2025-10-09,5,Ratlam,Ujjain,4301.0,2000.0,2301.0,115.1
+Garlic,2025-10-13,5,Bhopal,Ujjain,3000.0,2200.0,800.0,36.4
+Garlic,2025-10-14,5,Mandsaur,Indore,4000.0,2000.0,2000.0,100.0
+Garlic,2025-10-15,5,Mandsaur,Ujjain,2500.0,2000.0,500.0,25.0
+Garlic,2025-10-16,5,Bhopal,Ujjain,4000.0,2000.0,2000.0,100.0
+Garlic,2025-11-04,4,Mandsaur,Bhopal,11101.0,2000.0,9101.0,455.1
+Garlic,2025-12-11,4,Mandsaur,Bhopal,4000.0,3000.0,1000.0,33.3
+Garlic,2025-12-15,5,Ratlam,Bhopal,7500.0,4000.0,3500.0,87.5
+Garlic,2025-12-24,4,Ratlam,Ujjain,9500.0,5000.0,4500.0,90.0
+Garlic,2025-12-26,4,Bhopal,Ujjain,6000.0,4000.0,2000.0,50.0
+Garlic,2026-01-03,4,Mandsaur,Bhopal,8000.0,4000.0,4000.0,100.0
+Garlic,2026-01-05,4,Mandsaur,Ujjain,10000.0,5000.0,5000.0,100.0
+Garlic,2026-01-19,5,Mandsaur,Ujjain,9952.0,3000.0,6952.0,231.7
+Garlic,2026-01-28,4,Ratlam,Indore,8880.0,2000.0,6880.0,344.0
+Garlic,2026-02-10,4,Ratlam,Ujjain,10000.0,3000.0,7000.0,233.3
+Garlic,2026-02-18,4,Bhopal,Ujjain,5850.0,2000.0,3850.0,192.5
+Garlic,2026-03-25,4,Mandsaur,Indore,3000.0,2000.0,1000.0,50.0
+Garlic,2026-03-26,4,Mandsaur,Ujjain,3600.0,2000.0,1600.0,80.0
+"Gram (Chana)",2025-01-01,6,Indore,Ujjain,6300.0,3750.0,2550.0,68.0
+"Gram (Chana)",2025-01-02,6,Dewas,Mandsaur,6301.0,5201.0,1100.0,21.1
+"Gram (Chana)",2025-01-03,6,Mandsaur,Indore,6364.0,5395.0,969.0,18.0
+"Gram (Chana)",2025-01-04,6,Indore,Ratlam,6200.0,5491.0,709.0,12.9
+"Gram (Chana)",2025-01-06,6,Indore,Ujjain,6095.0,5350.0,745.0,13.9
+"Gram (Chana)",2025-01-07,7,Indore,Dewas,6530.0,5499.0,1031.0,18.7
+"Gram (Chana)",2025-01-08,5,Mandsaur,Dewas,6401.0,3010.0,3391.0,112.7
+"Gram (Chana)",2025-01-09,6,Indore,Ujjain,6275.0,5250.0,1025.0,19.5
+"Gram (Chana)",2025-01-10,7,Ratlam,Ujjain,9300.0,4501.0,4799.0,106.6
+"Gram (Chana)",2025-01-13,7,Ratlam,Dewas,8560.0,3020.0,5540.0,183.4
+"Gram (Chana)",2025-01-15,6,Indore,Khandwa,6200.0,5500.0,700.0,12.7
+"Gram (Chana)",2025-01-16,6,Ratlam,Dewas,6456.0,2910.0,3546.0,121.9
+"Gram (Chana)",2025-01-17,7,Indore,Khandwa,7190.0,5551.0,1639.0,29.5
+"Gram (Chana)",2025-01-18,7,Ujjain,Ratlam,10060.0,5602.0,4458.0,79.6
+"Gram (Chana)",2025-01-20,7,Ujjain,Khandwa,6301.0,5400.0,901.0,16.7
+"Gram (Chana)",2025-01-21,7,Ratlam,Ujjain,6100.0,4991.0,1109.0,22.2
+"Gram (Chana)",2025-01-22,6,Indore,Ujjain,5905.0,4610.0,1295.0,28.1
+"Gram (Chana)",2025-01-23,4,Dewas,Khandwa,6211.0,5776.0,435.0,7.5
+"Gram (Chana)",2025-01-24,6,Ratlam,Bhopal,9201.0,5390.0,3811.0,70.7
+"Gram (Chana)",2025-01-27,6,Indore,Dewas,6900.0,3010.0,3890.0,129.2
+"Gram (Chana)",2025-01-28,4,Khandwa,Bhopal,6200.0,5285.0,915.0,17.3
+"Gram (Chana)",2025-01-30,6,Ratlam,Khandwa,10200.0,5350.0,4850.0,90.7
+"Gram (Chana)",2025-01-31,5,Indore,Khandwa,7105.0,5250.0,1855.0,35.3
+"Gram (Chana)",2025-02-01,4,Ratlam,Dewas,5814.0,5350.0,464.0,8.7
+"Gram (Chana)",2025-02-03,4,Indore,Dewas,6935.0,5299.0,1636.0,30.9
+"Gram (Chana)",2025-02-04,6,Indore,Bhopal,6300.0,4900.0,1400.0,28.6
+"Gram (Chana)",2025-02-05,6,Khandwa,Ujjain,6500.0,5299.0,1201.0,22.7
+"Gram (Chana)",2025-02-06,6,Dewas,Khandwa,7000.0,4900.0,2100.0,42.9
+"Gram (Chana)",2025-02-07,6,Dewas,Khandwa,7200.0,5400.0,1800.0,33.3
+"Gram (Chana)",2025-02-10,6,Dewas,Ujjain,7350.0,5477.0,1873.0,34.2
+"Gram (Chana)",2025-02-11,6,Dewas,Bhopal,6500.0,5340.0,1160.0,21.7
+"Gram (Chana)",2025-02-13,5,Indore,Ratlam,7200.0,5391.0,1809.0,33.6
+"Gram (Chana)",2025-02-14,4,Bhopal,Dewas,5800.0,5400.0,400.0,7.4
+"Gram (Chana)",2025-02-15,6,Ujjain,Dewas,6820.0,5000.0,1820.0,36.4
+"Gram (Chana)",2025-02-17,6,Indore,Ratlam,6795.0,5000.0,1795.0,35.9
+"Gram (Chana)",2025-02-18,6,Dewas,Bhopal,6990.0,4950.0,2040.0,41.2
+"Gram (Chana)",2025-02-19,6,Dewas,Ratlam,7141.0,5200.0,1941.0,37.3
+"Gram (Chana)",2025-02-20,6,Ujjain,Ratlam,8001.0,5200.0,2801.0,53.9
+"Gram (Chana)",2025-02-21,6,Indore,Khandwa,7295.0,5150.0,2145.0,41.7
+"Gram (Chana)",2025-02-24,6,Indore,Khandwa,5670.0,5100.0,570.0,11.2
+"Gram (Chana)",2025-02-25,6,Ujjain,Dewas,5621.0,5000.0,621.0,12.4
+"Gram (Chana)",2025-02-27,4,Indore,Khandwa,5435.0,4870.0,565.0,11.6
+"Gram (Chana)",2025-02-28,6,Indore,Ratlam,6790.0,5000.0,1790.0,35.8
+"Gram (Chana)",2025-03-01,6,Dewas,Khandwa,6830.0,5250.0,1580.0,30.1
+"Gram (Chana)",2025-03-03,6,Indore,Dewas,6200.0,5000.0,1200.0,24.0
+"Gram (Chana)",2025-03-04,7,Bhopal,Indore,5490.0,5085.0,405.0,8.0
+"Gram (Chana)",2025-03-05,6,Ujjain,Indore,6142.0,5100.0,1042.0,20.4
+"Gram (Chana)",2025-03-06,6,Indore,Khandwa,5460.0,5151.0,309.0,6.0
+"Gram (Chana)",2025-03-07,6,Indore,Khandwa,6940.0,5200.0,1740.0,33.5
+"Gram (Chana)",2025-03-10,6,Ratlam,Dewas,5700.0,4800.0,900.0,18.8
+"Gram (Chana)",2025-03-11,6,Indore,Ratlam,6695.0,4600.0,2095.0,45.5
+"Gram (Chana)",2025-03-12,6,Indore,Khandwa,6690.0,5040.0,1650.0,32.7
+"Gram (Chana)",2025-03-13,6,Dewas,Khandwa,6461.0,5000.0,1461.0,29.2
+"Gram (Chana)",2025-03-15,4,Indore,Khandwa,6565.0,5016.0,1549.0,30.9
+"Gram (Chana)",2025-03-17,6,Indore,Ratlam,7005.0,5041.0,1964.0,39.0
+"Gram (Chana)",2025-03-18,7,Indore,Khandwa,6475.0,5051.0,1424.0,28.2
+"Gram (Chana)",2025-03-20,6,Dewas,Khandwa,5900.0,5000.0,900.0,18.0
+"Gram (Chana)",2025-03-21,6,Indore,Khandwa,7190.0,4950.0,2240.0,45.3
+"Gram (Chana)",2025-03-24,6,Indore,Khandwa,6305.0,5100.0,1205.0,23.6
+"Gram (Chana)",2025-03-25,6,Bhopal,Khandwa,6350.0,5151.0,1199.0,23.3
+"Gram (Chana)",2025-03-26,6,Ujjain,Bhopal,5580.0,5085.0,495.0,9.7
+"Gram (Chana)",2025-03-27,6,Ujjain,Khandwa,5751.0,5400.0,351.0,6.5
+"Gram (Chana)",2025-04-02,6,Indore,Dewas,6795.0,5300.0,1495.0,28.2
+"Gram (Chana)",2025-04-03,6,Ujjain,Bhopal,6200.0,5700.0,500.0,8.8
+"Gram (Chana)",2025-04-04,6,Ratlam,Khandwa,6036.0,5600.0,436.0,7.8
+"Gram (Chana)",2025-04-05,5,Dewas,Bhopal,6601.0,5325.0,1276.0,24.0
+"Gram (Chana)",2025-04-07,7,Indore,Mandsaur,6990.0,5700.0,1290.0,22.6
+"Gram (Chana)",2025-04-08,6,Dewas,Khandwa,6200.0,5750.0,450.0,7.8
+"Gram (Chana)",2025-04-09,6,Ujjain,Khandwa,6459.0,5600.0,859.0,15.3
+"Gram (Chana)",2025-04-11,7,Indore,Khandwa,6910.0,5600.0,1310.0,23.4
+"Gram (Chana)",2025-04-15,7,Ujjain,Dewas,6342.0,5531.0,811.0,14.7
+"Gram (Chana)",2025-04-16,7,Bhopal,Dewas,5845.0,5590.0,255.0,4.6
+"Gram (Chana)",2025-04-17,7,Dewas,Khandwa,6090.0,5550.0,540.0,9.7
+"Gram (Chana)",2025-04-19,6,Ujjain,Dewas,5901.0,5600.0,301.0,5.4
+"Gram (Chana)",2025-04-21,6,Dewas,Khandwa,6200.0,5622.0,578.0,10.3
+"Gram (Chana)",2025-04-22,6,Bhopal,Ujjain,5700.0,5600.0,100.0,1.8
+"Gram (Chana)",2025-04-23,6,Ujjain,Khandwa,6200.0,5476.0,724.0,13.2
+"Gram (Chana)",2025-04-24,7,Ujjain,Khandwa,6208.0,5500.0,708.0,12.9
+"Gram (Chana)",2025-04-25,5,Ujjain,Khandwa,6000.0,5400.0,600.0,11.1
+"Gram (Chana)",2025-04-28,6,Ujjain,Ratlam,5721.0,5300.0,421.0,7.9
+"Gram (Chana)",2025-04-29,6,Ujjain,Khandwa,6217.0,5425.0,792.0,14.6
+"Gram (Chana)",2025-05-01,4,Indore,Ratlam,7005.0,5450.0,1555.0,28.5
+"Gram (Chana)",2025-05-02,6,Indore,Ratlam,7110.0,5400.0,1710.0,31.7
+"Gram (Chana)",2025-05-03,6,Bhopal,Dewas,5631.0,5340.0,291.0,5.4
+"Gram (Chana)",2025-05-05,6,Indore,Khandwa,6900.0,5400.0,1500.0,27.8
+"Gram (Chana)",2025-05-06,6,Indore,Ujjain,6850.0,5152.0,1698.0,33.0
+"Gram (Chana)",2025-05-07,6,Indore,Khandwa,6495.0,5450.0,1045.0,19.2
+"Gram (Chana)",2025-05-08,6,Indore,Dewas,7285.0,4000.0,3285.0,82.1
+"Gram (Chana)",2025-05-09,6,Indore,Dewas,7320.0,5400.0,1920.0,35.6
+"Gram (Chana)",2025-05-13,6,Indore,Dewas,7285.0,5400.0,1885.0,34.9
+"Gram (Chana)",2025-05-14,6,Indore,Ratlam,6890.0,5500.0,1390.0,25.3
+"Gram (Chana)",2025-05-15,7,Indore,Khandwa,7080.0,5500.0,1580.0,28.7
+"Gram (Chana)",2025-05-16,6,Indore,Khandwa,7280.0,5476.0,1804.0,32.9
+"Gram (Chana)",2025-05-17,6,Indore,Ujjain,6590.0,5311.0,1279.0,24.1
+"Gram (Chana)",2025-05-19,6,Ujjain,Indore,6231.0,5395.0,836.0,15.5
+"Gram (Chana)",2025-05-20,6,Indore,Ratlam,7090.0,5400.0,1690.0,31.3
+"Gram (Chana)",2025-05-21,6,Dewas,Khandwa,5800.0,5451.0,349.0,6.4
+"Gram (Chana)",2025-05-22,6,Ujjain,Indore,5524.0,5400.0,124.0,2.3
+"Gram (Chana)",2025-05-23,6,Bhopal,Ujjain,5651.0,5365.0,286.0,5.3
+"Gram (Chana)",2025-05-26,4,Bhopal,Indore,5680.0,5250.0,430.0,8.2
+"Gram (Chana)",2025-05-27,5,Indore,Ratlam,5895.0,5300.0,595.0,11.2
+"Gram (Chana)",2025-05-28,6,Bhopal,Ratlam,6100.0,5291.0,809.0,15.3
+"Gram (Chana)",2025-05-30,6,Indore,Ratlam,5495.0,5250.0,245.0,4.7
+"Gram (Chana)",2025-05-31,6,Ujjain,Ratlam,6175.0,5200.0,975.0,18.8
+"Gram (Chana)",2025-06-02,6,Bhopal,Ratlam,5600.0,5200.0,400.0,7.7
+"Gram (Chana)",2025-06-03,6,Dewas,Khandwa,5700.0,5200.0,500.0,9.6
+"Gram (Chana)",2025-06-05,6,Bhopal,Ratlam,6000.0,5290.0,710.0,13.4
+"Gram (Chana)",2025-06-06,7,Indore,Ratlam,7420.0,5221.0,2199.0,42.1
+"Gram (Chana)",2025-06-09,6,Ujjain,Khandwa,5950.0,5240.0,710.0,13.5
+"Gram (Chana)",2025-06-10,6,Indore,Ratlam,7350.0,5200.0,2150.0,41.3
+"Gram (Chana)",2025-06-11,6,Dewas,Khandwa,6200.0,5225.0,975.0,18.7
+"Gram (Chana)",2025-06-12,6,Indore,Ratlam,7130.0,4800.0,2330.0,48.5
+"Gram (Chana)",2025-06-13,6,Indore,Khandwa,6405.0,5250.0,1155.0,22.0
+"Gram (Chana)",2025-06-16,6,Indore,Dewas,5495.0,5000.0,495.0,9.9
+"Gram (Chana)",2025-06-17,6,Indore,Ratlam,6935.0,5000.0,1935.0,38.7
+"Gram (Chana)",2025-06-18,6,Dewas,Ratlam,5448.0,4710.0,738.0,15.7
+"Gram (Chana)",2025-06-19,6,Dewas,Ratlam,6271.0,4801.0,1470.0,30.6
+"Gram (Chana)",2025-06-20,6,Dewas,Indore,5881.0,5200.0,681.0,13.1
+"Gram (Chana)",2025-06-21,6,Indore,Khandwa,6640.0,5101.0,1539.0,30.2
+"Gram (Chana)",2025-06-23,6,Dewas,Ratlam,6099.0,4900.0,1199.0,24.5
+"Gram (Chana)",2025-06-24,6,Indore,Ratlam,5750.0,4700.0,1050.0,22.3
+"Gram (Chana)",2025-06-26,6,Khandwa,Dewas,5580.0,5000.0,580.0,11.6
+"Gram (Chana)",2025-06-27,6,Ujjain,Ratlam,5870.0,5200.0,670.0,12.9
+"Gram (Chana)",2025-06-30,5,Dewas,Ujjain,5501.0,5302.0,199.0,3.8
+"Gram (Chana)",2025-07-01,6,Ujjain,Dewas,5668.0,5400.0,268.0,5.0
+"Gram (Chana)",2025-07-02,7,Indore,Dewas,7100.0,4800.0,2300.0,47.9
+"Gram (Chana)",2025-07-03,6,Bhopal,Ratlam,5450.0,5300.0,150.0,2.8
+"Gram (Chana)",2025-07-04,5,Dewas,Bhopal,6401.0,5176.0,1225.0,23.7
+"Gram (Chana)",2025-07-05,5,Dewas,Ratlam,5690.0,5101.0,589.0,11.5
+"Gram (Chana)",2025-07-07,5,Indore,Bhopal,5940.0,5300.0,640.0,12.1
+"Gram (Chana)",2025-07-08,5,Indore,Ratlam,5910.0,5350.0,560.0,10.5
+"Gram (Chana)",2025-07-09,5,Indore,Bhopal,7115.0,5380.0,1735.0,32.2
+"Gram (Chana)",2025-07-11,5,Dewas,Ratlam,6200.0,5400.0,800.0,14.8
+"Gram (Chana)",2025-07-14,5,Ratlam,Ujjain,6000.0,5599.0,401.0,7.2
+"Gram (Chana)",2025-07-15,5,Indore,Ratlam,7060.0,5750.0,1310.0,22.8
+"Gram (Chana)",2025-07-16,6,Indore,Ujjain,7090.0,5460.0,1630.0,29.9
+"Gram (Chana)",2025-07-17,6,Indore,Dewas,7095.0,5499.0,1596.0,29.0
+"Gram (Chana)",2025-07-18,6,Ujjain,Dewas,6200.0,5700.0,500.0,8.8
+"Gram (Chana)",2025-07-19,6,Ujjain,Dewas,6150.0,5500.0,650.0,11.8
+"Gram (Chana)",2025-07-21,5,Khandwa,Dewas,6100.0,5600.0,500.0,8.9
+"Gram (Chana)",2025-07-22,6,Dewas,Ujjain,6471.0,5501.0,970.0,17.6
+"Gram (Chana)",2025-07-23,6,Ratlam,Indore,6671.0,5335.0,1336.0,25.0
+"Gram (Chana)",2025-07-25,5,Indore,Dewas,7095.0,5860.0,1235.0,21.1
+"Gram (Chana)",2025-07-28,6,Dewas,Bhopal,6250.0,5300.0,950.0,17.9
+"Gram (Chana)",2025-07-30,4,Ratlam,Dewas,6300.0,5941.0,359.0,6.0
+"Gram (Chana)",2025-07-31,6,Ratlam,Indore,7701.0,5705.0,1996.0,35.0
+"Gram (Chana)",2025-08-01,5,Indore,Ratlam,6095.0,5900.0,195.0,3.3
+"Gram (Chana)",2025-08-02,5,Ratlam,Bhopal,6281.0,5101.0,1180.0,23.1
+"Gram (Chana)",2025-08-04,4,Khandwa,Indore,6028.0,5800.0,228.0,3.9
+"Gram (Chana)",2025-08-05,5,Indore,Ratlam,6900.0,5801.0,1099.0,18.9
+"Gram (Chana)",2025-08-06,6,Indore,Bhopal,7095.0,5976.0,1119.0,18.7
+"Gram (Chana)",2025-08-07,6,Ratlam,Bhopal,8700.0,6000.0,2700.0,45.0
+"Gram (Chana)",2025-08-08,4,Indore,Dewas,6030.0,5894.0,136.0,2.3
+"Gram (Chana)",2025-08-11,6,Dewas,Ujjain,6150.0,5451.0,699.0,12.8
+"Gram (Chana)",2025-08-12,6,Bhopal,Ujjain,8182.0,4011.0,4171.0,104.0
+"Gram (Chana)",2025-08-13,5,Indore,Ujjain,7195.0,5040.0,2155.0,42.8
+"Gram (Chana)",2025-08-14,5,Khandwa,Ujjain,6172.0,5500.0,672.0,12.2
+"Gram (Chana)",2025-08-19,6,Ratlam,Ujjain,6100.0,5357.0,743.0,13.9
+"Gram (Chana)",2025-08-20,5,Bhopal,Khandwa,8800.0,5400.0,3400.0,63.0
+"Gram (Chana)",2025-08-21,6,Indore,Ujjain,6465.0,5591.0,874.0,15.6
+"Gram (Chana)",2025-08-25,4,Dewas,Khandwa,5851.0,5300.0,551.0,10.4
+"Gram (Chana)",2025-08-26,5,Dewas,Ujjain,8700.0,5440.0,3260.0,59.9
+"Gram (Chana)",2025-08-28,5,Dewas,Ujjain,5800.0,5177.0,623.0,12.0
+"Gram (Chana)",2025-08-29,5,Khandwa,Ujjain,5569.0,4001.0,1568.0,39.2
+"Gram (Chana)",2025-08-30,4,Dewas,Ratlam,5800.0,5550.0,250.0,4.5
+"Gram (Chana)",2025-09-01,6,Dewas,Ujjain,5816.0,5202.0,614.0,11.8
+"Gram (Chana)",2025-09-02,4,Indore,Khandwa,6080.0,5300.0,780.0,14.7
+"Gram (Chana)",2025-09-03,6,Indore,Ujjain,5710.0,4390.0,1320.0,30.1
+"Gram (Chana)",2025-09-08,6,Indore,Khandwa,6805.0,5000.0,1805.0,36.1
+"Gram (Chana)",2025-09-09,6,Dewas,Khandwa,6201.0,5300.0,901.0,17.0
+"Gram (Chana)",2025-09-10,6,Ujjain,Indore,6900.0,3505.0,3395.0,96.9
+"Gram (Chana)",2025-09-11,6,Indore,Ujjain,5700.0,4979.0,721.0,14.5
+"Gram (Chana)",2025-09-12,6,Dewas,Khandwa,5851.0,5100.0,751.0,14.7
+"Gram (Chana)",2025-09-15,6,Khandwa,Ujjain,5850.0,5201.0,649.0,12.5
+"Gram (Chana)",2025-09-16,5,Ratlam,Khandwa,6256.0,5200.0,1056.0,20.3
+"Gram (Chana)",2025-09-17,6,Indore,Ujjain,5700.0,4751.0,949.0,20.0
+"Gram (Chana)",2025-09-18,6,Ujjain,Dewas,5835.0,5041.0,794.0,15.8
+"Gram (Chana)",2025-09-19,6,Ratlam,Khandwa,7300.0,5000.0,2300.0,46.0
+"Gram (Chana)",2025-09-20,5,Dewas,Khandwa,5845.0,4700.0,1145.0,24.4
+"Gram (Chana)",2025-09-23,6,Khandwa,Ratlam,5540.0,5400.0,140.0,2.6
+"Gram (Chana)",2025-09-24,5,Bhopal,Khandwa,7877.0,5111.0,2766.0,54.1
+"Gram (Chana)",2025-09-25,5,Ratlam,Ujjain,9281.0,4201.0,5080.0,120.9
+"Gram (Chana)",2025-09-26,4,Khandwa,Indore,5625.0,4950.0,675.0,13.6
+"Gram (Chana)",2025-09-29,6,Ratlam,Dewas,6800.0,5441.0,1359.0,25.0
+"Gram (Chana)",2025-10-03,4,Ratlam,Bhopal,6000.0,5300.0,700.0,13.2
+"Gram (Chana)",2025-10-04,6,Dewas,Ujjain,5900.0,5231.0,669.0,12.8
+"Gram (Chana)",2025-10-06,6,Indore,Ratlam,7465.0,5391.0,2074.0,38.5
+"Gram (Chana)",2025-10-08,6,Dewas,Ratlam,5810.0,5300.0,510.0,9.6
+"Gram (Chana)",2025-10-09,6,Indore,Ratlam,6200.0,5000.0,1200.0,24.0
+"Gram (Chana)",2025-10-13,6,Bhopal,Dewas,7885.0,5200.0,2685.0,51.6
+"Gram (Chana)",2025-10-14,6,Ujjain,Khandwa,6751.0,5050.0,1701.0,33.7
+"Gram (Chana)",2025-10-15,6,Ujjain,Khandwa,5945.0,4600.0,1345.0,29.2
+"Gram (Chana)",2025-10-16,6,Ratlam,Khandwa,6014.0,5225.0,789.0,15.1
+"Gram (Chana)",2025-10-17,4,Dewas,Khandwa,6375.0,5090.0,1285.0,25.2
+"Gram (Chana)",2025-10-29,4,Indore,Khandwa,6400.0,5150.0,1250.0,24.3
+"Gram (Chana)",2025-11-03,4,Indore,Mandsaur,8600.0,5100.0,3500.0,68.6
+"Gram (Chana)",2025-12-04,4,Indore,Khandwa,5225.0,4600.0,625.0,13.6
+"Gram (Chana)",2025-12-08,7,Dewas,Khandwa,5431.0,4700.0,731.0,15.6
+"Gram (Chana)",2025-12-12,4,Bhopal,Khandwa,5305.0,4600.0,705.0,15.3
+"Gram (Chana)",2025-12-17,5,Indore,Khandwa,5511.0,5000.0,511.0,10.2
+"Gram (Chana)",2025-12-20,5,Ujjain,Khandwa,5521.0,4800.0,721.0,15.0
+"Gram (Chana)",2026-01-17,4,Dewas,Ujjain,5351.0,5232.0,119.0,2.3
+"Gram (Chana)",2026-01-28,6,Dewas,Khandwa,7711.0,5100.0,2611.0,51.2
+"Gram (Chana)",2026-01-30,5,Ujjain,Indore,5500.0,5205.0,295.0,5.7
+"Gram (Chana)",2026-02-24,5,Bhopal,Ratlam,5560.0,5000.0,560.0,11.2
+"Gram (Chana)",2026-03-11,4,Ratlam,Mandsaur,7250.0,5000.0,2250.0,45.0
+"Gram (Chana)",2026-03-16,4,Ujjain,Ratlam,6312.0,5150.0,1162.0,22.6
+"Gram (Chana)",2026-03-23,4,Bhopal,Indore,7127.0,5185.0,1942.0,37.5
+"Gram (Chana)",2026-03-26,5,Ujjain,Bhopal,5681.0,5095.0,586.0,11.5
+"Gram (Chana)",2026-04-09,5,Ujjain,Bhopal,5560.0,5100.0,460.0,9.0
+"Gram (Chana)",2026-04-16,4,Indore,Ratlam,5700.0,5100.0,600.0,11.8
+Maize,2025-01-03,4,Dewas,Khandwa,2464.0,2250.0,214.0,9.5
+Maize,2025-01-06,4,Dewas,Khandwa,2825.0,2175.0,650.0,29.9
+Maize,2025-01-07,5,Mandsaur,Khandwa,2611.0,2334.0,277.0,11.9
+Maize,2025-01-08,4,Dewas,Ratlam,2621.0,1671.0,950.0,56.9
+Maize,2025-01-10,4,Bhopal,Indore,2230.0,1800.0,430.0,23.9
+Maize,2025-01-13,4,Mandsaur,Bhopal,2560.0,2360.0,200.0,8.5
+Maize,2025-01-20,5,Ratlam,Khandwa,2375.0,2061.0,314.0,15.2
+Maize,2025-01-21,4,Mandsaur,Khandwa,2800.0,2100.0,700.0,33.3
+Maize,2025-02-07,4,Bhopal,Dewas,2358.0,1700.0,658.0,38.7
+Maize,2025-02-10,5,Dewas,Ratlam,2450.0,1476.0,974.0,66.0
+Maize,2025-02-15,4,Dewas,Khandwa,2499.0,2050.0,449.0,21.9
+Maize,2025-03-01,4,Bhopal,Dewas,2200.0,1810.0,390.0,21.5
+Maize,2025-04-03,4,Dewas,Khandwa,2452.0,2000.0,452.0,22.6
+Maize,2025-06-30,4,Bhopal,Indore,2451.0,2010.0,441.0,21.9
+Maize,2025-07-01,4,Dewas,Indore,3301.0,2025.0,1276.0,63.0
+Maize,2025-07-03,4,Dewas,Khandwa,2620.0,2150.0,470.0,21.9
+Maize,2025-08-14,4,Indore,Ratlam,2285.0,1921.0,364.0,18.9
+Maize,2025-08-22,4,Indore,Khandwa,2300.0,2175.0,125.0,5.7
+Maize,2025-09-09,4,Dewas,Khandwa,2541.0,2091.0,450.0,21.5
+Maize,2025-09-11,4,Dewas,Khandwa,2271.0,1526.0,745.0,48.8
+Maize,2025-09-12,4,Dewas,Khandwa,2221.0,1876.0,345.0,18.4
+Maize,2025-09-15,4,Indore,Khandwa,2250.0,1251.0,999.0,79.9
+Maize,2025-09-23,5,Ujjain,Dewas,2000.0,1325.0,675.0,50.9
+Maize,2025-09-26,4,Dewas,Indore,2186.0,1700.0,486.0,28.6
+Maize,2025-09-29,5,Dewas,Indore,2370.0,1200.0,1170.0,97.5
+Maize,2025-10-06,5,Dewas,Bhopal,2381.0,1550.0,831.0,53.6
+Maize,2025-10-08,4,Ratlam,Dewas,2395.0,1311.0,1084.0,82.7
+Maize,2025-10-09,4,Ratlam,Khandwa,2135.0,1600.0,535.0,33.4
+Maize,2025-10-14,4,Ratlam,Khandwa,2001.0,1200.0,801.0,66.8
+Maize,2025-10-15,5,Mandsaur,Bhopal,1850.0,1480.0,370.0,25.0
+Maize,2025-10-16,4,Ratlam,Dewas,2190.0,1299.0,891.0,68.6
+Maize,2025-12-05,4,Dewas,Bhopal,1599.0,1497.0,102.0,6.8
+Maize,2025-12-16,4,Dewas,Khandwa,1784.0,1600.0,184.0,11.5
+Maize,2025-12-22,4,Ratlam,Dewas,1830.0,1740.0,90.0,5.2
+Maize,2026-01-07,4,Ratlam,Bhopal,1740.0,1395.0,345.0,24.7
+Maize,2026-01-09,4,Dewas,Khandwa,1731.0,1671.0,60.0,3.6
+Maize,2026-02-13,4,Mandsaur,Bhopal,1630.0,1378.0,252.0,18.3
+Maize,2026-04-06,4,Ratlam,Indore,1790.0,1550.0,240.0,15.5
+Onion,2025-01-01,4,Indore,Mandsaur,2942.0,1700.0,1242.0,73.1
+Onion,2025-01-02,4,Ujjain,Ratlam,2600.0,400.0,2200.0,550.0
+Onion,2025-01-03,4,Indore,Ratlam,2427.0,300.0,2127.0,709.0
+Onion,2025-01-04,4,Indore,Ratlam,2505.0,500.0,2005.0,401.0
+Onion,2025-01-07,4,Indore,Ujjain,2386.0,1600.0,786.0,49.1
+Onion,2025-01-08,4,Indore,Mandsaur,2351.0,1600.0,751.0,46.9
+Onion,2025-01-10,4,Ratlam,Mandsaur,2031.0,1300.0,731.0,56.2
+Onion,2025-01-13,4,Indore,Mandsaur,1754.0,200.0,1554.0,777.0
+Onion,2025-01-15,4,Ujjain,Indore,2000.0,1299.0,701.0,54.0
+Onion,2025-01-16,4,Indore,Mandsaur,2375.0,1200.0,1175.0,97.9
+Onion,2025-01-17,4,Indore,Ratlam,2268.0,1380.0,888.0,64.3
+Onion,2025-01-18,5,Ujjain,Mandsaur,2100.0,600.0,1500.0,250.0
+Onion,2025-01-20,4,Indore,Mandsaur,2502.0,1500.0,1002.0,66.8
+Onion,2025-01-21,4,Ujjain,Mandsaur,2200.0,1501.0,699.0,46.6
+Onion,2025-01-22,4,Indore,Mandsaur,2517.0,1100.0,1417.0,128.8
+Onion,2025-01-24,4,Ujjain,Mandsaur,2080.0,1000.0,1080.0,108.0
+Onion,2025-01-27,5,Indore,Mandsaur,2250.0,1000.0,1250.0,125.0
+Onion,2025-01-28,5,Indore,Mandsaur,2372.0,1300.0,1072.0,82.5
+Onion,2025-01-29,5,Indore,Bhopal,2224.0,1500.0,724.0,48.3
+Onion,2025-01-31,5,Indore,Mandsaur,2165.0,1300.0,865.0,66.5
+Onion,2025-02-01,5,Indore,Mandsaur,2378.0,1652.0,726.0,43.9
+Onion,2025-02-04,5,Ujjain,Mandsaur,2018.0,1100.0,918.0,83.5
+Onion,2025-02-05,4,Bhopal,Mandsaur,2300.0,1200.0,1100.0,91.7
+Onion,2025-02-06,5,Ratlam,Mandsaur,2222.0,1301.0,921.0,70.8
+Onion,2025-02-07,6,Indore,Khandwa,2750.0,1000.0,1750.0,175.0
+Onion,2025-02-10,4,Bhopal,Mandsaur,2600.0,1800.0,800.0,44.4
+Onion,2025-02-11,4,Indore,Mandsaur,2714.0,2200.0,514.0,23.4
+Onion,2025-02-15,4,Ratlam,Mandsaur,3151.0,2292.0,859.0,37.5
+Onion,2025-02-17,4,Indore,Ratlam,3000.0,1400.0,1600.0,114.3
+Onion,2025-02-18,5,Bhopal,Mandsaur,2800.0,1411.0,1389.0,98.4
+Onion,2025-02-19,5,Ratlam,Mandsaur,2890.0,1810.0,1080.0,59.7
+Onion,2025-02-20,6,Ujjain,Khandwa,2300.0,1200.0,1100.0,91.7
+Onion,2025-02-21,6,Indore,Khandwa,2317.0,1071.0,1246.0,116.3
+Onion,2025-02-24,4,Indore,Mandsaur,2700.0,1501.0,1199.0,79.9
+Onion,2025-02-25,5,Indore,Ratlam,2709.0,801.0,1908.0,238.2
+Onion,2025-02-27,5,Ujjain,Mandsaur,2821.0,1300.0,1521.0,117.0
+Onion,2025-02-28,5,Bhopal,Mandsaur,2450.0,1601.0,849.0,53.0
+Onion,2025-03-01,5,Ujjain,Mandsaur,2616.0,1400.0,1216.0,86.9
+Onion,2025-03-03,5,Ratlam,Ujjain,2280.0,1700.0,580.0,34.1
+Onion,2025-03-04,5,Bhopal,Ujjain,2200.0,2000.0,200.0,10.0
+Onion,2025-03-05,5,Ratlam,Ujjain,2000.0,1500.0,500.0,33.3
+Onion,2025-03-06,5,Indore,Mandsaur,2413.0,1591.0,822.0,51.7
+Onion,2025-03-07,4,Indore,Mandsaur,2400.0,800.0,1600.0,200.0
+Onion,2025-03-10,5,Bhopal,Ujjain,1750.0,1200.0,550.0,45.8
+Onion,2025-03-11,5,Bhopal,Mandsaur,1600.0,1000.0,600.0,60.0
+Onion,2025-03-12,4,Indore,Mandsaur,2090.0,921.0,1169.0,126.9
+Onion,2025-03-17,4,Ujjain,Ratlam,1400.0,1213.0,187.0,15.4
+Onion,2025-03-18,4,Indore,Ujjain,1602.0,950.0,652.0,68.6
+Onion,2025-03-20,5,Bhopal,Mandsaur,1525.0,800.0,725.0,90.6
+Onion,2025-03-21,5,Bhopal,Mandsaur,1525.0,1000.0,525.0,52.5
+Onion,2025-03-24,6,Ratlam,Khandwa,1500.0,720.0,780.0,108.3
+Onion,2025-03-25,6,Indore,Khandwa,1391.0,680.0,711.0,104.6
+Onion,2025-03-26,5,Bhopal,Mandsaur,1400.0,888.0,512.0,57.7
+Onion,2025-03-27,5,Ujjain,Ratlam,1400.0,700.0,700.0,100.0
+Onion,2025-04-02,5,Indore,Mandsaur,1190.0,100.0,1090.0,1090.0
+Onion,2025-04-03,5,Indore,Mandsaur,1204.0,600.0,604.0,100.7
+Onion,2025-04-04,5,Bhopal,Mandsaur,1100.0,100.0,1000.0,1000.0
+Onion,2025-04-07,6,Indore,Khandwa,1233.0,800.0,433.0,54.1
+Onion,2025-04-08,6,Indore,Khandwa,1259.0,600.0,659.0,109.8
+Onion,2025-04-09,6,Mandsaur,Ratlam,1159.0,400.0,759.0,189.8
+Onion,2025-04-10,4,Ujjain,Ratlam,1200.0,440.0,760.0,172.7
+Onion,2025-04-11,6,Ujjain,Khandwa,1100.0,700.0,400.0,57.1
+Onion,2025-04-12,4,Bhopal,Khandwa,1100.0,600.0,500.0,83.3
+Onion,2025-04-14,4,Bhopal,Khandwa,1150.0,700.0,450.0,64.3
+Onion,2025-04-15,5,Indore,Ratlam,1010.0,700.0,310.0,44.3
+Onion,2025-04-16,5,Indore,Ujjain,987.0,900.0,87.0,9.7
+Onion,2025-04-17,5,Indore,Mandsaur,944.0,200.0,744.0,372.0
+Onion,2025-04-19,5,Ujjain,Mandsaur,900.0,100.0,800.0,800.0
+Onion,2025-04-21,5,Indore,Mandsaur,998.0,100.0,898.0,898.0
+Onion,2025-04-22,5,Indore,Mandsaur,1011.0,325.0,686.0,211.1
+Onion,2025-04-23,5,Bhopal,Mandsaur,1000.0,201.0,799.0,397.5
+Onion,2025-04-24,5,Ratlam,Mandsaur,1100.0,100.0,1000.0,1000.0
+Onion,2025-04-25,5,Ratlam,Mandsaur,1126.0,100.0,1026.0,1026.0
+Onion,2025-04-28,5,Ratlam,Mandsaur,1000.0,150.0,850.0,566.7
+Onion,2025-04-29,5,Ratlam,Mandsaur,1000.0,200.0,800.0,400.0
+Onion,2025-05-02,5,Bhopal,Mandsaur,900.0,500.0,400.0,80.0
+Onion,2025-05-03,5,Indore,Ratlam,1007.0,800.0,207.0,25.9
+Onion,2025-05-05,5,Indore,Mandsaur,1033.0,100.0,933.0,933.0
+Onion,2025-05-06,5,Bhopal,Ujjain,1000.0,300.0,700.0,233.3
+Onion,2025-05-07,5,Ratlam,Ujjain,1000.0,400.0,600.0,150.0
+Onion,2025-05-08,5,Indore,Ujjain,1092.0,200.0,892.0,446.0
+Onion,2025-05-09,5,Bhopal,Mandsaur,1010.0,352.0,658.0,186.9
+Onion,2025-05-13,5,Ujjain,Indore,800.0,135.0,665.0,492.6
+Onion,2025-05-14,5,Bhopal,Ujjain,900.0,100.0,800.0,800.0
+Onion,2025-05-15,5,Bhopal,Mandsaur,900.0,100.0,800.0,800.0
+Onion,2025-05-16,5,Ratlam,Mandsaur,800.0,100.0,700.0,700.0
+Onion,2025-05-17,4,Bhopal,Ratlam,750.0,100.0,650.0,650.0
+Onion,2025-05-19,5,Indore,Mandsaur,760.0,100.0,660.0,660.0
+Onion,2025-05-20,5,Bhopal,Indore,1030.0,100.0,930.0,930.0
+Onion,2025-05-21,4,Indore,Ujjain,967.0,400.0,567.0,141.8
+Onion,2025-05-22,5,Indore,Mandsaur,828.0,203.0,625.0,307.9
+Onion,2025-05-23,4,Indore,Ratlam,821.0,400.0,421.0,105.3
+Onion,2025-05-26,5,Indore,Ratlam,927.0,200.0,727.0,363.5
+Onion,2025-05-27,4,Indore,Bhopal,815.0,600.0,215.0,35.8
+Onion,2025-05-28,5,Indore,Ujjain,991.0,400.0,591.0,147.8
+Onion,2025-05-29,4,Indore,Khandwa,813.0,500.0,313.0,62.6
+Onion,2025-05-30,6,Indore,Ujjain,924.0,300.0,624.0,208.0
+Onion,2025-05-31,5,Indore,Ratlam,1210.0,350.0,860.0,245.7
+Onion,2025-06-02,5,Indore,Ujjain,1066.0,300.0,766.0,255.3
+Onion,2025-06-03,6,Indore,Ratlam,1243.0,200.0,1043.0,521.5
+Onion,2025-06-04,5,Indore,Ratlam,1278.0,300.0,978.0,326.0
+Onion,2025-06-05,5,Indore,Ujjain,1080.0,150.0,930.0,620.0
+Onion,2025-06-09,5,Bhopal,Ujjain,1000.0,400.0,600.0,150.0
+Onion,2025-06-10,4,Indore,Ujjain,1332.0,300.0,1032.0,344.0
+Onion,2025-06-11,4,Indore,Ujjain,1178.0,300.0,878.0,292.7
+Onion,2025-06-12,5,Indore,Ratlam,1134.0,400.0,734.0,183.5
+Onion,2025-06-13,5,Bhopal,Ujjain,1000.0,600.0,400.0,66.7
+Onion,2025-06-14,5,Ratlam,Khandwa,1175.0,600.0,575.0,95.8
+Onion,2025-06-16,6,Indore,Ujjain,1273.0,400.0,873.0,218.3
+Onion,2025-06-17,5,Indore,Ratlam,852.0,500.0,352.0,70.4
+Onion,2025-06-18,5,Indore,Ratlam,1353.0,551.0,802.0,145.6
+Onion,2025-06-19,5,Indore,Ratlam,1373.0,400.0,973.0,243.3
+Onion,2025-06-20,5,Indore,Ujjain,1499.0,350.0,1149.0,328.3
+Onion,2025-06-21,5,Bhopal,Ujjain,1400.0,400.0,1000.0,250.0
+Onion,2025-06-23,5,Indore,Ujjain,1325.0,400.0,925.0,231.3
+Onion,2025-06-24,5,Indore,Ujjain,1329.0,400.0,929.0,232.2
+Onion,2025-06-25,5,Bhopal,Mandsaur,1500.0,710.0,790.0,111.3
+Onion,2025-06-26,5,Indore,Ujjain,1421.0,500.0,921.0,184.2
+Onion,2025-06-27,5,Bhopal,Mandsaur,1200.0,480.0,720.0,150.0
+Onion,2025-06-30,5,Bhopal,Ratlam,1250.0,400.0,850.0,212.5
+Onion,2025-07-01,5,Indore,Ratlam,1291.0,400.0,891.0,222.8
+Onion,2025-07-02,4,Bhopal,Ujjain,1350.0,400.0,950.0,237.5
+Onion,2025-07-03,5,Bhopal,Ujjain,1500.0,400.0,1100.0,275.0
+Onion,2025-07-04,5,Ratlam,Mandsaur,1300.0,380.0,920.0,242.1
+Onion,2025-07-05,5,Indore,Mandsaur,1000.0,400.0,600.0,150.0
+Onion,2025-07-08,5,Indore,Ujjain,1157.0,425.0,732.0,172.2
+Onion,2025-07-09,5,Indore,Ujjain,1271.0,450.0,821.0,182.4
+Onion,2025-07-11,5,Indore,Ujjain,1271.0,425.0,846.0,199.1
+Onion,2025-07-14,5,Indore,Ratlam,1219.0,500.0,719.0,143.8
+Onion,2025-07-15,5,Indore,Mandsaur,1425.0,480.0,945.0,196.9
+Onion,2025-07-16,5,Indore,Ratlam,1263.0,480.0,783.0,163.1
+Onion,2025-07-17,5,Bhopal,Mandsaur,1200.0,500.0,700.0,140.0
+Onion,2025-07-18,5,Indore,Mandsaur,1399.0,500.0,899.0,179.8
+Onion,2025-07-19,5,Ratlam,Ujjain,1261.0,400.0,861.0,215.3
+Onion,2025-07-21,5,Indore,Mandsaur,1127.0,300.0,827.0,275.7
+Onion,2025-07-22,4,Ujjain,Mandsaur,1100.0,100.0,1000.0,1000.0
+Onion,2025-07-23,5,Bhopal,Ujjain,1200.0,500.0,700.0,140.0
+Onion,2025-07-25,5,Bhopal,Ujjain,1400.0,400.0,1000.0,250.0
+Onion,2025-07-28,5,Bhopal,Mandsaur,1300.0,700.0,600.0,85.7
+Onion,2025-07-29,4,Bhopal,Ratlam,1200.0,451.0,749.0,166.1
+Onion,2025-07-30,5,Indore,Ujjain,965.0,400.0,565.0,141.3
+Onion,2025-07-31,5,Indore,Mandsaur,1185.0,381.0,804.0,211.0
+Onion,2025-08-01,5,Indore,Ujjain,980.0,400.0,580.0,145.0
+Onion,2025-08-02,5,Bhopal,Ujjain,1000.0,400.0,600.0,150.0
+Onion,2025-08-05,5,Indore,Mandsaur,1160.0,681.0,479.0,70.3
+Onion,2025-08-06,5,Indore,Mandsaur,1278.0,400.0,878.0,219.5
+Onion,2025-08-07,5,Ujjain,Mandsaur,1400.0,999.0,401.0,40.1
+Onion,2025-08-08,5,Bhopal,Mandsaur,1500.0,1180.0,320.0,27.1
+Onion,2025-08-11,4,Ratlam,Mandsaur,1400.0,500.0,900.0,180.0
+Onion,2025-08-12,5,Bhopal,Ujjain,1450.0,1200.0,250.0,20.8
+Onion,2025-08-13,5,Bhopal,Mandsaur,1500.0,900.0,600.0,66.7
+Onion,2025-08-14,5,Ratlam,Indore,1501.0,762.0,739.0,97.0
+Onion,2025-08-18,4,Ratlam,Mandsaur,1600.0,1100.0,500.0,45.5
+Onion,2025-08-19,5,Indore,Ujjain,1422.0,600.0,822.0,137.0
+Onion,2025-08-20,5,Ratlam,Mandsaur,1472.0,500.0,972.0,194.4
+Onion,2025-08-21,4,Ratlam,Indore,1451.0,1098.0,353.0,32.1
+Onion,2025-08-22,5,Ratlam,Ujjain,1300.0,1000.0,300.0,30.0
+Onion,2025-08-25,5,Ratlam,Ujjain,1300.0,500.0,800.0,160.0
+Onion,2025-08-26,5,Ratlam,Mandsaur,1400.0,100.0,1300.0,1300.0
+Onion,2025-08-28,4,Indore,Ujjain,1149.0,500.0,649.0,129.8
+Onion,2025-08-29,5,Ujjain,Ratlam,1300.0,500.0,800.0,160.0
+Onion,2025-08-30,4,Ratlam,Ujjain,1340.0,600.0,740.0,123.3
+Onion,2025-09-01,5,Indore,Mandsaur,1120.0,667.0,453.0,67.9
+Onion,2025-09-02,4,Bhopal,Mandsaur,900.0,380.0,520.0,136.8
+Onion,2025-09-04,5,Ratlam,Mandsaur,1200.0,453.0,747.0,164.9
+Onion,2025-09-08,4,Ratlam,Ujjain,1100.0,800.0,300.0,37.5
+Onion,2025-09-09,4,Indore,Mandsaur,1269.0,500.0,769.0,153.8
+Onion,2025-09-10,5,Bhopal,Mandsaur,900.0,500.0,400.0,80.0
+Onion,2025-09-11,5,Ratlam,Mandsaur,900.0,100.0,800.0,800.0
+Onion,2025-09-12,4,Ratlam,Mandsaur,901.0,200.0,701.0,350.5
+Onion,2025-09-15,5,Mandsaur,Ujjain,901.0,700.0,201.0,28.7
+Onion,2025-09-16,4,Indore,Ratlam,864.0,50.0,814.0,1628.0
+Onion,2025-09-17,5,Ratlam,Ujjain,801.0,600.0,201.0,33.5
+Onion,2025-09-18,5,Indore,Mandsaur,913.0,381.0,532.0,139.6
+Onion,2025-09-19,4,Ratlam,Mandsaur,900.0,571.0,329.0,57.6
+Onion,2025-09-20,5,Indore,Mandsaur,841.0,486.0,355.0,73.0
+Onion,2025-09-24,5,Ratlam,Mandsaur,900.0,400.0,500.0,125.0
+Onion,2025-09-29,4,Indore,Mandsaur,1009.0,600.0,409.0,68.2
+Onion,2025-10-04,5,Ujjain,Indore,1000.0,650.0,350.0,53.8
+Onion,2025-10-06,4,Ratlam,Indore,900.0,650.0,250.0,38.5
+Onion,2025-10-08,5,Ratlam,Mandsaur,1000.0,400.0,600.0,150.0
+Onion,2025-10-13,5,Indore,Mandsaur,956.0,480.0,476.0,99.2
+Onion,2025-10-14,5,Ujjain,Mandsaur,800.0,530.0,270.0,50.9
+Onion,2025-10-15,5,Mandsaur,Ujjain,916.0,500.0,416.0,83.2
+Onion,2025-10-16,4,Ratlam,Mandsaur,800.0,352.0,448.0,127.3
+Onion,2025-12-17,4,Mandsaur,Ratlam,1599.0,100.0,1499.0,1499.0
+Onion,2026-02-07,4,Indore,Ratlam,1303.0,1056.0,247.0,23.4
+Onion,2026-03-16,4,Ujjain,Mandsaur,1510.0,869.0,641.0,73.8
+Soybean,2025-01-01,7,Ratlam,Khandwa,4501.0,4100.0,401.0,9.8
+Soybean,2025-01-02,7,Mandsaur,Indore,4300.0,3750.0,550.0,14.7
+Soybean,2025-01-03,7,Mandsaur,Khandwa,4300.0,4050.0,250.0,6.2
+Soybean,2025-01-04,7,Ujjain,Bhopal,4261.0,3500.0,761.0,21.7
+Soybean,2025-01-06,6,Khandwa,Dewas,4496.0,3800.0,696.0,18.3
+Soybean,2025-01-07,6,Mandsaur,Bhopal,4300.0,3800.0,500.0,13.2
+Soybean,2025-01-08,7,Ratlam,Khandwa,4300.0,3950.0,350.0,8.9
+Soybean,2025-01-09,5,Mandsaur,Khandwa,4270.0,3900.0,370.0,9.5
+Soybean,2025-01-10,7,Ujjain,Ratlam,4275.0,3900.0,375.0,9.6
+Soybean,2025-01-11,5,Dewas,Mandsaur,4200.0,4000.0,200.0,5.0
+Soybean,2025-01-12,4,Khandwa,Mandsaur,4200.0,4000.0,200.0,5.0
+Soybean,2025-01-13,7,Bhopal,Khandwa,4361.0,3700.0,661.0,17.9
+Soybean,2025-01-14,5,Dewas,Indore,4200.0,2950.0,1250.0,42.4
+Soybean,2025-01-15,7,Ujjain,Indore,4300.0,2920.0,1380.0,47.3
+Soybean,2025-01-16,7,Mandsaur,Bhopal,4322.0,3801.0,521.0,13.7
+Soybean,2025-01-17,6,Ujjain,Bhopal,4300.0,3990.0,310.0,7.8
+Soybean,2025-01-18,7,Khandwa,Dewas,5935.0,4000.0,1935.0,48.4
+Soybean,2025-01-20,7,Khandwa,Ratlam,4650.0,4000.0,650.0,16.3
+Soybean,2025-01-21,7,Ujjain,Khandwa,4315.0,4000.0,315.0,7.9
+Soybean,2025-01-22,6,Ratlam,Bhopal,4300.0,4041.0,259.0,6.4
+Soybean,2025-01-23,5,Bhopal,Indore,4700.0,4105.0,595.0,14.5
+Soybean,2025-01-24,6,Ujjain,Bhopal,4300.0,3505.0,795.0,22.7
+Soybean,2025-01-25,4,Indore,Ujjain,4200.0,3700.0,500.0,13.5
+Soybean,2025-01-27,6,Ujjain,Ratlam,4200.0,3900.0,300.0,7.7
+Soybean,2025-01-28,7,Mandsaur,Khandwa,4146.0,3900.0,246.0,6.3
+Soybean,2025-01-29,4,Khandwa,Bhopal,6176.0,3962.0,2214.0,55.9
+Soybean,2025-01-30,7,Mandsaur,Dewas,4231.0,3800.0,431.0,11.3
+Soybean,2025-01-31,7,Khandwa,Bhopal,4500.0,3900.0,600.0,15.4
+Soybean,2025-02-01,6,Mandsaur,Indore,4260.0,4095.0,165.0,4.0
+Soybean,2025-02-03,6,Khandwa,Bhopal,6029.0,4081.0,1948.0,47.7
+Soybean,2025-02-04,6,Ratlam,Bhopal,4200.0,3725.0,475.0,12.8
+Soybean,2025-02-05,6,Mandsaur,Ratlam,4201.0,3875.0,326.0,8.4
+Soybean,2025-02-06,6,Ujjain,Bhopal,4180.0,3995.0,185.0,4.6
+Soybean,2025-02-07,6,Mandsaur,Bhopal,4261.0,4024.0,237.0,5.9
+Soybean,2025-02-10,7,Mandsaur,Bhopal,4150.0,3881.0,269.0,6.9
+Soybean,2025-02-11,7,Indore,Dewas,4050.0,3700.0,350.0,9.5
+Soybean,2025-02-12,4,Khandwa,Ratlam,6076.0,3850.0,2226.0,57.8
+Soybean,2025-02-13,5,Khandwa,Indore,4200.0,3925.0,275.0,7.0
+Soybean,2025-02-14,5,Khandwa,Dewas,4550.0,3950.0,600.0,15.2
+Soybean,2025-02-15,6,Ratlam,Dewas,4200.0,3800.0,400.0,10.5
+Soybean,2025-02-17,7,Khandwa,Bhopal,4500.0,3950.0,550.0,13.9
+Soybean,2025-02-18,7,Khandwa,Dewas,4300.0,3300.0,1000.0,30.3
+Soybean,2025-02-19,7,Khandwa,Ratlam,4300.0,3900.0,400.0,10.3
+Soybean,2025-02-20,7,Ratlam,Bhopal,4225.0,3923.0,302.0,7.7
+Soybean,2025-02-21,7,Khandwa,Bhopal,4400.0,3500.0,900.0,25.7
+Soybean,2025-02-24,7,Khandwa,Ratlam,4150.0,3900.0,250.0,6.4
+Soybean,2025-02-25,7,Indore,Bhopal,4235.0,3916.0,319.0,8.1
+Soybean,2025-02-27,5,Ujjain,Bhopal,5246.0,3881.0,1365.0,35.2
+Soybean,2025-02-28,6,Ujjain,Ratlam,4100.0,3800.0,300.0,7.9
+Soybean,2025-03-01,6,Ujjain,Ratlam,4100.0,3781.0,319.0,8.4
+Soybean,2025-03-03,6,Ratlam,Bhopal,4050.0,3500.0,550.0,15.7
+Soybean,2025-03-04,6,Ratlam,Mandsaur,4050.0,3800.0,250.0,6.6
+Soybean,2025-03-05,6,Mandsaur,Ratlam,4000.0,3800.0,200.0,5.3
+Soybean,2025-03-06,6,Ujjain,Dewas,4100.0,3700.0,400.0,10.8
+Soybean,2025-03-07,6,Ujjain,Khandwa,4100.0,3600.0,500.0,13.9
+Soybean,2025-03-10,6,Ratlam,Bhopal,4100.0,3840.0,260.0,6.8
+Soybean,2025-03-11,6,Ujjain,Bhopal,4000.0,3685.0,315.0,8.5
+Soybean,2025-03-12,6,Mandsaur,Bhopal,4080.0,3823.0,257.0,6.7
+Soybean,2025-03-13,5,Ujjain,Bhopal,4118.0,3845.0,273.0,7.1
+Soybean,2025-03-17,7,Ujjain,Dewas,4105.0,3500.0,605.0,17.3
+Soybean,2025-03-18,5,Ratlam,Bhopal,4125.0,3900.0,225.0,5.8
+Soybean,2025-03-20,6,Ujjain,Dewas,4135.0,3000.0,1135.0,37.8
+Soybean,2025-03-21,7,Ujjain,Bhopal,4150.0,3416.0,734.0,21.5
+Soybean,2025-03-22,4,Ratlam,Dewas,4000.0,3940.0,60.0,1.5
+Soybean,2025-03-24,6,Ujjain,Dewas,4100.0,3800.0,300.0,7.9
+Soybean,2025-03-25,6,Indore,Ratlam,4030.0,3940.0,90.0,2.3
+Soybean,2025-03-26,7,Ujjain,Khandwa,4100.0,3700.0,400.0,10.8
+Soybean,2025-03-27,7,Mandsaur,Khandwa,4170.0,3615.0,555.0,15.4
+Soybean,2025-04-02,7,Ujjain,Dewas,4457.0,4000.0,457.0,11.4
+Soybean,2025-04-03,7,Mandsaur,Khandwa,4480.0,4000.0,480.0,12.0
+Soybean,2025-04-04,6,Mandsaur,Bhopal,4400.0,4081.0,319.0,7.8
+Soybean,2025-04-05,4,Ujjain,Bhopal,4366.0,4100.0,266.0,6.5
+Soybean,2025-04-07,7,Indore,Bhopal,6000.0,3990.0,2010.0,50.4
+Soybean,2025-04-08,5,Ujjain,Ratlam,4350.0,4180.0,170.0,4.1
+Soybean,2025-04-09,6,Ujjain,Bhopal,4480.0,4375.0,105.0,2.4
+Soybean,2025-04-11,6,Ratlam,Bhopal,4600.0,4324.0,276.0,6.4
+Soybean,2025-04-15,6,Ujjain,Bhopal,4600.0,4276.0,324.0,7.6
+Soybean,2025-04-16,7,Mandsaur,Khandwa,4600.0,4175.0,425.0,10.2
+Soybean,2025-04-17,5,Ujjain,Bhopal,4561.0,4281.0,280.0,6.5
+Soybean,2025-04-19,6,Ujjain,Dewas,4500.0,4200.0,300.0,7.1
+Soybean,2025-04-21,5,Ujjain,Dewas,4500.0,4100.0,400.0,9.8
+Soybean,2025-04-22,7,Ratlam,Dewas,4400.0,3800.0,600.0,15.8
+Soybean,2025-04-23,6,Ujjain,Dewas,4425.0,4100.0,325.0,7.9
+Soybean,2025-04-24,7,Ratlam,Khandwa,4375.0,4000.0,375.0,9.4
+Soybean,2025-04-25,6,Ujjain,Bhopal,4450.0,4225.0,225.0,5.3
+Soybean,2025-04-28,6,Indore,Khandwa,4305.0,4025.0,280.0,7.0
+Soybean,2025-04-29,6,Ujjain,Bhopal,4420.0,4120.0,300.0,7.3
+Soybean,2025-05-01,4,Khandwa,Indore,4564.0,2730.0,1834.0,67.2
+Soybean,2025-05-02,5,Ujjain,Dewas,4300.0,4100.0,200.0,4.9
+Soybean,2025-05-03,6,Ujjain,Bhopal,4430.0,4190.0,240.0,5.7
+Soybean,2025-05-05,7,Ujjain,Khandwa,4400.0,4000.0,400.0,10.0
+Soybean,2025-05-06,7,Ujjain,Dewas,4400.0,4000.0,400.0,10.0
+Soybean,2025-05-07,6,Mandsaur,Dewas,4340.0,3500.0,840.0,24.0
+Soybean,2025-05-08,6,Ujjain,Khandwa,4341.0,4000.0,341.0,8.5
+Soybean,2025-05-09,6,Ratlam,Dewas,4400.0,4000.0,400.0,10.0
+Soybean,2025-05-13,7,Indore,Khandwa,4400.0,4200.0,200.0,4.8
+Soybean,2025-05-14,7,Mandsaur,Khandwa,4501.0,4000.0,501.0,12.5
+Soybean,2025-05-15,6,Ujjain,Dewas,4300.0,3600.0,700.0,19.4
+Soybean,2025-05-16,7,Khandwa,Dewas,4900.0,4000.0,900.0,22.5
+Soybean,2025-05-17,6,Ujjain,Dewas,4325.0,3600.0,725.0,20.1
+Soybean,2025-05-19,6,Ujjain,Dewas,4281.0,4000.0,281.0,7.0
+Soybean,2025-05-20,5,Ratlam,Dewas,4300.0,4100.0,200.0,4.9
+Soybean,2025-05-21,6,Khandwa,Indore,4400.0,3380.0,1020.0,30.2
+Soybean,2025-05-22,6,Ujjain,Ratlam,4330.0,3950.0,380.0,9.6
+Soybean,2025-05-23,6,Ujjain,Khandwa,4290.0,3900.0,390.0,10.0
+Soybean,2025-05-26,7,Mandsaur,Ujjain,4300.0,4000.0,300.0,7.5
+Soybean,2025-05-27,5,Ratlam,Bhopal,4266.0,4011.0,255.0,6.4
+Soybean,2025-05-28,6,Ujjain,Bhopal,4350.0,4137.0,213.0,5.1
+Soybean,2025-05-30,7,Ujjain,Khandwa,4300.0,3850.0,450.0,11.7
+Soybean,2025-05-31,5,Ujjain,Indore,4280.0,4030.0,250.0,6.2
+Soybean,2025-06-02,6,Ujjain,Khandwa,4200.0,3900.0,300.0,7.7
+Soybean,2025-06-03,7,Ujjain,Khandwa,4300.0,3800.0,500.0,13.2
+Soybean,2025-06-04,4,Ratlam,Indore,4231.0,2740.0,1491.0,54.4
+Soybean,2025-06-05,6,Ujjain,Khandwa,4325.0,4000.0,325.0,8.1
+Soybean,2025-06-06,6,Ujjain,Bhopal,4300.0,4140.0,160.0,3.9
+Soybean,2025-06-09,7,Khandwa,Dewas,4627.0,4100.0,527.0,12.9
+Soybean,2025-06-10,7,Bhopal,Khandwa,4381.0,4000.0,381.0,9.5
+Soybean,2025-06-11,7,Khandwa,Bhopal,4787.0,4136.0,651.0,15.7
+Soybean,2025-06-12,7,Bhopal,Khandwa,4450.0,3800.0,650.0,17.1
+Soybean,2025-06-13,6,Bhopal,Dewas,4566.0,4100.0,466.0,11.4
+Soybean,2025-06-16,6,Indore,Dewas,4365.0,3900.0,465.0,11.9
+Soybean,2025-06-17,7,Bhopal,Khandwa,4311.0,3850.0,461.0,12.0
+Soybean,2025-06-18,6,Indore,Khandwa,4360.0,3950.0,410.0,10.4
+Soybean,2025-06-19,6,Indore,Khandwa,4330.0,3850.0,480.0,12.5
+Soybean,2025-06-20,6,Ujjain,Indore,4300.0,3900.0,400.0,10.3
+Soybean,2025-06-21,6,Indore,Khandwa,4375.0,4000.0,375.0,9.4
+Soybean,2025-06-23,5,Indore,Dewas,4340.0,4200.0,140.0,3.3
+Soybean,2025-06-24,5,Ujjain,Bhopal,4350.0,4121.0,229.0,5.6
+Soybean,2025-06-25,5,Bhopal,Indore,4290.0,3508.0,782.0,22.3
+Soybean,2025-06-26,6,Ujjain,Khandwa,4300.0,4100.0,200.0,4.9
+Soybean,2025-06-27,5,Ujjain,Bhopal,4350.0,4200.0,150.0,3.6
+Soybean,2025-06-30,6,Ujjain,Mandsaur,4300.0,4100.0,200.0,4.9
+Soybean,2025-07-01,7,Ujjain,Khandwa,4325.0,3960.0,365.0,9.2
+Soybean,2025-07-02,6,Ujjain,Bhopal,4290.0,4196.0,94.0,2.2
+Soybean,2025-07-03,6,Ujjain,Bhopal,4340.0,4180.0,160.0,3.8
+Soybean,2025-07-04,7,Ujjain,Khandwa,4331.0,4050.0,281.0,6.9
+Soybean,2025-07-05,6,Ujjain,Bhopal,4300.0,4169.0,131.0,3.1
+Soybean,2025-07-07,6,Ujjain,Ratlam,4340.0,4010.0,330.0,8.2
+Soybean,2025-07-08,7,Ujjain,Khandwa,4350.0,4050.0,300.0,7.4
+Soybean,2025-07-09,6,Ratlam,Dewas,4231.0,3700.0,531.0,14.4
+Soybean,2025-07-11,6,Ujjain,Dewas,4300.0,3800.0,500.0,13.2
+Soybean,2025-07-14,5,Ratlam,Indore,4300.0,4045.0,255.0,6.3
+Soybean,2025-07-15,5,Indore,Bhopal,4345.0,4197.0,148.0,3.5
+Soybean,2025-07-16,5,Ujjain,Dewas,4300.0,4250.0,50.0,1.2
+Soybean,2025-07-17,5,Ujjain,Bhopal,4300.0,4249.0,51.0,1.2
+Soybean,2025-07-18,6,Ratlam,Khandwa,4360.0,3800.0,560.0,14.7
+Soybean,2025-07-19,5,Ratlam,Bhopal,4390.0,4272.0,118.0,2.8
+Soybean,2025-07-21,7,Ratlam,Khandwa,4400.0,3900.0,500.0,12.8
+Soybean,2025-07-22,7,Ratlam,Khandwa,4450.0,4200.0,250.0,6.0
+Soybean,2025-07-23,7,Ratlam,Khandwa,4500.0,4150.0,350.0,8.4
+Soybean,2025-07-25,6,Ujjain,Mandsaur,4500.0,4400.0,100.0,2.3
+Soybean,2025-07-28,6,Mandsaur,Indore,4555.0,3950.0,605.0,15.3
+Soybean,2025-07-29,4,Dewas,Ratlam,4540.0,4400.0,140.0,3.2
+Soybean,2025-07-30,5,Ratlam,Dewas,4800.0,4600.0,200.0,4.3
+Soybean,2025-07-31,7,Mandsaur,Khandwa,4680.0,4100.0,580.0,14.1
+Soybean,2025-08-01,6,Mandsaur,Indore,4700.0,4500.0,200.0,4.4
+Soybean,2025-08-02,6,Mandsaur,Ujjain,4780.0,4600.0,180.0,3.9
+Soybean,2025-08-04,4,Indore,Bhopal,4800.0,4470.0,330.0,7.4
+Soybean,2025-08-05,6,Bhopal,Indore,4853.0,4200.0,653.0,15.5
+Soybean,2025-08-06,6,Indore,Ratlam,4750.0,4280.0,470.0,11.0
+Soybean,2025-08-07,6,Ratlam,Bhopal,4850.0,4685.0,165.0,3.5
+Soybean,2025-08-08,6,Bhopal,Indore,4836.0,4650.0,186.0,4.0
+Soybean,2025-08-11,5,Bhopal,Ratlam,4744.0,4300.0,444.0,10.3
+Soybean,2025-08-12,6,Dewas,Ratlam,4840.0,4765.0,75.0,1.6
+Soybean,2025-08-13,7,Ratlam,Khandwa,4825.0,4675.0,150.0,3.2
+Soybean,2025-08-14,6,Indore,Bhopal,4800.0,4321.0,479.0,11.1
+Soybean,2025-08-18,4,Ratlam,Bhopal,4617.0,4200.0,417.0,9.9
+Soybean,2025-08-19,6,Ujjain,Khandwa,4750.0,4300.0,450.0,10.5
+Soybean,2025-08-20,5,Indore,Bhopal,4700.0,4200.0,500.0,11.9
+Soybean,2025-08-21,6,Bhopal,Khandwa,4667.0,4400.0,267.0,6.1
+Soybean,2025-08-22,5,Ujjain,Indore,4690.0,4580.0,110.0,2.4
+Soybean,2025-08-25,7,Ujjain,Khandwa,4700.0,4200.0,500.0,11.9
+Soybean,2025-08-26,6,Ujjain,Bhopal,4700.0,4500.0,200.0,4.4
+Soybean,2025-08-28,7,Ujjain,Khandwa,4656.0,4400.0,256.0,5.8
+Soybean,2025-08-29,5,Ujjain,Dewas,4626.0,4200.0,426.0,10.1
+Soybean,2025-08-30,4,Ujjain,Indore,4560.0,4490.0,70.0,1.6
+Soybean,2025-09-01,4,Ujjain,Bhopal,4551.0,4402.0,149.0,3.4
+Soybean,2025-09-02,6,Ujjain,Bhopal,4601.0,4437.0,164.0,3.7
+Soybean,2025-09-03,4,Indore,Bhopal,4605.0,4417.0,188.0,4.3
+Soybean,2025-09-04,5,Ujjain,Dewas,4590.0,4200.0,390.0,9.3
+Soybean,2025-09-08,5,Ratlam,Bhopal,4550.0,4314.0,236.0,5.5
+Soybean,2025-09-09,5,Ujjain,Dewas,4552.0,4400.0,152.0,3.5
+Soybean,2025-09-10,4,Bhopal,Dewas,4459.0,4300.0,159.0,3.7
+Soybean,2025-09-11,4,Indore,Bhopal,4425.0,4299.0,126.0,2.9
+Soybean,2025-09-12,6,Bhopal,Khandwa,6800.0,3985.0,2815.0,70.6
+Soybean,2025-09-15,5,Ujjain,Dewas,4400.0,3500.0,900.0,25.7
+Soybean,2025-09-16,5,Bhopal,Indore,4530.0,3100.0,1430.0,46.1
+Soybean,2025-09-17,6,Mandsaur,Ratlam,4500.0,3000.0,1500.0,50.0
+Soybean,2025-09-18,7,Dewas,Indore,4540.0,3500.0,1040.0,29.7
+Soybean,2025-09-19,5,Ujjain,Indore,4641.0,3480.0,1161.0,33.4
+Soybean,2025-09-20,4,Ujjain,Mandsaur,4500.0,3550.0,950.0,26.8
+Soybean,2025-09-23,6,Ujjain,Ratlam,4440.0,3000.0,1440.0,48.0
+Soybean,2025-09-25,6,Khandwa,Ujjain,3931.0,3200.0,731.0,22.8
+Soybean,2025-09-26,6,Bhopal,Ratlam,4454.0,3400.0,1054.0,31.0
+Soybean,2025-09-27,4,Dewas,Khandwa,3999.0,3200.0,799.0,25.0
+Soybean,2025-09-28,4,Dewas,Ujjain,4150.0,3300.0,850.0,25.8
+Soybean,2025-09-29,6,Dewas,Ratlam,4000.0,3500.0,500.0,14.3
+Soybean,2025-09-30,4,Dewas,Indore,4000.0,3400.0,600.0,17.6
+Soybean,2025-10-03,6,Indore,Dewas,4100.0,3400.0,700.0,20.6
+Soybean,2025-10-04,7,Ujjain,Indore,4000.0,3300.0,700.0,21.2
+Soybean,2025-10-06,5,Ratlam,Ujjain,4000.0,3000.0,1000.0,33.3
+Soybean,2025-10-07,6,Ujjain,Dewas,4080.0,3500.0,580.0,16.6
+Soybean,2025-10-08,5,Khandwa,Ujjain,5151.0,3500.0,1651.0,47.2
+Soybean,2025-10-09,5,Mandsaur,Khandwa,4400.0,3900.0,500.0,12.8
+Soybean,2025-10-10,4,Ujjain,Khandwa,4371.0,3800.0,571.0,15.0
+Soybean,2025-10-12,4,Ujjain,Dewas,3900.0,3500.0,400.0,11.4
+Soybean,2025-10-13,4,Ujjain,Indore,4000.0,3500.0,500.0,14.3
+Soybean,2025-10-14,4,Ujjain,Indore,4200.0,3600.0,600.0,16.7
+Soybean,2025-10-15,6,Ujjain,Khandwa,4000.0,3800.0,200.0,5.3
+Soybean,2025-10-16,5,Ratlam,Khandwa,4300.0,3800.0,500.0,13.2
+Soybean,2025-10-17,5,Khandwa,Indore,4644.0,3600.0,1044.0,29.0
+Soybean,2025-10-23,4,Ratlam,Indore,4100.0,3600.0,500.0,13.9
+Soybean,2025-10-28,4,Ujjain,Bhopal,4200.0,3800.0,400.0,10.5
+Soybean,2025-10-31,4,Ujjain,Khandwa,4000.0,3800.0,200.0,5.3
+Soybean,2025-11-01,4,Ratlam,Bhopal,4200.0,3850.0,350.0,9.1
+Soybean,2025-11-03,4,Khandwa,Ratlam,4850.0,3900.0,950.0,24.4
+Soybean,2025-12-04,4,Ujjain,Khandwa,4500.0,4271.0,229.0,5.4
+Soybean,2025-12-05,5,Ujjain,Mandsaur,4500.0,4000.0,500.0,12.5
+Soybean,2025-12-06,5,Ujjain,Mandsaur,4500.0,4100.0,400.0,9.8
+Soybean,2025-12-17,4,Ujjain,Ratlam,4400.0,4000.0,400.0,10.0
+Soybean,2025-12-20,4,Ujjain,Dewas,4630.0,4400.0,230.0,5.2
+Soybean,2025-12-22,4,Ujjain,Ratlam,4600.0,4200.0,400.0,9.5
+Soybean,2026-01-02,4,Ratlam,Khandwa,4926.0,4450.0,476.0,10.7
+Soybean,2026-01-03,5,Bhopal,Mandsaur,4714.0,4500.0,214.0,4.8
+Soybean,2026-01-07,4,Ujjain,Ratlam,5170.0,4600.0,570.0,12.4
+Soybean,2026-01-08,5,Ujjain,Khandwa,5190.0,4425.0,765.0,17.3
+Soybean,2026-01-20,4,Ujjain,Bhopal,5400.0,5100.0,300.0,5.9
+Soybean,2026-01-23,4,Indore,Khandwa,5350.0,4551.0,799.0,17.6
+Soybean,2026-01-28,5,Ratlam,Dewas,5700.0,5500.0,200.0,3.6
+Soybean,2026-01-31,4,Ujjain,Bhopal,5740.0,5466.0,274.0,5.0
+Soybean,2026-02-02,4,Khandwa,Indore,6050.0,5550.0,500.0,9.0
+Soybean,2026-02-11,4,Ratlam,Bhopal,5200.0,5041.0,159.0,3.2
+Soybean,2026-02-13,4,Bhopal,Mandsaur,5401.0,5200.0,201.0,3.9
+Soybean,2026-02-16,5,Khandwa,Dewas,5947.0,4800.0,1147.0,23.9
+Soybean,2026-02-23,5,Mandsaur,Ratlam,5591.0,4750.0,841.0,17.7
+Soybean,2026-03-30,4,Ratlam,Indore,5850.0,4100.0,1750.0,42.7
+Soybean,2026-04-10,4,Ratlam,Ujjain,5625.0,5580.0,45.0,0.8
+Wheat,2025-01-01,6,Bhopal,Dewas,3251.0,2811.0,440.0,15.7
+Wheat,2025-01-02,7,Mandsaur,Dewas,3140.0,2900.0,240.0,8.3
+Wheat,2025-01-03,6,Ratlam,Dewas,3150.0,2871.0,279.0,9.7
+Wheat,2025-01-04,6,Ratlam,Indore,3260.0,3000.0,260.0,8.7
+Wheat,2025-01-06,5,Indore,Mandsaur,3088.0,2900.0,188.0,6.5
+Wheat,2025-01-07,7,Ujjain,Bhopal,4011.0,2970.0,1041.0,35.1
+Wheat,2025-01-08,7,Ratlam,Dewas,3184.0,2941.0,243.0,8.3
+Wheat,2025-01-09,5,Indore,Ratlam,3165.0,3100.0,65.0,2.1
+Wheat,2025-01-10,7,Ratlam,Khandwa,3273.0,2560.0,713.0,27.9
+Wheat,2025-01-13,6,Indore,Dewas,3241.0,3000.0,241.0,8.0
+Wheat,2025-01-15,6,Ratlam,Ujjain,3191.0,3140.0,51.0,1.6
+Wheat,2025-01-16,6,Indore,Dewas,3250.0,2970.0,280.0,9.4
+Wheat,2025-01-17,6,Indore,Dewas,3141.0,2950.0,191.0,6.5
+Wheat,2025-01-18,6,Indore,Mandsaur,3181.0,2900.0,281.0,9.7
+Wheat,2025-01-20,6,Mandsaur,Ratlam,3180.0,3000.0,180.0,6.0
+Wheat,2025-01-21,6,Indore,Dewas,3198.0,2950.0,248.0,8.4
+Wheat,2025-01-22,6,Mandsaur,Ujjain,3231.0,3000.0,231.0,7.7
+Wheat,2025-01-23,4,Bhopal,Dewas,3125.0,3070.0,55.0,1.8
+Wheat,2025-01-24,5,Indore,Ujjain,3171.0,2900.0,271.0,9.3
+Wheat,2025-01-27,6,Indore,Khandwa,3141.0,2650.0,491.0,18.5
+Wheat,2025-01-28,5,Ratlam,Indore,3140.0,2952.0,188.0,6.4
+Wheat,2025-01-29,4,Bhopal,Ujjain,3000.0,2425.0,575.0,23.7
+Wheat,2025-01-30,6,Indore,Ratlam,3000.0,2800.0,200.0,7.1
+Wheat,2025-01-31,7,Ratlam,Bhopal,3100.0,2700.0,400.0,14.8
+Wheat,2025-02-01,5,Ratlam,Bhopal,3100.0,2700.0,400.0,14.8
+Wheat,2025-02-03,6,Ratlam,Ujjain,2975.0,2395.0,580.0,24.2
+Wheat,2025-02-04,6,Bhopal,Indore,3081.0,2650.0,431.0,16.3
+Wheat,2025-02-05,5,Ratlam,Bhopal,3060.0,2850.0,210.0,7.4
+Wheat,2025-02-06,5,Bhopal,Indore,3061.0,2700.0,361.0,13.4
+Wheat,2025-02-07,6,Bhopal,Dewas,3102.0,2900.0,202.0,7.0
+Wheat,2025-02-10,5,Ujjain,Indore,3030.0,2800.0,230.0,8.2
+Wheat,2025-02-11,5,Bhopal,Ujjain,3237.0,3000.0,237.0,7.9
+Wheat,2025-02-12,4,Bhopal,Dewas,3260.0,2990.0,270.0,9.0
+Wheat,2025-02-13,6,Bhopal,Ujjain,3900.0,2800.0,1100.0,39.3
+Wheat,2025-02-14,6,Dewas,Ujjain,3150.0,2400.0,750.0,31.3
+Wheat,2025-02-15,5,Indore,Bhopal,3118.0,3076.0,42.0,1.4
+Wheat,2025-02-17,6,Bhopal,Khandwa,3260.0,2900.0,360.0,12.4
+Wheat,2025-02-18,5,Bhopal,Ujjain,3259.0,3100.0,159.0,5.1
+Wheat,2025-02-19,6,Ujjain,Khandwa,3201.0,2900.0,301.0,10.4
+Wheat,2025-02-20,6,Bhopal,Khandwa,3256.0,2900.0,356.0,12.3
+Wheat,2025-02-21,7,Bhopal,Khandwa,3281.0,2900.0,381.0,13.1
+Wheat,2025-02-22,4,Indore,Ujjain,3222.0,2390.0,832.0,34.8
+Wheat,2025-02-24,6,Indore,Ujjain,3142.0,2800.0,342.0,12.2
+Wheat,2025-02-25,7,Indore,Dewas,3086.0,2800.0,286.0,10.2
+Wheat,2025-02-27,6,Bhopal,Ujjain,2960.0,2400.0,560.0,23.3
+Wheat,2025-02-28,6,Indore,Khandwa,3181.0,2700.0,481.0,17.8
+Wheat,2025-03-01,6,Indore,Ujjain,2946.0,2500.0,446.0,17.8
+Wheat,2025-03-03,7,Indore,Dewas,2815.0,2500.0,315.0,12.6
+Wheat,2025-03-04,6,Indore,Dewas,2800.0,2550.0,250.0,9.8
+Wheat,2025-03-05,7,Indore,Khandwa,2750.0,2525.0,225.0,8.9
+Wheat,2025-03-06,7,Ratlam,Indore,2700.0,2500.0,200.0,8.0
+Wheat,2025-03-07,6,Ratlam,Khandwa,2811.0,2508.0,303.0,12.1
+Wheat,2025-03-08,5,Ratlam,Dewas,2700.0,2400.0,300.0,12.5
+Wheat,2025-03-09,5,Bhopal,Dewas,3050.0,2400.0,650.0,27.1
+Wheat,2025-03-10,7,Ratlam,Dewas,2750.0,2400.0,350.0,14.6
+Wheat,2025-03-11,6,Ratlam,Ujjain,2700.0,2500.0,200.0,8.0
+Wheat,2025-03-12,6,Ratlam,Ujjain,2880.0,2500.0,380.0,15.2
+Wheat,2025-03-13,6,Khandwa,Dewas,2600.0,2400.0,200.0,8.3
+Wheat,2025-03-15,6,Indore,Khandwa,2600.0,2450.0,150.0,6.1
+Wheat,2025-03-17,7,Indore,Ujjain,2525.0,2400.0,125.0,5.2
+Wheat,2025-03-18,7,Mandsaur,Ujjain,2550.0,2350.0,200.0,8.5
+Wheat,2025-03-20,7,Khandwa,Dewas,2601.0,2400.0,201.0,8.4
+Wheat,2025-03-21,7,Ratlam,Ujjain,2640.0,2400.0,240.0,10.0
+Wheat,2025-03-22,5,Khandwa,Dewas,2601.0,2375.0,226.0,9.5
+Wheat,2025-03-24,6,Ratlam,Ujjain,2600.0,2400.0,200.0,8.3
+Wheat,2025-03-25,7,Ratlam,Khandwa,2590.0,2350.0,240.0,10.2
+Wheat,2025-03-26,6,Ratlam,Ujjain,2500.0,2350.0,150.0,6.4
+Wheat,2025-03-27,7,Ratlam,Khandwa,2650.0,2300.0,350.0,15.2
+Wheat,2025-03-28,6,Ratlam,Ujjain,2650.0,2425.0,225.0,9.3
+Wheat,2025-03-29,5,Ratlam,Ujjain,2575.0,2425.0,150.0,6.2
+Wheat,2025-03-31,5,Ratlam,Bhopal,2500.0,2203.0,297.0,13.5
+Wheat,2025-04-02,6,Mandsaur,Ujjain,2530.0,2400.0,130.0,5.4
+Wheat,2025-04-03,7,Ratlam,Dewas,2600.0,2400.0,200.0,8.3
+Wheat,2025-04-04,7,Bhopal,Ujjain,2552.0,2400.0,152.0,6.3
+Wheat,2025-04-05,7,Mandsaur,Ujjain,2611.0,2425.0,186.0,7.7
+Wheat,2025-04-06,4,Ratlam,Dewas,2941.0,2400.0,541.0,22.5
+Wheat,2025-04-07,7,Ratlam,Indore,3000.0,2400.0,600.0,25.0
+Wheat,2025-04-08,7,Ratlam,Dewas,2700.0,2460.0,240.0,9.8
+Wheat,2025-04-09,7,Khandwa,Ujjain,2565.0,2450.0,115.0,4.7
+Wheat,2025-04-10,6,Ratlam,Ujjain,2565.0,2400.0,165.0,6.9
+Wheat,2025-04-11,7,Ratlam,Ujjain,2600.0,2440.0,160.0,6.6
+Wheat,2025-04-12,5,Indore,Ujjain,2570.0,2400.0,170.0,7.1
+Wheat,2025-04-13,4,Dewas,Ujjain,2730.0,2400.0,330.0,13.8
+Wheat,2025-04-14,5,Ratlam,Dewas,2600.0,2350.0,250.0,10.6
+Wheat,2025-04-15,6,Ratlam,Mandsaur,2650.0,2491.0,159.0,6.4
+Wheat,2025-04-16,7,Ratlam,Indore,2580.0,2450.0,130.0,5.3
+Wheat,2025-04-17,7,Indore,Khandwa,2580.0,2450.0,130.0,5.3
+Wheat,2025-04-18,4,Ratlam,Dewas,2600.0,2490.0,110.0,4.4
+Wheat,2025-04-19,6,Bhopal,Dewas,2640.0,2400.0,240.0,10.0
+Wheat,2025-04-20,4,Ratlam,Dewas,2650.0,2300.0,350.0,15.2
+Wheat,2025-04-21,5,Bhopal,Dewas,2725.0,2500.0,225.0,9.0
+Wheat,2025-04-22,7,Bhopal,Ujjain,2700.0,2470.0,230.0,9.3
+Wheat,2025-04-23,6,Indore,Mandsaur,2580.0,2400.0,180.0,7.5
+Wheat,2025-04-24,7,Ratlam,Mandsaur,2700.0,2390.0,310.0,13.0
+Wheat,2025-04-25,7,Indore,Ujjain,2586.0,2440.0,146.0,6.0
+Wheat,2025-04-26,5,Dewas,Ujjain,2725.0,2425.0,300.0,12.4
+Wheat,2025-04-28,7,Ratlam,Indore,2600.0,2400.0,200.0,8.3
+Wheat,2025-04-29,7,Bhopal,Mandsaur,2700.0,2400.0,300.0,12.5
+Wheat,2025-04-30,4,Dewas,Ujjain,2675.0,2375.0,300.0,12.6
+Wheat,2025-05-01,7,Bhopal,Ujjain,2638.0,2425.0,213.0,8.8
+Wheat,2025-05-02,5,Bhopal,Ujjain,2700.0,2450.0,250.0,10.2
+Wheat,2025-05-03,6,Bhopal,Indore,2900.0,2400.0,500.0,20.8
+Wheat,2025-05-05,7,Ratlam,Khandwa,2600.0,2400.0,200.0,8.3
+Wheat,2025-05-06,7,Ratlam,Khandwa,2741.0,2500.0,241.0,9.6
+Wheat,2025-05-07,7,Ratlam,Ujjain,2776.0,2400.0,376.0,15.7
+Wheat,2025-05-08,5,Bhopal,Ujjain,2639.0,2500.0,139.0,5.6
+Wheat,2025-05-09,7,Ratlam,Khandwa,2800.0,2530.0,270.0,10.7
+Wheat,2025-05-10,4,Bhopal,Ujjain,2610.0,2425.0,185.0,7.6
+Wheat,2025-05-13,7,Ratlam,Khandwa,2690.0,2500.0,190.0,7.6
+Wheat,2025-05-14,6,Ratlam,Bhopal,2780.0,2525.0,255.0,10.1
+Wheat,2025-05-15,6,Ratlam,Ujjain,2770.0,2550.0,220.0,8.6
+Wheat,2025-05-16,5,Ratlam,Indore,2600.0,2535.0,65.0,2.6
+Wheat,2025-05-17,5,Indore,Dewas,2638.0,2500.0,138.0,5.5
+Wheat,2025-05-19,5,Ratlam,Dewas,2790.0,2500.0,290.0,11.6
+Wheat,2025-05-20,7,Bhopal,Mandsaur,2711.0,2400.0,311.0,13.0
+Wheat,2025-05-21,6,Bhopal,Ujjain,2616.0,2500.0,116.0,4.6
+Wheat,2025-05-22,7,Ujjain,Khandwa,2600.0,2525.0,75.0,3.0
+Wheat,2025-05-23,6,Ratlam,Ujjain,2590.0,2450.0,140.0,5.7
+Wheat,2025-05-26,4,Dewas,Ujjain,2600.0,2450.0,150.0,6.1
+Wheat,2025-05-27,5,Bhopal,Ujjain,2635.0,2550.0,85.0,3.3
+Wheat,2025-05-28,6,Ratlam,Dewas,2730.0,2500.0,230.0,9.2
+Wheat,2025-05-29,4,Ratlam,Bhopal,3025.0,2535.0,490.0,19.3
+Wheat,2025-05-30,6,Bhopal,Ujjain,2600.0,2450.0,150.0,6.1
+Wheat,2025-05-31,5,Bhopal,Ujjain,2640.0,2400.0,240.0,10.0
+Wheat,2025-06-02,7,Ratlam,Ujjain,2600.0,2400.0,200.0,8.3
+Wheat,2025-06-03,5,Ratlam,Ujjain,2681.0,2480.0,201.0,8.1
+Wheat,2025-06-05,5,Ratlam,Ujjain,2600.0,2500.0,100.0,4.0
+Wheat,2025-06-06,5,Ratlam,Ujjain,2600.0,2521.0,79.0,3.1
+Wheat,2025-06-09,6,Ratlam,Khandwa,2620.0,2500.0,120.0,4.8
+Wheat,2025-06-10,5,Ratlam,Bhopal,2580.0,2527.0,53.0,2.1
+Wheat,2025-06-11,6,Indore,Mandsaur,3105.0,2500.0,605.0,24.2
+Wheat,2025-06-12,6,Indore,Dewas,2636.0,2481.0,155.0,6.2
+Wheat,2025-06-13,6,Indore,Mandsaur,2600.0,2480.0,120.0,4.8
+Wheat,2025-06-16,6,Indore,Dewas,2573.0,2440.0,133.0,5.5
+Wheat,2025-06-17,6,Bhopal,Dewas,2552.0,2450.0,102.0,4.2
+Wheat,2025-06-18,6,Indore,Dewas,2580.0,2400.0,180.0,7.5
+Wheat,2025-06-19,6,Mandsaur,Dewas,2631.0,2400.0,231.0,9.6
+Wheat,2025-06-20,6,Ratlam,Indore,2580.0,2450.0,130.0,5.3
+Wheat,2025-06-21,5,Ratlam,Dewas,2640.0,2450.0,190.0,7.8
+Wheat,2025-06-23,6,Mandsaur,Ujjain,2573.0,2400.0,173.0,7.2
+Wheat,2025-06-24,6,Dewas,Mandsaur,2600.0,2200.0,400.0,18.2
+Wheat,2025-06-25,5,Dewas,Khandwa,2712.0,2500.0,212.0,8.5
+Wheat,2025-06-26,7,Khandwa,Ujjain,3251.0,2400.0,851.0,35.5
+Wheat,2025-06-27,6,Indore,Mandsaur,2612.0,2400.0,212.0,8.8
+Wheat,2025-06-28,4,Dewas,Ujjain,2661.0,2400.0,261.0,10.9
+Wheat,2025-06-30,6,Indore,Dewas,2581.0,2450.0,131.0,5.3
+Wheat,2025-07-01,5,Indore,Dewas,2599.0,2440.0,159.0,6.5
+Wheat,2025-07-02,7,Bhopal,Khandwa,2703.0,2500.0,203.0,8.1
+Wheat,2025-07-03,6,Ratlam,Dewas,2554.0,2445.0,109.0,4.5
+Wheat,2025-07-04,5,Bhopal,Dewas,2695.0,2450.0,245.0,10.0
+Wheat,2025-07-05,5,Ratlam,Dewas,2690.0,2450.0,240.0,9.8
+Wheat,2025-07-07,5,Bhopal,Ratlam,2580.0,2380.0,200.0,8.4
+Wheat,2025-07-08,6,Bhopal,Dewas,2650.0,2400.0,250.0,10.4
+Wheat,2025-07-09,6,Bhopal,Dewas,2625.0,2430.0,195.0,8.0
+Wheat,2025-07-10,4,Bhopal,Ujjain,2699.0,2400.0,299.0,12.5
+Wheat,2025-07-11,6,Ratlam,Ujjain,2700.0,2450.0,250.0,10.2
+Wheat,2025-07-14,5,Ratlam,Dewas,2700.0,2430.0,270.0,11.1
+Wheat,2025-07-15,7,Ratlam,Khandwa,2640.0,2450.0,190.0,7.8
+Wheat,2025-07-16,6,Ratlam,Bhopal,2830.0,2480.0,350.0,14.1
+Wheat,2025-07-17,7,Bhopal,Khandwa,2750.0,2531.0,219.0,8.7
+Wheat,2025-07-18,6,Ratlam,Dewas,2650.0,2471.0,179.0,7.2
+Wheat,2025-07-19,6,Bhopal,Dewas,2690.0,2500.0,190.0,7.6
+Wheat,2025-07-21,7,Ratlam,Dewas,2745.0,2515.0,230.0,9.1
+Wheat,2025-07-22,7,Ratlam,Dewas,2710.0,2500.0,210.0,8.4
+Wheat,2025-07-23,7,Ratlam,Ujjain,2840.0,2582.0,258.0,10.0
+Wheat,2025-07-25,5,Ratlam,Indore,3000.0,2670.0,330.0,12.4
+Wheat,2025-07-28,5,Ratlam,Bhopal,2901.0,2597.0,304.0,11.7
+Wheat,2025-07-29,4,Ratlam,Bhopal,2800.0,2626.0,174.0,6.6
+Wheat,2025-07-30,7,Ratlam,Khandwa,2785.0,2260.0,525.0,23.2
+Wheat,2025-07-31,6,Ratlam,Khandwa,2925.0,2600.0,325.0,12.5
+Wheat,2025-08-01,6,Ratlam,Ujjain,2925.0,2500.0,425.0,17.0
+Wheat,2025-08-02,6,Ratlam,Ujjain,3000.0,2600.0,400.0,15.4
+Wheat,2025-08-04,5,Ratlam,Dewas,3000.0,2600.0,400.0,15.4
+Wheat,2025-08-05,7,Ratlam,Khandwa,2900.0,2260.0,640.0,28.3
+Wheat,2025-08-06,6,Ujjain,Bhopal,2850.0,2646.0,204.0,7.7
+Wheat,2025-08-07,6,Ratlam,Ujjain,2850.0,2580.0,270.0,10.5
+Wheat,2025-08-08,6,Indore,Ujjain,2789.0,2650.0,139.0,5.2
+Wheat,2025-08-11,7,Ujjain,Khandwa,2807.0,2280.0,527.0,23.1
+Wheat,2025-08-12,7,Ujjain,Khandwa,2818.0,2300.0,518.0,22.5
+Wheat,2025-08-13,7,Ratlam,Khandwa,2800.0,2600.0,200.0,7.7
+Wheat,2025-08-14,6,Ratlam,Ujjain,2920.0,2350.0,570.0,24.3
+Wheat,2025-08-18,6,Ratlam,Dewas,2940.0,2595.0,345.0,13.3
+Wheat,2025-08-19,6,Ratlam,Dewas,2940.0,2600.0,340.0,13.1
+Wheat,2025-08-20,6,Indore,Ujjain,2756.0,2600.0,156.0,6.0
+Wheat,2025-08-21,5,Ratlam,Dewas,2950.0,2600.0,350.0,13.5
+Wheat,2025-08-22,6,Bhopal,Ratlam,2750.0,2400.0,350.0,14.6
+Wheat,2025-08-25,5,Ratlam,Bhopal,2950.0,2650.0,300.0,11.3
+Wheat,2025-08-26,6,Ratlam,Khandwa,2930.0,2600.0,330.0,12.7
+Wheat,2025-08-28,5,Ratlam,Ujjain,2800.0,2680.0,120.0,4.5
+Wheat,2025-08-29,5,Ujjain,Dewas,2840.0,2600.0,240.0,9.2
+Wheat,2025-08-30,5,Ratlam,Dewas,2956.0,2700.0,256.0,9.5
+Wheat,2025-09-01,5,Ratlam,Dewas,2850.0,2600.0,250.0,9.6
+Wheat,2025-09-02,5,Ratlam,Dewas,2901.0,2690.0,211.0,7.8
+Wheat,2025-09-03,5,Ujjain,Bhopal,3072.0,2641.0,431.0,16.3
+Wheat,2025-09-04,5,Ratlam,Bhopal,2900.0,2576.0,324.0,12.6
+Wheat,2025-09-05,4,Indore,Ujjain,2762.0,2300.0,462.0,20.1
+Wheat,2025-09-08,5,Ratlam,Dewas,2790.0,2600.0,190.0,7.3
+Wheat,2025-09-09,6,Ratlam,Dewas,2800.0,2600.0,200.0,7.7
+Wheat,2025-09-10,5,Ratlam,Mandsaur,2800.0,2611.0,189.0,7.2
+Wheat,2025-09-11,6,Ratlam,Khandwa,2780.0,2551.0,229.0,9.0
+Wheat,2025-09-12,5,Indore,Bhopal,2708.0,2576.0,132.0,5.1
+Wheat,2025-09-15,7,Ratlam,Khandwa,2850.0,2550.0,300.0,11.8
+Wheat,2025-09-16,7,Ratlam,Ujjain,2840.0,2500.0,340.0,13.6
+Wheat,2025-09-17,6,Indore,Ratlam,2680.0,2540.0,140.0,5.5
+Wheat,2025-09-18,6,Bhopal,Mandsaur,2857.0,2571.0,286.0,11.1
+Wheat,2025-09-19,6,Ratlam,Dewas,2740.0,2520.0,220.0,8.7
+Wheat,2025-09-20,7,Bhopal,Dewas,2881.0,2500.0,381.0,15.2
+Wheat,2025-09-23,5,Indore,Dewas,2662.0,2500.0,162.0,6.5
+Wheat,2025-09-24,5,Ratlam,Indore,2750.0,2470.0,280.0,11.3
+Wheat,2025-09-25,6,Ratlam,Ujjain,2855.0,2501.0,354.0,14.2
+Wheat,2025-09-26,6,Ratlam,Khandwa,2750.0,2600.0,150.0,5.8
+Wheat,2025-09-29,6,Ratlam,Mandsaur,2760.0,2500.0,260.0,10.4
+Wheat,2025-10-03,5,Ratlam,Dewas,2780.0,2400.0,380.0,15.8
+Wheat,2025-10-04,6,Ratlam,Indore,2800.0,2452.0,348.0,14.2
+Wheat,2025-10-06,6,Indore,Bhopal,2704.0,2476.0,228.0,9.2
+Wheat,2025-10-07,4,Bhopal,Ujjain,2824.0,2450.0,374.0,15.3
+Wheat,2025-10-08,6,Ratlam,Bhopal,2850.0,2450.0,400.0,16.3
+Wheat,2025-10-09,6,Bhopal,Dewas,2860.0,2600.0,260.0,10.0
+Wheat,2025-10-10,5,Ratlam,Ujjain,3248.0,2501.0,747.0,29.9
+Wheat,2025-10-13,7,Ratlam,Ujjain,2760.0,2400.0,360.0,15.0
+Wheat,2025-10-14,6,Ratlam,Dewas,2780.0,2450.0,330.0,13.5
+Wheat,2025-10-15,6,Ratlam,Bhopal,2780.0,2455.0,325.0,13.2
+Wheat,2025-10-16,6,Mandsaur,Ujjain,2830.0,2400.0,430.0,17.9
+Wheat,2025-10-17,5,Ujjain,Dewas,2667.0,2450.0,217.0,8.9
+Wheat,2025-10-28,5,Ratlam,Indore,2770.0,2500.0,270.0,10.8
+Wheat,2025-11-03,4,Indore,Ujjain,2660.0,2400.0,260.0,10.8
+Wheat,2025-12-20,4,Indore,Dewas,2772.0,2400.0,372.0,15.5
+Wheat,2025-12-22,4,Dewas,Bhopal,2660.0,2440.0,220.0,9.0
+Wheat,2026-01-02,5,Ratlam,Dewas,2752.0,2570.0,182.0,7.1
+Wheat,2026-01-06,5,Bhopal,Khandwa,2700.0,2200.0,500.0,22.7
+Wheat,2026-01-07,5,Bhopal,Ujjain,2670.0,2525.0,145.0,5.7
+Wheat,2026-01-08,4,Ratlam,Dewas,2901.0,2500.0,401.0,16.0
+Wheat,2026-01-13,4,Ratlam,Dewas,2990.0,2550.0,440.0,17.3
+Wheat,2026-01-16,4,Khandwa,Dewas,2600.0,2570.0,30.0,1.2
+Wheat,2026-01-17,4,Ratlam,Ujjain,2760.0,2518.0,242.0,9.6
+Wheat,2026-01-28,5,Ratlam,Khandwa,2839.0,2411.0,428.0,17.8
+Wheat,2026-01-31,4,Ujjain,Bhopal,2679.0,2440.0,239.0,9.8
+Wheat,2026-02-07,4,Bhopal,Mandsaur,2541.0,2400.0,141.0,5.9
+Wheat,2026-02-28,5,Indore,Ratlam,2240.0,2000.0,240.0,12.0
+Wheat,2026-03-14,5,Khandwa,Ujjain,2750.0,2100.0,650.0,31.0
+Wheat,2026-03-25,4,Bhopal,Ujjain,2500.0,2200.0,300.0,13.6
+Wheat,2026-03-26,5,Ratlam,Ujjain,2560.0,2100.0,460.0,21.9
+Wheat,2026-03-28,4,Ratlam,Bhopal,2500.0,2105.0,395.0,18.8
+Wheat,2026-03-30,5,Indore,Dewas,2800.0,2200.0,600.0,27.3
+Wheat,2026-04-03,5,Dewas,Indore,2410.0,2241.0,169.0,7.5
+Wheat,2026-04-08,4,Mandsaur,Khandwa,2407.0,2200.0,207.0,9.4
+Wheat,2026-04-10,4,Indore,Dewas,2491.0,2200.0,291.0,13.2
+Wheat,2026-04-13,4,Bhopal,Mandsaur,2721.0,2200.0,521.0,23.7
