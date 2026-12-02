@@ -1,0 +1,18 @@
+# MandiSense .gitignore — what stays out of the repo (and why)
+
+# Raw Agmarknet parquets (65.8 MB + 7.3 MB, all-India) — too big for the repo.
+# Download them per DATA_SOURCES.md §1 (Kaggle/HF mirror, SHA-256 verified).
+data/raw/*.parquet
+
+# Generated SQLite warehouse (4.3 MB) — build it locally with:
+#   python -m mandisense.cli init && python -m mandisense.cli load
+data/warehouse/*.db
+data/warehouse/*.db-journal
+data/warehouse/run_log.jsonl
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
