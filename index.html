@@ -228,8 +228,20 @@ var DATA = {"meta":{"project":"MandiSense — MP Mandi Price Intelligence","dens
 <script>
 "use strict";
 /* ---------- helpers ---------- */
-var HI_M = DATA.hi.mandi, HI_C = DATA.hi.crop, HI_MO = DATA.hi.months, EN_MO = DATA.hi.months_en;
-var MSP = {}; Object.keys(DATA.msp_reference).forEach(function(k){ MSP[k]=DATA.msp_reference[k].msp; });
+var HI_M, HI_C, HI_MO, EN_MO;
+var MSP = {};
+var FOOT_HI = "", FOOT_EN = "";
+function refreshDerived(){
+  HI_M = DATA.hi.mandi; HI_C = DATA.hi.crop; HI_MO = DATA.hi.months; EN_MO = DATA.hi.months_en;
+  MSP = {}; Object.keys(DATA.msp_reference).forEach(function(k){ MSP[k]=DATA.msp_reference[k].msp; });
+  var _ld = (DATA.meta.latest_data_date || "").split("-");
+  var _ldDay = parseInt(_ld[2], 10);
+  var _ldMon = parseInt(_ld[1], 10);
+  var _ldYear = _ld[0];
+  FOOT_HI = "स्रोत: Agmarknet (कृषि मंत्रालय) · data.gov.in — आँकड़े: 1 जनवरी 2025 – 20 अप्रैल 2026 · ताज़ा भाव: " + _ldDay + " " + DATA.hi.months[_ldMon] + " " + _ldYear;
+  FOOT_EN = "Source: Agmarknet (Ministry of Agriculture) via data.gov.in — History: 1 Jan 2025 – 20 Apr 2026 · Latest prices: " + _ldDay + " " + DATA.hi.months_en[_ldMon].substring(0,3) + " " + _ldYear + ". May–Nov 2026 history pending backfill.";
+}
+refreshDerived();
 function inr(n){ if(n==null||isNaN(n)) return "—"; return "₹"+Math.round(n).toLocaleString("en-IN"); }
 function pct(n){ if(n==null||isNaN(n)) return "—"; return (n>0?"+":"")+ (Math.round(n*10)/10) +"%"; }
 function dEN(iso){ if(!iso) return "—"; var p=iso.split("-"); return (+p[2])+" "+EN_MO[+p[1]].slice(0,3)+" "+p[0]; }
@@ -255,12 +267,6 @@ function cropAvgCV(crop){
 }
 
 /* ---------- mode toggle ---------- */
-var _ld = (DATA.meta.latest_data_date || "").split("-");
-var _ldDay = parseInt(_ld[2], 10);
-var _ldMon = parseInt(_ld[1], 10);
-var _ldYear = _ld[0];
-var FOOT_HI = "स्रोत: Agmarknet (कृषि मंत्रालय) · data.gov.in — आँकड़े: 1 जनवरी 2025 – 20 अप्रैल 2026 · ताज़ा भाव: " + _ldDay + " " + DATA.hi.months[_ldMon] + " " + _ldYear;
-var FOOT_EN = "Source: Agmarknet (Ministry of Agriculture) via data.gov.in — History: 1 Jan 2025 – 20 Apr 2026 · Latest prices: " + _ldDay + " " + DATA.hi.months_en[_ldMon].substring(0,3) + " " + _ldYear + ". May–Nov 2026 history pending backfill.";
 var mode = "kisan";
 function setMode(m){
   mode = m;
@@ -410,8 +416,8 @@ function buildAnalystSelectors(){
   var ms = document.getElementById("aMandi"), cs = document.getElementById("aCrop");
   ms.innerHTML = DATA.mandis.map(function(m){ return '<option'+(m===aMandi?' selected':'')+'>'+m+'</option>'; }).join("");
   cs.innerHTML = DATA.commodities.map(function(c){ return '<option'+(c===aCrop?' selected':'')+'>'+c+'</option>'; }).join("");
-  ms.addEventListener("change", function(){ aMandi = ms.value; renderChart(); });
-  cs.addEventListener("change", function(){ aCrop = cs.value; renderChart(); });
+  ms.onchange = function(){ aMandi = ms.value; renderChart(); };
+  cs.onchange = function(){ aCrop = cs.value; renderChart(); };
 }
 function renderChart(){
   var k = key(aMandi,aCrop);
@@ -562,7 +568,10 @@ function buildSpreads(){
   document.getElementById("spreadTable").innerHTML =
     '<thead><tr><th>Crop</th><th class="num">Comparable days</th><th class="num">Avg spread ₹/q</th><th class="num">Avg spread %</th><th>Widest single day</th><th>Best-paying mandi</th></tr></thead><tbody>'+rows+'</tbody>'
     + '';
+  var oldNote = document.getElementById("spreadNote");
+  if(oldNote) oldNote.parentElement.removeChild(oldNote);
   var extra = document.createElement("p");
+  extra.id = "spreadNote";
   extra.className = "note"; extra.style.marginTop = "8px";
   extra.textContent = "Maize rests on only 38 comparable days (thin trend-view coverage) — treat as indicative. Garlic\u2019s near-tie: Mandsaur best on 32.2% of days, Ratlam on 31.7%.";
   document.getElementById("spreadTable").parentElement.appendChild(extra);
@@ -598,6 +607,29 @@ function buildMSP(){
 buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP();
 renderKisan();
 setMode("kisan");
+
+/* ---------- live refresh: swap in the fresher dataset only if it loads and parses ---------- */
+(function(){
+  if(typeof fetch !== "function") return;
+  fetch("https://raw.githubusercontent.com/tanmayanalyst/MandiSense/main/demo/data.json", {cache:"no-store"})
+    .then(function(r){ if(!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function(fresh){
+      try{
+        if(!fresh || typeof fresh !== "object") return;
+        var required = ["meta","mandis","commodities","hi","coverage","series","live_tail","latest","best_monthly","best_weekly","volatility","spreads","best_counts","msp_reference","msp_comparison"];
+        for(var i=0;i<required.length;i++){ if(!(required[i] in fresh)) return; }
+        if(!fresh.meta || !/^\d{4}-\d{2}-\d{2}$/.test(fresh.meta.latest_data_date || "")) return;
+        if(!fresh.hi || !fresh.hi.mandi || !fresh.hi.crop || !fresh.hi.months || !fresh.hi.months_en) return;
+        if(!fresh.msp_reference || typeof fresh.msp_reference !== "object") return;
+        DATA = fresh;
+        refreshDerived();
+        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP();
+        renderKisan();
+        document.getElementById("pageFooter").textContent = (mode==="kisan") ? FOOT_HI : FOOT_EN;
+      }catch(e){ /* keep the embedded dataset silently */ }
+    })
+    .catch(function(){ /* silent fallback: the embedded dataset is already rendered */ });
+})();
 </script>
 </body>
 </html>
