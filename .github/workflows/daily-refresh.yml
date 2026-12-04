@@ -1,0 +1,49 @@
+# MandiSense daily refresh — fully automatic, no human in the loop.
+# Runs every morning 08:30 IST (03:00 UTC). Keyless mirror only, no secrets needed.
+# Rebuilds the warehouse from the cleaned CSVs in the repo, pulls the latest
+# Agmarknet prices, re-runs the SQL analysis, rebuilds demo/data.json, and
+# pushes the result. Vercel redeploys automatically on push, and index.html
+# reads demo/data.json at runtime, so the live site updates on its own.
+name: MandiSense daily refresh
+
+on:
+  schedule:
+    - cron: '0 3 * * *' # 08:30 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install package
+        run: pip install -e ".[dev]"
+
+      - name: Rebuild warehouse and refresh prices
+        run: |
+          python -m mandisense.cli init
+          python -m mandisense.cli load
+          python -m mandisense.cli refresh
+          python -m mandisense.cli status
+          python -m pytest tests/ -q
+
+      - name: Re-run analysis and rebuild demo data
+        run: |
+          bash sql/analysis/run_analysis.sh
+          python demo/build_data.py
+
+      - name: Commit and push fresh data
+        run: |
+          git config user.name "mandisense-bot"
+          git config user.email "mandisense-bot@users.noreply.github.com"
+          git add demo/data.json powerbi/mp_mandi_prices_import.csv data/analysis/
+          git diff --cached --quiet || { git commit -m "Daily refresh: $(date -u +%Y-%m-%d)"; git push; }
