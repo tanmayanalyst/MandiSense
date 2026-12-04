@@ -66,9 +66,9 @@ My data.gov.in API key is never in the code: the pipeline reads it from the `DAT
 
 | | |
 |---|---|
-| Warehouse | **15,946 rows**, 2025-01-01 → 2026-12-02 |
+| Warehouse | **15,990 rows**, 2025-01-01 → 2026-12-03 |
 | Dense history (all analysis) | 2025-01-01 → 2026-04-20 — 15,836 rows, 433 trading dates |
-| Live tail | ~110 rows, 2026-09-24 → 2026-12-02 (sparse, latest-price lookups only) |
+| Live tail | 154 rows, 2026-09-24 → 2026-12-03 (sparse, latest-price lookups only) |
 | Series | 42 mandi × commodity pairs (FAQ grade, dominant variety per pair) |
 | Prices | min / max / modal, ₹/quintal |
 
@@ -79,7 +79,7 @@ Everything below comes from the warehouse through the SQL layer (`sql/analysis/`
 - **Best month to sell:** Garlic in January (avg modal ₹8,980) · Gram in August (₹6,084) · Maize in July (₹2,230) · Onion in February (₹1,663) · Soybean in August (₹4,582) · Wheat in January (₹2,935). The May–Dec claims rest on one year (2025) — see the gaps below.
 - **Most volatile:** Garlic (CV 65–85%, Ujjain 85.2%) and Onion (up to 65%). **Most stable:** Wheat (CV 7.8–9.7%), Khandwa Gram (6.6%), Soybean (10.5–13.5%).
 - **Same crop, same day, different mandi:** Onion averages a **232%** spread (widest day 2025-01-02: Ratlam ₹400 vs Ujjain ₹2,600 — I checked, it's genuine, not a data mistake); Garlic 136%. Best-paying mandis: Wheat → Ratlam (46% of days), Soybean → Ujjain (41%), Onion → Indore (47%), Gram → Indore (38%).
-- **MSP (2025-26, official):** Wheat beats MSP in all 7 mandis (+7% to +12.5%); Gram sits around it; Soybean averaged 18–22% **below** MSP in the dense window — but the latest Dec 2026 prices are ~37% **above** MSP (Soybean ₹7,299–7,370 vs MSP ₹5,328). I show both views with their dates, never blended into one number. **Onion and Garlic have no MSP** — I didn't invent one for them.
+- **MSP (2025-26, official):** Wheat beats MSP in all 7 mandis (+7% to +12.5%); Gram sits around it; Soybean averaged 18–22% **below** MSP in the dense window — but the latest Dec 2026 prices sit ~38–41% **above** MSP in most mandis (Soybean ₹7,350–₹7,500 on 3 Dec 2026 vs MSP ₹5,328; Bhopal lower at ₹6,600). I show both views with their dates, never blended into one number. **Onion and Garlic have no MSP** — I didn't invent one for them.
 
 ## What I know is missing
 
@@ -114,10 +114,10 @@ MandiSense/
 │   └── warehouse/             # generated locally (mandisense.db) — not committed
 ├── demo/
 │   ├── build_data.py          # builds demo/data.json from warehouse + analysis CSVs
-│   └── data.json              # embedded demo dataset (167 KB)
+│   └── data.json              # embedded demo dataset (168 KB)
 └── powerbi/
     ├── POWERBI_SPEC.md        # data model, DAX measures, 4 pages, refresh plan
-    ├── mp_mandi_prices_import.csv   # 15,932 rows for the Prices fact table
+    ├── mp_mandi_prices_import.csv   # 15,990 rows for the Prices fact table
     └── msp_reference_2025_26.csv    # Soybean ₹5,328 · Maize ₹2,400 · Wheat ₹2,425 · Gram ₹5,650
 ```
 

@@ -621,6 +621,7 @@ setMode("kisan");
         if(!fresh.meta || !/^\d{4}-\d{2}-\d{2}$/.test(fresh.meta.latest_data_date || "")) return;
         if(!fresh.hi || !fresh.hi.mandi || !fresh.hi.crop || !fresh.hi.months || !fresh.hi.months_en) return;
         if(!fresh.msp_reference || typeof fresh.msp_reference !== "object") return;
+        if(fresh.meta.latest_data_date < DATA.meta.latest_data_date) return; /* never let a stale fetch downgrade the embedded data */
         DATA = fresh;
         refreshDerived();
         buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP();

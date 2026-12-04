@@ -1,7 +1,7 @@
 # MandiSense — Analysis Summary (Phase 2)
 
-Generated: 2026-12-02. All figures computed from the real warehouse
-(`data/warehouse/mandisense.db`, 15,946 rows) — no fabricated numbers,
+Generated: 2026-12-04. All figures computed from the real warehouse
+(`data/warehouse/mandisense.db`, 15,990 rows) — no fabricated numbers,
 no gap-filling. SQL: `sql/analysis/` · Results: `data/analysis/`.
 
 ## Data windows — read this first
@@ -114,18 +114,20 @@ Dense-window averages vs MSP (mean modal, % of trading days at/above MSP):
 | Maize | — | **All 7, −10% to −21%** (1–33% of days above MSP) |
 
 **But the story changed after the dense window.** Latest prices
-(2026-12-02, live tail): Soybean ₹7,299–₹7,370 in Bhopal / Dewas /
-Indore / Khandwa — about 37–38% **above** MSP ₹5,328. Maize latest:
-Khandwa ₹2,790, Bhopal ₹2,660, Dewas ₹2,575 — all above MSP ₹2,400.
-Gram latest: Ratlam ₹9,630, Indore ₹7,000. Wheat latest: Indore
-₹3,250, Bhopal ₹3,000. The dashboard must show both: the 2025-26
+(2026-12-03, live tail): Soybean ₹6,600–₹7,500 — Indore ₹7,440,
+Khandwa ₹7,500, Ratlam ₹7,400, Ujjain ₹7,350 (Dewas latest is
+2026-12-02, ₹7,365; Mandsaur still Apr 2026) — roughly 38–41%
+**above** MSP ₹5,328 in most mandis (Bhopal ₹6,600 is +24%). Maize latest:
+Bhopal ₹2,901, Khandwa ₹2,850, Dewas ₹2,587 — all above MSP ₹2,400.
+Gram latest: Indore ₹7,570, Ratlam ₹7,501. Wheat latest: Khandwa
+₹3,000, Indore ₹2,740, Bhopal ₹2,700. The dashboard must show both: the 2025-26
 average vs MSP **and** the latest price vs MSP, with dates — never
 blend them into one number.
 
-Stale latest rows (no live-tail data, latest = Apr 2026): Mandsaur /
-Ratlam / Ujjain Soybean; Mandsaur / Ratlam Wheat; Bhopal / Ujjain Gram;
-Mandsaur / Ratlam Maize; Indore Maize (2025-10-17); Khandwa Garlic
-(2025-11-03); Ujjain Maize (2025-10-27); Mandsaur Gram (2026-02-17).
+Stale latest rows (no live-tail data, latest = Apr 2026 or older): Mandsaur
+Soybean (2026-04-18); Mandsaur / Ratlam Wheat (2026-04-17 / 2026-04-16);
+Khandwa Garlic (2025-11-03); Mandsaur Gram (2026-02-17); Indore Maize
+(2025-10-17); Ujjain Maize (2025-10-27).
 Kisan Mode must show the date next to every price.
 
 ## 5. The garlic spike (context for §1–§2)
