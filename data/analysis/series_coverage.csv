@@ -1,43 +1,43 @@
 market,commodity,dominant_variety,series_trading_days,first_date,last_date,dense_window_days,live_tail_rows,coverage_flag
-Bhopal,Garlic,Garlic,262,2025-01-01,2026-12-17,251,11,strong
-Dewas,Garlic,Other,183,2025-04-15,2026-12-17,180,3,moderate
-Indore,Garlic,Garlic,315,2025-01-01,2026-12-17,305,10,strong
+Bhopal,Garlic,Garlic,261,2025-01-01,2026-12-18,251,10,strong
+Dewas,Garlic,Other,183,2025-04-15,2026-12-18,180,3,moderate
+Indore,Garlic,Garlic,315,2025-01-01,2026-12-18,305,10,strong
 Khandwa,Garlic,Other,20,2025-04-08,2025-11-03,20,0,"very thin - exclude from headline claims"
 Mandsaur,Garlic,Garlic,259,2025-01-01,2026-12-15,253,6,strong
-Ratlam,Garlic,Garlic,252,2025-01-01,2026-12-17,241,11,strong
-Ujjain,Garlic,Garlic,232,2025-01-01,2026-12-17,222,10,strong
-Bhopal,"Gram (Chana)",Gram,236,2025-01-02,2026-12-17,234,2,strong
-Dewas,"Gram (Chana)",Gram,228,2025-01-01,2026-12-17,224,4,strong
-Indore,"Gram (Chana)",Gram,288,2025-01-01,2026-12-17,285,3,strong
-Khandwa,"Gram (Chana)",Gram,258,2025-01-01,2026-12-17,253,5,strong
+Ratlam,Garlic,Garlic,251,2025-01-01,2026-12-18,241,10,strong
+Ujjain,Garlic,Garlic,232,2025-01-01,2026-12-18,222,10,strong
+Bhopal,"Gram (Chana)",Gram,236,2025-01-02,2026-12-18,234,2,strong
+Dewas,"Gram (Chana)",Gram,228,2025-01-01,2026-12-18,224,4,strong
+Indore,"Gram (Chana)",Gram,288,2025-01-01,2026-12-18,285,3,strong
+Khandwa,"Gram (Chana)",Gram,258,2025-01-01,2026-12-18,253,5,strong
 Mandsaur,"Gram (Chana)","Chana Kabuli",38,2025-01-01,2026-02-17,38,0,"very thin - exclude from headline claims"
-Ratlam,"Gram (Chana)",Gram,215,2025-01-01,2026-12-17,212,3,strong
-Ujjain,"Gram (Chana)",Gram,199,2025-01-01,2026-04-10,199,0,moderate
-Bhopal,Maize,Local,64,2025-01-03,2026-12-17,62,2,"thin - use with caveat"
-Dewas,Maize,Local,154,2025-01-01,2026-12-17,152,2,moderate
+Ratlam,"Gram (Chana)",Gram,215,2025-01-01,2026-12-18,212,3,strong
+Ujjain,"Gram (Chana)",Gram,200,2025-01-01,2026-12-18,199,1,strong
+Bhopal,Maize,Local,64,2025-01-03,2026-12-18,62,2,"thin - use with caveat"
+Dewas,Maize,Local,155,2025-01-01,2026-12-18,152,3,moderate
 Indore,Maize,"Deshi Red",131,2025-01-01,2025-10-17,131,0,moderate
-Khandwa,Maize,Local,244,2025-01-01,2026-12-17,242,2,strong
+Khandwa,Maize,Local,244,2025-01-01,2026-12-18,242,2,strong
 Mandsaur,Maize,Local,64,2025-01-02,2026-04-07,64,0,"thin - use with caveat"
-Ratlam,Maize,Local,79,2025-01-07,2026-12-17,78,1,"thin - use with caveat"
+Ratlam,Maize,Local,80,2025-01-07,2026-12-18,78,2,"thin - use with caveat"
 Ujjain,Maize,Local,6,2025-03-04,2025-10-27,6,0,"very thin - exclude from headline claims"
-Bhopal,Onion,Onion,233,2025-01-18,2026-12-17,224,9,strong
-Dewas,Onion,Other,172,2025-04-15,2026-12-17,169,3,moderate
-Indore,Onion,Onion,272,2025-01-01,2026-12-16,269,3,strong
-Khandwa,Onion,Local,313,2025-01-03,2026-12-17,304,9,strong
+Bhopal,Onion,Onion,233,2025-01-18,2026-12-18,224,9,strong
+Dewas,Onion,Other,172,2025-04-15,2026-12-18,169,3,moderate
+Indore,Onion,Onion,273,2025-01-01,2026-12-18,269,4,strong
+Khandwa,Onion,Local,311,2025-01-03,2026-12-18,304,7,strong
 Mandsaur,Onion,Onion,223,2025-01-01,2026-12-17,220,3,strong
-Ratlam,Onion,Onion,234,2025-01-01,2026-12-16,226,8,strong
-Ujjain,Onion,Onion,258,2025-01-01,2026-12-17,252,6,strong
-Bhopal,Soybean,Soyabeen,236,2025-01-01,2026-12-17,234,2,strong
-Dewas,Soybean,Soyabeen,284,2025-01-01,2026-12-17,281,3,strong
+Ratlam,Onion,Onion,233,2025-01-01,2026-12-16,226,7,strong
+Ujjain,Onion,Onion,257,2025-01-01,2026-12-17,252,5,strong
+Bhopal,Soybean,Soyabeen,237,2025-01-01,2026-12-18,234,3,strong
+Dewas,Soybean,Soyabeen,284,2025-01-01,2026-12-18,281,3,strong
 Indore,Soybean,Soyabeen,288,2025-01-01,2026-12-17,286,2,strong
-Khandwa,Soybean,Yellow,258,2025-01-01,2026-12-17,256,2,strong
+Khandwa,Soybean,Yellow,258,2025-01-01,2026-12-18,256,2,strong
 Mandsaur,Soybean,Soyabeen,175,2025-01-01,2026-04-18,175,0,moderate
-Ratlam,Soybean,Soyabeen,259,2025-01-01,2026-12-17,257,2,strong
-Ujjain,Soybean,Soyabeen,259,2025-01-01,2026-12-17,258,1,strong
-Bhopal,Wheat,Wheat,258,2025-01-01,2026-12-17,256,2,strong
-Dewas,Wheat,Wheat,317,2025-01-01,2026-12-02,316,1,strong
-Indore,Wheat,Wheat,276,2025-01-01,2026-12-17,274,2,strong
-Khandwa,Wheat,"Mill Quality",269,2025-01-01,2026-12-17,267,2,strong
-Mandsaur,Wheat,Wheat,133,2025-01-01,2026-12-17,132,1,moderate
-Ratlam,Wheat,Wheat,288,2025-01-01,2026-12-17,287,1,strong
-Ujjain,Wheat,Wheat,275,2025-01-01,2026-12-17,273,2,strong
+Ratlam,Soybean,Soyabeen,259,2025-01-01,2026-12-18,257,2,strong
+Ujjain,Soybean,Soyabeen,259,2025-01-01,2026-12-18,258,1,strong
+Bhopal,Wheat,Wheat,258,2025-01-01,2026-12-18,256,2,strong
+Dewas,Wheat,Wheat,318,2025-01-01,2026-12-18,316,2,strong
+Indore,Wheat,Wheat,276,2025-01-01,2026-12-18,274,2,strong
+Khandwa,Wheat,"Mill Quality",269,2025-01-01,2026-12-18,267,2,strong
+Mandsaur,Wheat,Wheat,132,2025-01-01,2026-04-17,132,0,moderate
+Ratlam,Wheat,Wheat,288,2025-01-01,2026-12-18,287,1,strong
+Ujjain,Wheat,Wheat,275,2025-01-01,2026-12-18,273,2,strong
