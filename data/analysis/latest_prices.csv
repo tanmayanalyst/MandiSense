@@ -1,14 +1,14 @@
 market,commodity,dominant_variety,latest_date,latest_modal,latest_min,latest_max,series_trading_days
 Bhopal,Garlic,Garlic,2026-12-24,10500.0,1600.0,17050.0,261
 Dewas,Garlic,Other,2026-12-24,3500.0,2000.0,11000.0,186
-Indore,Garlic,Garlic,2026-12-24,3500.0,1000.0,17600.0,314
+Indore,Garlic,Garlic,2026-12-25,3500.0,1000.0,16000.0,314
 Khandwa,Garlic,Other,2025-11-03,6500.0,5000.0,8500.0,20
 Mandsaur,Garlic,Garlic,2026-12-24,6000.0,4352.0,24652.0,260
 Ratlam,Garlic,Garlic,2026-12-24,12000.0,786.0,16500.0,251
 Ujjain,Garlic,Garlic,2026-12-24,8000.0,1000.0,15200.0,232
 Bhopal,"Gram (Chana)",Gram,2026-12-24,6401.0,6250.0,7200.0,236
 Dewas,"Gram (Chana)",Gram,2026-12-24,6931.0,5071.0,6931.0,228
-Indore,"Gram (Chana)",Gram,2026-12-24,8460.0,5570.0,8460.0,288
+Indore,"Gram (Chana)",Gram,2026-12-25,8354.0,6505.0,8354.0,289
 Khandwa,"Gram (Chana)",Gram,2026-12-24,8050.0,4501.0,8050.0,258
 Mandsaur,"Gram (Chana)",Gram,2026-12-24,6400.0,6400.0,6400.0,39
 Ratlam,"Gram (Chana)",Gram,2026-12-24,7201.0,6765.0,7201.0,215
@@ -17,27 +17,27 @@ Bhopal,Maize,Local,2026-12-24,2500.0,2500.0,2500.0,64
 Dewas,Maize,Local,2026-12-24,2781.0,1902.0,2781.0,154
 Indore,Maize,"Deshi Red",2025-10-17,1600.0,911.0,1907.0,131
 Khandwa,Maize,Local,2026-12-24,2711.0,2451.0,2821.0,244
-Mandsaur,Maize,Local,2026-12-23,2716.0,2688.0,2735.0,65
-Ratlam,Maize,Local,2026-12-24,2798.0,2670.0,2798.0,80
+Mandsaur,Maize,Local,2026-04-07,1620.0,1620.0,1620.0,64
+Ratlam,Maize,Local,2026-12-25,2700.0,2700.0,2700.0,80
 Ujjain,Maize,Local,2025-10-27,2000.0,2000.0,2000.0,6
 Bhopal,Onion,Onion,2026-12-24,1600.0,500.0,2000.0,232
 Dewas,Onion,Other,2026-12-24,800.0,400.0,1800.0,173
 Indore,Onion,Onion,2026-12-24,1578.0,420.0,1874.0,274
-Khandwa,Onion,Local,2026-12-24,1000.0,800.0,1500.0,312
-Mandsaur,Onion,Onion,2026-12-23,1100.0,100.0,1731.0,224
+Khandwa,Onion,Local,2026-12-25,1200.0,800.0,1400.0,312
+Mandsaur,Onion,Onion,2026-12-25,1291.0,1291.0,1291.0,225
 Ratlam,Onion,Onion,2026-12-22,1000.0,100.0,2014.0,233
-Ujjain,Onion,Onion,2026-12-23,1505.91,838.33,1505.91,257
+Ujjain,Onion,Onion,2026-12-25,1455.09,650.17,1455.09,258
 Bhopal,Soybean,Soyabeen,2026-12-24,7117.0,6785.0,7355.0,236
-Dewas,Soybean,Soyabeen,2026-12-24,7000.0,2500.0,7610.0,285
+Dewas,Soybean,Soyabeen,2026-12-24,7000.0,2500.0,7610.0,284
 Indore,Soybean,Soyabeen,2026-12-24,7400.0,1715.0,7585.0,288
 Khandwa,Soybean,Yellow,2026-12-24,7300.0,2507.0,7810.0,259
 Mandsaur,Soybean,Soyabeen,2026-04-18,5671.0,4871.0,5671.0,175
 Ratlam,Soybean,Soyabeen,2026-12-24,7400.0,1800.0,7899.0,258
-Ujjain,Soybean,Soyabeen,2026-04-13,5650.0,2500.0,5926.0,258
-Bhopal,Wheat,Wheat,2026-12-24,2670.0,2550.0,3051.0,258
-Dewas,Wheat,Wheat,2026-12-02,2800.0,2406.0,3497.0,317
-Indore,Wheat,Wheat,2026-12-24,2800.0,1505.0,3466.0,276
-Khandwa,Wheat,"Mill Quality",2026-12-24,2921.0,2601.0,2995.0,269
+Ujjain,Soybean,Soyabeen,2026-12-25,5500.0,5500.0,6500.0,259
+Bhopal,Wheat,Wheat,2026-12-02,3000.0,2715.0,4400.0,257
+Dewas,Wheat,Wheat,2026-12-25,2600.0,2550.0,2700.0,318
+Indore,Wheat,Wheat,2026-12-25,2700.0,1990.0,3460.0,277
+Khandwa,Wheat,"Mill Quality",2026-12-25,2773.0,2773.0,2784.0,270
 Mandsaur,Wheat,Wheat,2026-12-24,2800.0,2152.0,3361.0,133
-Ratlam,Wheat,Wheat,2026-12-24,2999.0,1986.0,3430.0,288
-Ujjain,Wheat,Wheat,2026-12-24,2780.0,2500.0,3300.0,275
+Ratlam,Wheat,Wheat,2026-04-16,2240.0,1771.0,4765.0,287
+Ujjain,Wheat,Wheat,2026-12-25,2500.0,2500.0,2500.0,276
