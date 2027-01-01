@@ -194,7 +194,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
     </div>
 
     <h2 class="sec">(c) Volatility ranking — coefficient of variation (CV%)</h2>
-    <p class="secsub">Dense window 1 Jan 2025 – 20 Apr 2026. Higher CV = wilder price swings. Thin series are flagged, not hidden. Most volatile: <b>Ujjain Garlic, CV 85.2%</b>. Most stable: <b>Khandwa Gram, CV 6.6%</b>.</p>
+    <p class="secsub">Dense window 1 Jan 2025 – 20 Apr 2026. Higher CV = wilder price swings. Thin series are flagged, not hidden. Most volatile: <b>Ujjain Garlic, CV 85.2%</b>. Most stable: <b>Khandwa Gram, CV 6.6%</b>. CV uses daily modal prices only (never min/max), outliers are kept and flagged — see Data quality under Methodology.</p>
     <div class="card" id="volBox" style="padding:14px 18px"></div>
 
     <h2 class="sec">(d) Best-selling windows — pooled across all 7 mandis</h2>
@@ -232,6 +232,14 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <tr><td>min / max / modal price</td><td>₹ per quintal (100 kg). Modal = most common traded price that day; all trends use modal.</td></tr>
       <tr><td>arrivals</td><td>Not published in this source — left empty by design, never estimated.</td></tr>
     </table></div>
+    <h3>Data quality &amp; outliers — what was removed, what was not</h3>
+    <ul>
+      <li><b>Removed in cleaning:</b> 120 duplicate F&amp;V-section rows where the main yard reported the same mandi + crop + variety + grade on the same day (main-yard row kept). Exact duplicates in the warehouse: <b>0</b>.</li>
+      <li><b>Corrected, not invented:</b> 2 rows publish min price ₹0 (Ujjain Soybean, Dec 2025) — loaded as “min not reported” (NULL); their real modal prices stay.</li>
+      <li><b>Nothing deleted for being an outlier, and no winsorisation.</b> Extreme values are flagged and kept as published, because mandi spikes are often real: Garlic modal reached ₹28,050/qtl in Jan 2025 during the genuine garlic spike, while only 3 rows in the whole warehouse have modal below ₹100/qtl (suspect source entries, e.g. Onion ₹50) — too few to move any average, and deleting them silently would hide source quality.</li>
+      <li><b>Why CV% is still meaningful:</b> volatility is computed on the daily <i>modal</i> price of the dominant FAQ variety, never on min/max. A ₹500 garlic <i>minimum</i> (one poor lot) does not enter the CV at all. Checks: 0 rows with modal outside [min, max], 0 rows with min &gt; max.</li>
+      <li>Full counts and coverage tables: <code>docs/data_quality_report.md</code> in the repo.</li>
+    </ul>
     <h3>Limitations (honest list)</h3>
     <ul>
       <li>May–Nov 2026 history is missing (backfill pending); May–Dec seasonal claims rest on 2025 only.</li>
