@@ -40,6 +40,7 @@ button{font-family:inherit;cursor:pointer;min-height:44px}
 .brand .mark{width:44px;height:44px;flex:none;border-radius:12px;background:#3D4451;display:flex;align-items:center;justify-content:center}
 .brand h1{margin:0;font-size:26px;font-weight:800;letter-spacing:-.02em;color:var(--green)}
 .brand p{margin:1px 0 0;font-size:13.5px;color:var(--ink-soft)}
+.databadge{margin:2px 0 4px;padding:9px 12px;border:1px solid var(--warn-line);background:var(--warn-bg);color:var(--warn-ink);border-radius:10px;font-size:13.5px;font-weight:600}
 .topnote{margin-left:auto;font-size:12.5px;color:var(--ink-soft);max-width:340px;text-align:right}
 @media(max-width:640px){.topnote{display:none}.brand h1{font-size:23px}}
 
@@ -156,6 +157,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <button id="btnAnalyst" role="tab" aria-selected="false">Analyst Mode<span class="sub">Full data · English</span></button>
     </div>
   </div>
+  <div id="dataBadge" class="databadge" role="status" aria-live="polite"></div>
 
   <!-- ================= KISAN MODE ================= -->
   <main id="kisanView" class="kisan">
@@ -169,8 +171,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
   <!-- ================= ANALYST MODE ================= -->
   <main id="analystView" class="hidden">
 
-    <h2 class="sec">(a) Latest prices — all 42 mandi × crop combinations</h2>
-    <p class="secsub">Each row carries its own exact date. Rows without a Dec 2026 live-tail report keep their last dense-window date — they are <b>not</b> current. “Change” is always vs the previous <i>reported</i> price, whose date is shown; gaps over 14 days are flagged.</p>
+    <h2 class="sec">(a) Latest available prices (with date) — all 42 mandi × crop combinations</h2>
+    <p class="secsub">Each row carries its own exact date. Rows without a recent live-tail report keep their last reported date — they are <b>not</b> current. “Change” is always vs the previous <i>reported</i> price, whose date is shown; gaps over 14 days are flagged.</p>
     <div class="tblwrap"><table id="latestTable"></table></div>
 
     <h2 class="sec">(b) Price trend — modal price with 7-day &amp; 30-day moving averages</h2>
@@ -231,6 +233,12 @@ var DATA = {"meta":{"project":"MandiSense — MP Mandi Price Intelligence","dens
 var HI_M, HI_C, HI_MO, EN_MO;
 var MSP = {};
 var FOOT_HI = "", FOOT_EN = "";
+var BADGE_HI = "", BADGE_EN = "";
+var DATA_SOURCE = "saved"; /* "saved" = embedded copy, "live" = fresh fetch */
+function renderBadge(){
+  var el = document.getElementById("dataBadge");
+  if(el) el.textContent = (mode === "kisan") ? BADGE_HI : BADGE_EN;
+}
 function refreshDerived(){
   HI_M = DATA.hi.mandi; HI_C = DATA.hi.crop; HI_MO = DATA.hi.months; EN_MO = DATA.hi.months_en;
   MSP = {}; Object.keys(DATA.msp_reference).forEach(function(k){ MSP[k]=DATA.msp_reference[k].msp; });
@@ -240,6 +248,14 @@ function refreshDerived(){
   var _ldYear = _ld[0];
   FOOT_HI = "स्रोत: Agmarknet (कृषि मंत्रालय) · data.gov.in — आँकड़े: 1 जनवरी 2025 – 20 अप्रैल 2026 · ताज़ा भाव: " + _ldDay + " " + DATA.hi.months[_ldMon] + " " + _ldYear;
   FOOT_EN = "Source: Agmarknet (Ministry of Agriculture) via data.gov.in — History: 1 Jan 2025 – 20 Apr 2026 · Latest prices: " + _ldDay + " " + DATA.hi.months_en[_ldMon].substring(0,3) + " " + _ldYear + ". May–Nov 2026 history pending backfill.";
+  var _gd = (DATA.meta.generated || "").split("-");
+  var _genHI = _gd.length === 3 ? (parseInt(_gd[2],10) + " " + DATA.hi.months[parseInt(_gd[1],10)] + " " + _gd[0]) : "—";
+  var _genEN = _gd.length === 3 ? (parseInt(_gd[2],10) + " " + DATA.hi.months_en[parseInt(_gd[1],10)].substring(0,3) + " " + _gd[0]) : "—";
+  var _srcHI = DATA_SOURCE === "live" ? "" : " · सहेजी हुई प्रति (ताज़ा अपडेट नहीं मिला)";
+  var _srcEN = DATA_SOURCE === "live" ? "" : " · saved copy (live update not received)";
+  BADGE_HI = "आँकड़े: " + _ldDay + " " + DATA.hi.months[_ldMon] + " " + _ldYear + " तक · अपडेट: " + _genHI + " · मई–नवंबर 2026 का पुराना डेटा अभी जुड़ना बाकी है" + _srcHI;
+  BADGE_EN = "Data as of: " + _ldDay + " " + DATA.hi.months_en[_ldMon].substring(0,3) + " " + _ldYear + " · Updated: " + _genEN + " · May–Nov 2026 history pending backfill" + _srcEN;
+  renderBadge();
 }
 refreshDerived();
 function inr(n){ if(n==null||isNaN(n)) return "—"; return "₹"+Math.round(n).toLocaleString("en-IN"); }
@@ -277,6 +293,7 @@ function setMode(m){
   document.getElementById("kisanView").classList.toggle("hidden", m!=="kisan");
   document.getElementById("analystView").classList.toggle("hidden", m!=="analyst");
   document.getElementById("pageFooter").textContent = (m==="kisan") ? FOOT_HI : FOOT_EN;
+  renderBadge();
   document.getElementById("tagline").textContent = (m==="kisan")
     ? "मध्य प्रदेश की 7 मंडियों के असली भाव — सरल हिंदी में"
     : "Real mandi prices for Madhya Pradesh — 7 mandis, 6 crops, verified Agmarknet data";
@@ -623,13 +640,14 @@ setMode("kisan");
         if(!fresh.msp_reference || typeof fresh.msp_reference !== "object") return;
         if(fresh.meta.latest_data_date < DATA.meta.latest_data_date) return; /* never let a stale fetch downgrade the embedded data */
         DATA = fresh;
+        DATA_SOURCE = "live";
         refreshDerived();
         buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP();
         renderKisan();
         document.getElementById("pageFooter").textContent = (mode==="kisan") ? FOOT_HI : FOOT_EN;
-      }catch(e){ /* keep the embedded dataset silently */ }
+      }catch(e){ DATA_SOURCE = "saved"; refreshDerived(); }
     })
-    .catch(function(){ /* silent fallback: the embedded dataset is already rendered */ });
+    .catch(function(){ DATA_SOURCE = "saved"; refreshDerived(); });
 })();
 </script>
 </body>
