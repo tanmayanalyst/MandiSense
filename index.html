@@ -223,6 +223,14 @@ button:active{transform:translateY(1px)}
 .ticker:hover .track{animation-play-state:paused}
 @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){.ticker .track{animation:none}}
+
+.seclabel{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-weight:600;margin:56px 0 -44px}
+.mspcards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:720px){.mspcards{grid-template-columns:1fr}}
+.mspcard{border:1px solid var(--line);border-radius:10px;padding:20px;background:var(--surface)}
+.mspcard .k{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
+.mspcard .v{font-family:"Fraunces",Georgia,serif;font-size:clamp(38px,5vw,56px);font-weight:700;line-height:1.05;margin:8px 0 4px}
+.mspcard .d{font-size:14.5px;color:var(--ink-soft)}
 </style>
 </head>
 <body>
@@ -275,7 +283,7 @@ button:active{transform:translateY(1px)}
     <div class="kpis" id="kpiRow"></div>
     <p class="note" id="kpiNote"></p>
 
-    <h2 class="sec" id="sec-latest">(a) Latest available prices (with date) — all 42 mandi × crop combinations</h2>
+    <div class="seclabel">01 — Latest Prices</div><h2 class="sec" id="sec-latest">(a) Latest available prices (with date) — all 42 mandi × crop combinations</h2>
     <p class="secsub">Each row carries its own exact date. Rows without a recent live-tail report keep their last reported date — they are <b>not</b> current. “Change” is always vs the previous <i>reported</i> price, whose date is shown; gaps over 14 days are flagged.</p>
     <div class="a-controls">
       <label for="latestSearch">Search</label><input id="latestSearch" type="search" placeholder="mandi or crop…" style="min-height:40px">
@@ -286,7 +294,7 @@ button:active{transform:translateY(1px)}
     <div class="tblwrap"><table id="latestTable"></table></div>
     <p class="note" id="latestEmpty" hidden>No rows match your search. Clear the search to see all 42 combinations.</p>
 
-    <h2 class="sec" id="sec-trend">(b) Price trend — modal price with 7 &amp; 30 trading-day moving averages</h2>
+    <div class="seclabel">02 — Price Trend</div><h2 class="sec" id="sec-trend">(b) Price trend — modal price with 7 &amp; 30 trading-day moving averages</h2>
     <p class="secsub">Moving averages are computed on the <b>daily</b> series (last 7 / 30 trading sessions, in SQL); the chart then plots one point per week so it stays readable — the averages themselves are not weekly. Dense window 1 Jan 2025 – 20 Apr 2026. The shaded band is the May–Sep 2026 gap with no data; amber dots after it are the sparse live tail, plotted separately, never blended into the averages.</p>
     <div class="a-controls">
       <label for="aMandi">Mandi</label><select id="aMandi"></select>
@@ -303,11 +311,11 @@ button:active{transform:translateY(1px)}
       <div id="chartNote"></div>
     </div>
 
-    <h2 class="sec" id="sec-vol">(c) Volatility ranking — coefficient of variation (CV%)</h2>
+    <div class="seclabel">03 — Volatility</div><h2 class="sec" id="sec-vol">(c) Volatility ranking — coefficient of variation (CV%)</h2>
     <p class="secsub">Dense window 1 Jan 2025 – 20 Apr 2026. Higher CV = wilder price swings. Thin series are flagged, not hidden. Most volatile: <b>Ujjain Garlic, CV 85.2%</b>. Most stable: <b>Khandwa Gram, CV 6.6%</b>. CV uses daily modal prices only (never min/max), outliers are kept and flagged — see Data quality under Methodology.</p>
     <div class="card" id="volBox" style="padding:14px 18px"></div>
 
-    <h2 class="sec" id="sec-windows">(d) Best-selling windows — pooled across all 7 mandis</h2>
+    <div class="seclabel">04 — Best-Selling Windows</div><h2 class="sec" id="sec-windows">(d) Best-selling windows — pooled across all 7 mandis</h2>
     <p class="secsub">Average modal ₹/quintal by calendar month and week, dense window. <b>n</b> = number of observations behind every figure — judge thin figures accordingly. Months May–Dec rest on 2025 only; Jan–Apr pool 2025 + 2026.</p>
     <div class="grid2" id="windowGrid"></div>
     <h3 style="color:var(--green);margin:20px 0 4px">Mandi × month heatmap — average modal ₹/quintal (dense window)</h3>
@@ -315,20 +323,21 @@ button:active{transform:translateY(1px)}
     <div class="a-controls"><label for="heatCrop">Crop</label><select id="heatCrop"></select></div>
     <div class="tblwrap"><table class="heat" id="heatTable"></table></div>
 
-    <h2 class="sec" id="sec-spreads">(e) Mandi comparison — same crop, same day</h2>
+    <div class="seclabel">05 — Mandi Comparison</div><h2 class="sec" id="sec-spreads">(e) Mandi comparison — same crop, same day</h2>
     <p class="secsub">Average spread = best minus worst modal price across mandis reporting that day (days with ≥4 mandis, dense window). Best-paying mandi = share of comparable days it posted the highest modal.</p>
     <div class="tblwrap"><table id="spreadTable"></table></div>
 
-    <h2 class="sec" id="sec-msp">(f) MSP comparison — two separate stories, never blended</h2>
+    <div class="seclabel">06 — MSP Comparison</div><h2 class="sec" id="sec-msp">(f) MSP comparison — two separate stories, never blended</h2>
     <p class="secsub">Left: dense-window (1 Jan 2025 – 20 Apr 2026) mean modal vs MSP 2025-26 and % of trading days at/above MSP. Right: the single latest price (with its date) vs the <b>2026-27 MSP</b> — the season it actually trades in. Wheat averaged above 2025-26 MSP in all 7 mandis (+7% to +12.5%); Soybean averaged −18% to −22% below it, yet latest Soybean prices sit well above the higher 2026-27 MSP (₹5,708). Onion and Garlic have no MSP.</p>
+    <div class="mspcards" id="mspCards"></div>
     <div class="tblwrap"><table id="mspTable"></table></div>
     <p class="note" style="margin-top:8px">MSP sources (PIB): dense window vs 2025-26 — Soybean ₹5,328 · Wheat ₹2,425 · Gram ₹5,650 · Maize ₹2,400. Latest prices vs 2026-27 — Soybean ₹5,708 (KMS) · Maize ₹2,410 (KMS) · Wheat ₹2,585 (RMS) · Gram ₹5,875 (RMS). Mandsaur Gram (38 trading days, Chana Kabuli) is very thin — excluded from headline claims.</p>
 
-    <h2 class="sec" id="sec-corr">(g) Do mandis move together? Correlation + forecast baseline</h2>
+    <div class="seclabel">07 — Correlation & Forecast</div><h2 class="sec" id="sec-corr">(g) Do mandis move together? Correlation + forecast baseline</h2>
     <p class="secsub">Pearson correlation of daily modal prices for the same crop across mandi pairs (dense window, ≥100 common days). High r = mandis rise/fall together, so the gain from switching mandi is about price <i>level</i>, not timing. Forecast baseline: predicting tomorrow as the last-30-trading-day average, backtested one-step-ahead on each series' last 90 dense days (MAPE). It is a baseline to beat, not a prediction service — arrivals, weather and policy jumps are invisible to it, which is exactly why Garlic/Onion errors are huge.</p>
     <div class="tblwrap"><table id="corrTable"></table></div>
 
-    <h2 class="sec" id="sec-transport">(h) Net price after transport — which mandi actually pays you more?</h2>
+    <div class="seclabel">08 — Net Price</div><h2 class="sec" id="sec-transport">(h) Net price after transport — which mandi actually pays you more?</h2>
     <p class="secsub">The highest modal price is not the best deal if the mandi is far. Enter your quantity, distance to each mandi is yours to judge — here you enter one transport rate and compare net ₹/quintal = latest modal − transport cost per quintal. Rates vary by vehicle/route; use your real quote.</p>
     <div class="a-controls">
       <label for="tCrop">Crop</label><select id="tCrop"></select>
@@ -952,6 +961,18 @@ function buildBoard(){
   document.getElementById("tickerTrack").innerHTML=line+line;
 }
 
+
+/* MSP big-number story cards (Soybean, season-matched) */
+function buildMSPCards(){
+  var rows=DATA.msp_comparison.filter(function(r){return r.commodity==="Soybean";});
+  if(!rows.length) return;
+  var meanPct=Math.round(rows.reduce(function(a,r){return a+r.mean_vs_msp_pct;},0)/rows.length*10)/10;
+  var latest=rows.slice().sort(function(a,b){return b.latest_date.localeCompare(a.latest_date)||b.latest_modal-a.latest_modal;})[0];
+  document.getElementById("mspCards").innerHTML=
+    '<div class="mspcard"><div class="k">Soybean · Dense-window average vs MSP 2025-26</div><div class="v" style="color:var(--down)">'+pct(meanPct)+'</div><div class="d">Jan 2025 – Apr 2026 me Soybean ka average bhav MSP (₹5,328) se neeche raha — 7 mandiyon ka average.</div></div>'
+    +'<div class="mspcard"><div class="k">Soybean · Latest vs MSP 2026-27</div><div class="v" style="color:var(--up)">'+pct(latest.latest_vs_msp_pct)+'</div><div class="d">'+latest.market+' '+inr(latest.latest_modal)+'/q ('+dEN(latest.latest_date)+') vs MSP ₹5,708 — kahani palat gayi hai.</div></div>';
+}
+
 /* headline KPIs + mandi x month heatmap */
 function buildKPIs(){
   var rows = Object.keys(DATA.latest).map(function(k){ var v=DATA.latest[k]; return {k:k,mandi:k.split("|")[0],crop:k.split("|")[1],date:v.date,modal:v.modal,chg:v.change_pct}; });
@@ -993,7 +1014,7 @@ function buildHeatmap(){
 }
 
 /* ---------- init ---------- */
-buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls(); buildBoard();
+buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls(); buildBoard(); buildMSPCards();
 renderKisan();
 setMode(window.__urlMode==="analyst" ? "analyst" : "kisan");
 
@@ -1014,7 +1035,7 @@ setMode(window.__urlMode==="analyst" ? "analyst" : "kisan");
         DATA = fresh;
         DATA_SOURCE = "live";
         refreshDerived();
-        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls(); buildBoard();
+        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls(); buildBoard(); buildMSPCards();
         renderKisan();
         document.getElementById("pageFooter").textContent = (mode==="kisan") ? FOOT_HI : FOOT_EN;
       }catch(e){ DATA_SOURCE = "saved"; refreshDerived(); }
