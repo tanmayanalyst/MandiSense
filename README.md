@@ -27,7 +27,7 @@ SQLite warehouse (data/warehouse/mandisense.db)
   views: prices_faq · prices_trend · series_coverage · run_log
         │
         ▼
-SQL analysis (sql/analysis/, 14 files) ── trends · volatility ·
+SQL analysis (sql/analysis/, 16 files) ── trends · volatility ·
         │                                 best window · mandi spreads · MSP
         ▼
 Outputs: data/analysis/*.csv (13 files) · ANALYSIS.md
@@ -66,9 +66,9 @@ My data.gov.in API key is never in the code: the pipeline reads it from the `DAT
 
 | | |
 |---|---|
-| Warehouse | **15,990 rows**, 2025-01-01 → 2026-12-03 |
+| Warehouse | **16,984 rows**, 2025-01-01 → 2026-12-31 (grows daily) |
 | Dense history (all analysis) | 2025-01-01 → 2026-04-20 — 15,836 rows, 433 trading dates |
-| Live tail | 154 rows, 2026-09-24 → 2026-12-03 (sparse, latest-price lookups only) |
+| Live tail | sparse rows, 2026-09-24 → latest (latest-price lookups only) |
 | Series | 42 mandi × commodity pairs (FAQ grade, dominant variety per pair) |
 | Prices | min / max / modal, ₹/quintal |
 
@@ -104,7 +104,7 @@ MandiSense/
 ├── src/mandisense/            # ETL package: config, canonical, records,
 │                              # warehouse, loader, refresh, cli
 ├── tests/                     # 26 pytest tests
-├── sql/analysis/              # 14 SQL files + run_analysis.sh
+├── sql/analysis/              # 16 SQL files + run_analysis.sh
 ├── data/
 │   ├── cleaned/               # 15,836-row history CSV + 96-row live snapshot
 │   ├── analysis/              # 13 result CSVs from the SQL layer
@@ -139,4 +139,5 @@ The demo is a mobile-first static page with two modes (Kisan Mode in Devanagari 
 ## Status
 
 - Phases 0–3 done (2 Dec 2026): data verified, pipeline + warehouse built, SQL analysis done, live demo + Power BI spec done.
-- **Open:** May–Nov 2026 backfill (pending data.gov.in API reachability; retry scheduled 3 Dec 2026). After the backfill, I'll re-run the analysis and the demo data build — best-month claims for May–Dec will then rest on 2 years instead of one.
+- **Open:** May–Nov 2026 backfill. The current-price resource cannot backfill; the historical resource `35985678-0d79-46b4-9ed6-6f13308a1d24` is the route, but api.data.gov.in returned HTTP 502 on 2 Jan 2027 night — daytime retry scheduled. After the backfill, analysis + demo data re-run automatically and best-month claims for May–Dec will rest on 2 years instead of one.
+- **Audit fixes (2 Jan 2027):** data-as-of badge, methodology/data-dictionary/data-quality sections, season-matched MSP (latest vs 2026-27), trading-day MA explanation + shaded gap, KPI cards, mandi×month heatmap, mandi correlation (SQL 08), forecast baseline backtest (SQL 09), transport net-price calculator, farmer decision card + WhatsApp share + nearest mandi, CSV download, URL state, search/sort, SEO/favicon/robots/sitemap, accessibility (skip link, focus, reduced motion), disclaimer, mobile table fixes. Page weight cut from ~849 KB to ~262 KB.
