@@ -265,10 +265,11 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 
   <section class="method card" id="methodology" aria-label="Methodology">
     <h2 class="sec" style="margin-top:0">जानकारी कैसे बनी · Methodology — how this was built</h2>
+    <p><b>Objective:</b> a farmer in west/central MP should be able to check a real mandi price in Hindi in under a minute, and an analyst/recruiter should be able to verify every number back to its government source and SQL query. Kisan Mode is Hindi-first by design; Analyst Mode is English by design — the toggle is the language policy, not an accident.</p>
     <p class="secsub">सरल शब्दों में: सरकारी Agmarknet के असली भाव लिए, साफ़ करके database में रखे, फिर SQL से विश्लेषण किया। कोई भाव बनाया नहीं गया है।</p>
     <h3>Pipeline</h3>
     <ul>
-      <li><b>Source:</b> Agmarknet (Directorate of Marketing &amp; Inspection, Ministry of Agriculture) via data.gov.in, Government Open Data Licence – India. Daily refresh runs automatically; each row keeps its own arrival date.</li>
+      <li><b>Source:</b> <a href="https://agmarknet.gov.in" target="_blank" rel="noopener">Agmarknet</a> (Directorate of Marketing &amp; Inspection, Ministry of Agriculture) via <a href="https://www.data.gov.in" target="_blank" rel="noopener">data.gov.in</a>, <a href="https://www.data.gov.in/sites/default/files/GODL.pdf" target="_blank" rel="noopener">Government Open Data Licence – India (GODL)</a>. MSP values: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260618" target="_blank" rel="noopener">PIB Kharif MSP 2026-27</a> and PIB/Lok Sabha MSP annexure. Daily refresh runs automatically; each row keeps its own arrival date.</li>
       <li><b>ETL (Python):</b> <code>src/mandisense/</code> cleans and canonicalises market/commodity labels (e.g. Agmarknet 2.0 renamed <i>Indore</i> to <i>Indore APMC</i> — mapped back to one name), validates prices, and loads idempotently, so re-running a day never duplicates rows.</li>
       <li><b>Warehouse (SQLite):</b> <code>prices</code> table, primary key (date, market, commodity, variety, grade), with FAQ/dominant-variety views for analysis. 26 automated tests cover loading, canonicalisation and refresh.</li>
       <li><b>Analysis (SQL):</b> 14 files in <code>sql/analysis/</code> — trends, volatility, best-selling windows, mandi spreads, MSP comparison. Results are exported as CSVs; Power BI import files and spec live in <code>powerbi/</code>.</li>
@@ -303,6 +304,10 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
     <p class="note">Feedback / galti dikhe toh: <a href="https://github.com/tanmayanalyst/MandiSense/issues" target="_blank" rel="noopener">GitHub Issues</a> par batao. Full code, SQL, tests and provenance: <a href="https://github.com/tanmayanalyst/MandiSense" target="_blank" rel="noopener">github.com/tanmayanalyst/MandiSense</a></p>
   </section>
 
+  <section class="card" style="margin-top:18px" aria-label="Disclaimer">
+    <h3 style="margin:0 0 6px;color:var(--green)">अस्वीकरण · Disclaimer</h3>
+    <p style="font-size:14px;margin:0">यह जानकारी सरकारी Agmarknet आँकड़ों पर आधारित है, पर मंडी में असली भाव गुणवत्ता, नमी और उस दिन की आवक से बदल सकता है। बेचने का फैसला लेने से पहले मंडी में आज का भाव ज़रूर पता कर लें। This site republishes official Agmarknet prices for information only; actual traded prices vary by quality, moisture and that day's arrivals. It is not financial advice — confirm today's price at the mandi before travelling or selling. Data: Government Open Data Licence – India.</p>
+  </section>
   <footer id="pageFooter"></footer>
 
   <section class="about" aria-label="About">
