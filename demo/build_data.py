@@ -172,9 +172,15 @@ best_counts = [{
 } for r in read_csv("mandi_best_counts.csv")]
 
 # ---- MSP ----
+_msp_rows = read_csv("msp_reference.csv")
+# msp_reference = current season (2026-27) for latest-price comparison;
+# dense-window means keep their own 2025-26 reference, labelled as such.
 msp_ref = {r["crop"]: {"msp": float(r["msp_inr_per_quintal"]),
                        "season": r["season"], "source": r["source_url"]}
-            for r in read_csv("msp_reference_2025_26.csv")}
+            for r in _msp_rows if r["season"].endswith("2026-27")}
+msp_ref_dense = {r["crop"]: {"msp": float(r["msp_inr_per_quintal"]),
+                             "season": r["season"], "source": r["source_url"]}
+                 for r in _msp_rows if r["season"].endswith("2025-26")}
 msp_comp = [{
     "commodity": r["commodity"], "market": r["market"],
     "msp": float(r["msp"]),
@@ -183,7 +189,9 @@ msp_comp = [{
     "pct_days_above": float(r["pct_days_above_msp"]),
     "latest_date": r["latest_date"],
     "latest_modal": float(r["latest_modal"]),
-    "latest_vs_msp_pct": round((float(r["latest_modal"]) - float(r["msp"])) / float(r["msp"]) * 100, 1),
+    "latest_msp": float(r["latest_msp"]),
+    "latest_season": r["latest_season"],
+    "latest_vs_msp_pct": round((float(r["latest_modal"]) - float(r["latest_msp"])) / float(r["latest_msp"]) * 100, 1),
     "flag": r["coverage_flag"],
 } for r in read_csv("msp_comparison.csv")]
 
@@ -206,7 +214,7 @@ data = {
         "notes": LIVE_TAIL_NOTE,
         "gap_note": "History ends 2026-04-20; May–Nov 2026 backfill pending a data.gov.in API key. Latest prices are a sparse live tail, never blended into trend averages.",
         "no_msp_crops": ["Onion", "Garlic"],
-        "msp_source": "PIB / Lok Sabha reply, Annexure MSP 2025-26",
+        "msp_source": "PIB: dense window vs MSP 2025-26; latest prices vs MSP 2026-27 (Kharif PRID 2260618, Rabi annexure)",
     },
     "mandis": MANDIS,
     "commodities": COMMODITIES,
@@ -221,6 +229,7 @@ data = {
     "spreads": spreads,
     "best_counts": best_counts,
     "msp_reference": msp_ref,
+    "msp_reference_dense": msp_ref_dense,
     "msp_comparison": msp_comp,
 }
 

@@ -34,7 +34,9 @@ run 04d_latest_prices.sql          latest_prices.csv
 run 06_msp_comparison.sql          msp_comparison.csv
 run 07_series_coverage.sql         series_coverage.csv
 
-sqlite3 -header -csv "$DB" "SELECT crop, season, msp_inr_per_quintal, source_url, source_note FROM msp_reference ORDER BY crop;" > "$OUT/msp_reference_2025_26.csv"
+sqlite3 -header -csv "$DB" "SELECT crop, season, msp_inr_per_quintal, source_url, source_note FROM msp_reference ORDER BY season, crop;" > "$OUT/msp_reference.csv"
+echo "msp_reference.csv: $(( $(wc -l < "$OUT/msp_reference.csv") - 1 )) data rows"
+sqlite3 -header -csv "$DB" "SELECT crop, season, msp_inr_per_quintal, source_url, source_note FROM msp_reference WHERE season LIKE '%2025-26' ORDER BY crop;" > "$OUT/msp_reference_2025_26.csv"
 echo "msp_reference_2025_26.csv: $(( $(wc -l < "$OUT/msp_reference_2025_26.csv") - 1 )) data rows"
 
 echo "== done: $OUT =="
