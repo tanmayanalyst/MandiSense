@@ -60,6 +60,7 @@ p.secsub{margin:0 0 12px;font-size:13.5px;color:var(--ink-soft)}
 .warn{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:10px;padding:10px 12px;font-size:13.5px;margin-top:10px}
 .chip{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--amber-soft);color:var(--warn-ink);vertical-align:middle}
 .up{color:var(--up);font-weight:700}.down{color:var(--down);font-weight:700}.flat{color:var(--ink-soft);font-weight:600}
+.toc{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;display:flex;gap:8px;flex-wrap:wrap}.toc a{color:var(--green);font-weight:700;font-size:13.5px;text-decoration:none;border:1px solid var(--line);background:var(--surface);padding:7px 10px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
 .sharebtn{display:inline-block;background:var(--green);color:#fff;border:0;border-radius:10px;padding:11px 16px;font-size:16px;font-weight:700;cursor:pointer;text-decoration:none;min-height:44px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0 6px}.kpi{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:14px}.kpi .k{font-size:12.5px;font-weight:700;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.04em}.kpi .v{font-size:22px;font-weight:800;color:var(--green);margin:3px 0}.kpi .d{font-size:13px;color:var(--ink-soft)}.heat td{text-align:right;font-size:12.5px}.heat th{text-align:right;font-size:12px}.heat td:first-child,.heat th:first-child{text-align:left;font-weight:700}
 .method{margin-top:30px}.method h3{margin:16px 0 6px;font-size:16px;color:var(--green)}.method p,.method li{font-size:14.5px}.method ul{margin:6px 0;padding-left:20px}.method code{background:var(--surface-2);padding:1px 5px;border-radius:5px;font-size:13px}.method table{width:100%;border-collapse:collapse;font-size:13.5px}.method th,.method td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
@@ -160,7 +161,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <button id="btnAnalyst" role="tab" aria-selected="false">Analyst Mode<span class="sub">Full data · English</span></button>
     </div>
   </div>
-  <div id="dataBadge" class="databadge" role="status" aria-live="polite"></div>
+  <div id="dataBadge" class="databadge" role="status" aria-live="polite">आँकड़े लोड हो रहे हैं… · Loading prices…</div>
 
   <!-- ================= KISAN MODE ================= -->
   <main id="kisanView" class="kisan">
@@ -174,14 +175,22 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 
   <!-- ================= ANALYST MODE ================= -->
   <main id="analystView" class="hidden">
+    <nav class="toc" aria-label="Analyst sections"><a href="#sec-latest">Latest</a><a href="#sec-trend">Trend</a><a href="#sec-vol">Volatility</a><a href="#sec-windows">Best windows</a><a href="#sec-spreads">Mandi comparison</a><a href="#sec-msp">MSP</a><a href="#sec-corr">Correlation</a><a href="#sec-transport">Transport</a><a href="#methodology">Methodology</a></nav>
     <div class="kpis" id="kpiRow"></div>
     <p class="note" id="kpiNote"></p>
 
-    <h2 class="sec">(a) Latest available prices (with date) — all 42 mandi × crop combinations</h2>
+    <h2 class="sec" id="sec-latest">(a) Latest available prices (with date) — all 42 mandi × crop combinations</h2>
     <p class="secsub">Each row carries its own exact date. Rows without a recent live-tail report keep their last reported date — they are <b>not</b> current. “Change” is always vs the previous <i>reported</i> price, whose date is shown; gaps over 14 days are flagged.</p>
+    <div class="a-controls">
+      <label for="latestSearch">Search</label><input id="latestSearch" type="search" placeholder="mandi or crop…" style="min-height:40px">
+      <label for="latestSort">Sort within crop</label><select id="latestSort"><option value="mandi">Mandi A–Z</option><option value="price">Price high → low</option><option value="change">Change high → low</option><option value="date">Newest date</option></select>
+      <button id="csvLatest" type="button" class="sharebtn" style="font-size:14px;padding:9px 13px">Download latest prices (CSV)</button>
+      <button id="csvSeries" type="button" class="sharebtn" style="font-size:14px;padding:9px 13px">Download chart series (CSV)</button>
+    </div>
     <div class="tblwrap"><table id="latestTable"></table></div>
+    <p class="note" id="latestEmpty" hidden>No rows match your search. Clear the search to see all 42 combinations.</p>
 
-    <h2 class="sec">(b) Price trend — modal price with 7 &amp; 30 trading-day moving averages</h2>
+    <h2 class="sec" id="sec-trend">(b) Price trend — modal price with 7 &amp; 30 trading-day moving averages</h2>
     <p class="secsub">Moving averages are computed on the <b>daily</b> series (last 7 / 30 trading sessions, in SQL); the chart then plots one point per week so it stays readable — the averages themselves are not weekly. Dense window 1 Jan 2025 – 20 Apr 2026. The shaded band is the May–Sep 2026 gap with no data; amber dots after it are the sparse live tail, plotted separately, never blended into the averages.</p>
     <div class="a-controls">
       <label for="aMandi">Mandi</label><select id="aMandi"></select>
@@ -198,11 +207,11 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <div id="chartNote"></div>
     </div>
 
-    <h2 class="sec">(c) Volatility ranking — coefficient of variation (CV%)</h2>
+    <h2 class="sec" id="sec-vol">(c) Volatility ranking — coefficient of variation (CV%)</h2>
     <p class="secsub">Dense window 1 Jan 2025 – 20 Apr 2026. Higher CV = wilder price swings. Thin series are flagged, not hidden. Most volatile: <b>Ujjain Garlic, CV 85.2%</b>. Most stable: <b>Khandwa Gram, CV 6.6%</b>. CV uses daily modal prices only (never min/max), outliers are kept and flagged — see Data quality under Methodology.</p>
     <div class="card" id="volBox" style="padding:14px 18px"></div>
 
-    <h2 class="sec">(d) Best-selling windows — pooled across all 7 mandis</h2>
+    <h2 class="sec" id="sec-windows">(d) Best-selling windows — pooled across all 7 mandis</h2>
     <p class="secsub">Average modal ₹/quintal by calendar month and week, dense window. <b>n</b> = number of observations behind every figure — judge thin figures accordingly. Months May–Dec rest on 2025 only; Jan–Apr pool 2025 + 2026.</p>
     <div class="grid2" id="windowGrid"></div>
     <h3 style="color:var(--green);margin:20px 0 4px">Mandi × month heatmap — average modal ₹/quintal (dense window)</h3>
@@ -210,20 +219,20 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
     <div class="a-controls"><label for="heatCrop">Crop</label><select id="heatCrop"></select></div>
     <div class="tblwrap"><table class="heat" id="heatTable"></table></div>
 
-    <h2 class="sec">(e) Mandi comparison — same crop, same day</h2>
+    <h2 class="sec" id="sec-spreads">(e) Mandi comparison — same crop, same day</h2>
     <p class="secsub">Average spread = best minus worst modal price across mandis reporting that day (days with ≥4 mandis, dense window). Best-paying mandi = share of comparable days it posted the highest modal.</p>
     <div class="tblwrap"><table id="spreadTable"></table></div>
 
-    <h2 class="sec">(f) MSP comparison — two separate stories, never blended</h2>
+    <h2 class="sec" id="sec-msp">(f) MSP comparison — two separate stories, never blended</h2>
     <p class="secsub">Left: dense-window (1 Jan 2025 – 20 Apr 2026) mean modal vs MSP 2025-26 and % of trading days at/above MSP. Right: the single latest price (with its date) vs the <b>2026-27 MSP</b> — the season it actually trades in. Wheat averaged above 2025-26 MSP in all 7 mandis (+7% to +12.5%); Soybean averaged −18% to −22% below it, yet latest Soybean prices sit well above the higher 2026-27 MSP (₹5,708). Onion and Garlic have no MSP.</p>
     <div class="tblwrap"><table id="mspTable"></table></div>
     <p class="note" style="margin-top:8px">MSP sources (PIB): dense window vs 2025-26 — Soybean ₹5,328 · Wheat ₹2,425 · Gram ₹5,650 · Maize ₹2,400. Latest prices vs 2026-27 — Soybean ₹5,708 (KMS) · Maize ₹2,410 (KMS) · Wheat ₹2,585 (RMS) · Gram ₹5,875 (RMS). Mandsaur Gram (38 trading days, Chana Kabuli) is very thin — excluded from headline claims.</p>
 
-    <h2 class="sec">(g) Do mandis move together? Correlation + forecast baseline</h2>
+    <h2 class="sec" id="sec-corr">(g) Do mandis move together? Correlation + forecast baseline</h2>
     <p class="secsub">Pearson correlation of daily modal prices for the same crop across mandi pairs (dense window, ≥100 common days). High r = mandis rise/fall together, so the gain from switching mandi is about price <i>level</i>, not timing. Forecast baseline: predicting tomorrow as the last-30-trading-day average, backtested one-step-ahead on each series' last 90 dense days (MAPE). It is a baseline to beat, not a prediction service — arrivals, weather and policy jumps are invisible to it, which is exactly why Garlic/Onion errors are huge.</p>
     <div class="tblwrap"><table id="corrTable"></table></div>
 
-    <h2 class="sec">(h) Net price after transport — which mandi actually pays you more?</h2>
+    <h2 class="sec" id="sec-transport">(h) Net price after transport — which mandi actually pays you more?</h2>
     <p class="secsub">The highest modal price is not the best deal if the mandi is far. Enter your quantity, distance to each mandi is yours to judge — here you enter one transport rate and compare net ₹/quintal = latest modal − transport cost per quintal. Rates vary by vehicle/route; use your real quote.</p>
     <div class="a-controls">
       <label for="tCrop">Crop</label><select id="tCrop"></select>
@@ -272,7 +281,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <li>Thin series are flagged, not hidden: Ujjain Maize (6 trading days), Khandwa Garlic (21), Mandsaur Gram (38).</li>
       <li>Two Ujjain Soybean rows publish min price ₹0; they are loaded as “min not reported”, modal series untouched.</li>
     </ul>
-    <p class="note">Full code, SQL, tests and provenance: <a href="https://github.com/tanmayanalyst/MandiSense" target="_blank" rel="noopener">github.com/tanmayanalyst/MandiSense</a></p>
+    <p class="note">Feedback / galti dikhe toh: <a href="https://github.com/tanmayanalyst/MandiSense/issues" target="_blank" rel="noopener">GitHub Issues</a> par batao. Full code, SQL, tests and provenance: <a href="https://github.com/tanmayanalyst/MandiSense" target="_blank" rel="noopener">github.com/tanmayanalyst/MandiSense</a></p>
   </section>
 
   <footer id="pageFooter"></footer>
@@ -363,6 +372,7 @@ function setMode(m){
     ? "मध्य प्रदेश की 7 मंडियों के असली भाव — सरल हिंदी में"
     : "Real mandi prices for Madhya Pradesh — 7 mandis, 6 crops, verified Agmarknet data";
   window.scrollTo({top:0});
+  if(typeof syncURL==="function") syncURL();
 }
 document.getElementById("btnKisan").addEventListener("click", function(){ setMode("kisan"); });
 document.getElementById("btnAnalyst").addEventListener("click", function(){ setMode("analyst"); });
@@ -474,6 +484,7 @@ function renderKisan(){
 
   html += '</div>';
   document.getElementById("kisanOut").innerHTML = html;
+  if(typeof syncURL==="function") syncURL();
 }
 
 
@@ -498,18 +509,28 @@ document.getElementById("nearBtn").addEventListener("click",function(){
 
 /* ================= ANALYST MODE ================= */
 /* (a) latest table */
+var latestSort = "mandi";
 function buildLatest(){
   var rows = "";
+  var q = (document.getElementById("latestSearch") ? document.getElementById("latestSearch").value : "").toLowerCase();
+  var shown = 0;
   DATA.commodities.forEach(function(c){
-    rows += '<tr class="grouprow"><td colspan="8">'+c+(MSP[c] ? ' · MSP '+inr(MSP[c]) : ' · no MSP')+'</td></tr>';
-    DATA.mandis.slice().sort().forEach(function(m){
+    var mandis = DATA.mandis.slice();
+    if(latestSort==="price") mandis.sort(function(a,b){return (DATA.latest[key(b,c)]||{}).modal-(DATA.latest[key(a,c)]||{}).modal;});
+    else if(latestSort==="change") mandis.sort(function(a,b){return ((DATA.latest[key(b,c)]||{}).change_pct||-999)-((DATA.latest[key(a,c)]||{}).change_pct||-999);});
+    else if(latestSort==="date") mandis.sort(function(a,b){return ((DATA.latest[key(b,c)]||{}).date||"").localeCompare((DATA.latest[key(a,c)]||{}).date||"");});
+    else mandis.sort();
+    var groupRows = "";
+    mandis.forEach(function(m){
+      if(q && (m+" "+c).toLowerCase().indexOf(q)===-1) return;
+      shown++;
       var L = DATA.latest[key(m,c)]; if(!L) return;
       var g = gapDays(L.date, L.prev_date);
       var cov = DATA.coverage[key(m,c)];
       var flag = "";
       if(cov && cov.thin) flag = ' <span class="chip">thin · '+cov.trading_days+' days</span>';
       if(L.date < "2026-11-01") flag += ' <span class="chip">stale</span>';
-      rows += '<tr>'
+      groupRows += '<tr>'
         + '<td data-l="Mandi"><b>'+m+'</b>'+flag+'</td>'
         + '<td data-l="Date">'+dEN(L.date)+'</td>'
         + '<td data-l="Modal" class="num"><b>'+inr(L.modal)+'</b></td>'
@@ -520,7 +541,9 @@ function buildLatest(){
         + '<td data-l="Trading days" class="num">'+L.trading_days+'</td>'
         + '</tr>';
     });
+    if(groupRows) rows += '<tr class="grouprow"><td colspan="8">'+c+(MSP[c] ? ' · MSP '+inr(MSP[c]) : ' · no MSP')+'</td></tr>' + groupRows;
   });
+  var emptyEl=document.getElementById("latestEmpty"); if(emptyEl) emptyEl.hidden = shown>0;
   document.getElementById("latestTable").innerHTML =
     '<thead><tr><th>Mandi</th><th>Latest date</th><th class="num">Modal ₹/q</th><th class="num">Min – Max</th><th>Previous reported</th><th class="num">Change</th><th>Variety</th><th class="num">Trading days</th></tr></thead><tbody>'+rows+'</tbody>';
 }
@@ -764,6 +787,49 @@ function buildTransport(){
   });
 }
 
+
+/* CSV downloads, search/sort wiring, URL state */
+function downloadCSV(name, rows){
+  var csv = rows.map(function(r){ return r.map(function(v){ v=String(v==null?"":v); return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v; }).join(","); }).join("\n");
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob(["\ufeff"+csv],{type:"text/csv;charset=utf-8"}));
+  a.download=name; document.body.appendChild(a); a.click(); a.remove();
+}
+function wireControls(){
+  var search=document.getElementById("latestSearch");
+  if(search && !search.dataset.wired){ search.dataset.wired=1; search.addEventListener("input",buildLatest); }
+  var sort=document.getElementById("latestSort");
+  if(sort && !sort.dataset.wired){ sort.dataset.wired=1; sort.addEventListener("change",function(){latestSort=sort.value;buildLatest();}); }
+  var b1=document.getElementById("csvLatest");
+  if(b1 && !b1.dataset.wired){ b1.dataset.wired=1; b1.addEventListener("click",function(){
+    var rows=[["mandi","crop","date","modal_rs_per_quintal","min","max","prev_modal","prev_date","change_pct","variety"]];
+    DATA.commodities.forEach(function(c){ DATA.mandis.forEach(function(m){ var L=DATA.latest[key(m,c)]; if(L) rows.push([m,c,L.date,L.modal,L.min,L.max,L.prev_modal,L.prev_date,L.change_pct,L.variety]); }); });
+    downloadCSV("mandisense-latest-prices.csv",rows);
+  }); }
+  var b2=document.getElementById("csvSeries");
+  if(b2 && !b2.dataset.wired){ b2.dataset.wired=1; b2.addEventListener("click",function(){
+    var rows=[["mandi","crop","date","modal_rs_per_quintal","ma7_trading_day","ma30_trading_day"]];
+    (DATA.series[key(aMandi,aCrop)]||[]).forEach(function(p){ rows.push([aMandi,aCrop,p.d,p.m,p.ma7,p.ma30]); });
+    downloadCSV("mandisense-"+aMandi+"-"+aCrop+"-series.csv",rows);
+  }); }
+}
+function syncURL(){
+  try{
+    var u=new URL(location.href);
+    u.searchParams.set("mode",mode); u.searchParams.set("mandi",kMandi); u.searchParams.set("crop",kCrop);
+    history.replaceState(null,"",u);
+  }catch(e){}
+}
+(function readURL(){
+  try{
+    var q=new URLSearchParams(location.search);
+    if(DATA.mandis.indexOf(q.get("mandi"))>-1) kMandi=q.get("mandi");
+    if(DATA.commodities.indexOf(q.get("crop"))>-1){ kCrop=q.get("crop"); aCrop=q.get("crop"); }
+    if(DATA.mandis.indexOf(q.get("mandi"))>-1) aMandi=q.get("mandi");
+    window.__urlMode=q.get("mode");
+  }catch(e){}
+})();
+
 /* headline KPIs + mandi x month heatmap */
 function buildKPIs(){
   var rows = Object.keys(DATA.latest).map(function(k){ var v=DATA.latest[k]; return {k:k,mandi:k.split("|")[0],crop:k.split("|")[1],date:v.date,modal:v.modal,chg:v.change_pct}; });
@@ -805,9 +871,9 @@ function buildHeatmap(){
 }
 
 /* ---------- init ---------- */
-buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport();
+buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls();
 renderKisan();
-setMode("kisan");
+setMode(window.__urlMode==="analyst" ? "analyst" : "kisan");
 
 /* ---------- live refresh: swap in the fresher dataset only if it loads and parses ---------- */
 (function(){
@@ -826,7 +892,7 @@ setMode("kisan");
         DATA = fresh;
         DATA_SOURCE = "live";
         refreshDerived();
-        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport();
+        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls();
         renderKisan();
         document.getElementById("pageFooter").textContent = (mode==="kisan") ? FOOT_HI : FOOT_EN;
       }catch(e){ DATA_SOURCE = "saved"; refreshDerived(); }
