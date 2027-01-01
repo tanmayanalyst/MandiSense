@@ -118,7 +118,16 @@ td{padding:8px 12px;border-bottom:1px solid var(--line);white-space:nowrap;verti
 tr:last-child td{border-bottom:0}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .grouprow td{background:var(--green-soft);font-weight:800;color:var(--green);font-size:13px}
+input{font-family:inherit;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-height:44px}
 @media(max-width:720px){
+  .toc{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:12px}
+  .toc a{flex:none}
+  .tblwrap:has(.heat){overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+  table.heat,table.heat thead,table.heat tbody{display:table;width:auto;min-width:640px}
+  table.heat thead{display:table-header-group}
+  table.heat tr{display:table-row;background:transparent;border:0;box-shadow:none;margin:0;padding:0}
+  table.heat td,table.heat th{display:table-cell;white-space:nowrap;padding:6px 8px}
+  table.heat td::before{content:""}
   .tblwrap{overflow-x:visible;border:0;background:transparent;box-shadow:none}
   table,thead,tbody,tr,td{display:block;width:100%}
   thead{display:none}
@@ -784,7 +793,7 @@ function buildCorr(){
   DATA.commodities.forEach(function(c){
     var r=DATA.correlations[c], f=(DATA.forecast_baseline||{})[c];
     if(!r) return;
-    rows+="<tr><td><b>"+c+"</b></td><td class='num'>"+r.avg_r+"</td><td class='num'>"+r.min_r+" to "+r.max_r+"</td><td>"+r.top_pair+"</td><td class='num'>"+r.pairs+"</td><td class='num'>"+(f?f.median_mape_pct+"%":"—")+"</td><td class='num'>"+(f?f.best_mape_pct+"–"+f.worst_mape_pct+"%":"—")+"</td></tr>";
+    rows+="<tr><td data-l='Crop'><b>"+c+"</b></td><td data-l='Avg r' class='num'>"+r.avg_r+"</td><td data-l='r range' class='num'>"+r.min_r+" to "+r.max_r+"</td><td data-l='Top pair'>"+r.top_pair+"</td><td data-l='Pairs' class='num'>"+r.pairs+"</td><td data-l='Forecast MAPE' class='num'>"+(f?f.median_mape_pct+"%":"—")+"</td><td data-l='MAPE range' class='num'>"+(f?f.best_mape_pct+"–"+f.worst_mape_pct+"%":"—")+"</td></tr>";
   });
   el.innerHTML="<thead><tr><th>Crop</th><th class='num'>Avg mandi-pair r</th><th class='num'>r range</th><th>Most correlated pair</th><th class='num'>Pairs</th><th class='num'>Forecast MAPE (median)</th><th class='num'>MAPE range</th></tr></thead><tbody>"+rows+"</tbody>";
 }
@@ -804,7 +813,7 @@ function buildTransport(){
   }).filter(Boolean).sort(function(a,b){return b.net-a.net;});
   var html="<thead><tr><th>Mandi</th><th>Price date</th><th class='num'>Latest modal</th><th class='num'>Distance km (edit)</th><th class='num'>Transport ₹/q</th><th class='num'>Net ₹/q</th><th class='num'>Net total</th></tr></thead><tbody>";
   rows.forEach(function(r,i){
-    html+="<tr"+(i===0?" style='font-weight:700'":"")+"><td><b>"+r.m+"</b>"+(i===0?" · best net":"")+"</td><td>"+dEN(r.date)+"</td><td class='num'>"+inr(r.modal)+"</td><td class='num'><input type='number' min='0' value='"+r.dist+"' data-mandi='"+r.m+"' class='tDist' style='width:70px'></td><td class='num'>"+inr(r.cost)+"</td><td class='num'>"+inr(r.net)+"</td><td class='num'>"+inr(r.total)+"</td></tr>";
+    html+="<tr"+(i===0?" style='font-weight:700'":"")+"><td data-l='Mandi'><b>"+r.m+"</b>"+(i===0?" · best net":"")+"</td><td data-l='Price date'>"+dEN(r.date)+"</td><td data-l='Latest modal' class='num'>"+inr(r.modal)+"</td><td data-l='Distance km' class='num'><input type='number' min='0' value='"+r.dist+"' data-mandi='"+r.m+"' class='tDist' style='width:80px' aria-label='Distance km to "+r.m+"'></td><td data-l='Transport ₹/q' class='num'>"+inr(r.cost)+"</td><td data-l='Net ₹/q' class='num'>"+inr(r.net)+"</td><td data-l='Net total' class='num'>"+inr(r.total)+"</td></tr>";
   });
   document.getElementById("transportTable").innerHTML=html+"</tbody>";
   Array.prototype.forEach.call(document.querySelectorAll(".tDist"),function(inp){
