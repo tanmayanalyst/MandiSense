@@ -176,8 +176,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
     <p class="secsub">Each row carries its own exact date. Rows without a recent live-tail report keep their last reported date — they are <b>not</b> current. “Change” is always vs the previous <i>reported</i> price, whose date is shown; gaps over 14 days are flagged.</p>
     <div class="tblwrap"><table id="latestTable"></table></div>
 
-    <h2 class="sec">(b) Price trend — modal price with 7-day &amp; 30-day moving averages</h2>
-    <p class="secsub">Weekly-sampled dense-window series, 1 Jan 2025 – 20 Apr 2026. Amber dots after the gap are the sparse live tail (Sep–Dec 2026) — plotted separately, never blended into the averages.</p>
+    <h2 class="sec">(b) Price trend — modal price with 7 &amp; 30 trading-day moving averages</h2>
+    <p class="secsub">Moving averages are computed on the <b>daily</b> series (last 7 / 30 trading sessions, in SQL); the chart then plots one point per week so it stays readable — the averages themselves are not weekly. Dense window 1 Jan 2025 – 20 Apr 2026. The shaded band is the May–Sep 2026 gap with no data; amber dots after it are the sparse live tail, plotted separately, never blended into the averages.</p>
     <div class="a-controls">
       <label for="aMandi">Mandi</label><select id="aMandi"></select>
       <label for="aCrop">Crop</label><select id="aCrop"></select>
@@ -186,8 +186,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
       <div id="chart"></div>
       <div class="legend">
         <span><i style="background:#3D4451"></i>Modal price</span>
-        <span><i style="background:#D9A441"></i>7-day moving average</span>
-        <span><i style="background:#9AA3AF"></i>30-day moving average</span>
+        <span><i style="background:#D9A441"></i>7 trading-day MA</span>
+        <span><i style="background:#9AA3AF"></i>30 trading-day MA</span>
         <span><span class="dot"></span>Live tail (sparse, Sep–Dec 2026)</span>
       </div>
       <div id="chartNote"></div>
@@ -526,6 +526,13 @@ function renderChart(){
   if(tail.length && dx < W-PR-40){
     svg += '<line x1="'+dx+'" y1="'+PT+'" x2="'+dx+'" y2="'+(PT+ih)+'" stroke="var(--amber)" stroke-width="1.5" stroke-dasharray="5 4"/>'
       + '<text x="'+(dx+5)+'" y="'+(PT+ih-6)+'" font-size="11" fill="var(--ink-soft)">history ends 20 Apr 2026 → sparse live tail</text>';
+  }
+  /* shaded no-data gap: dense end -> first live-tail point (or 24 Sep 2026) */
+  var gapEnd = tail.length ? tail[0].d : "2026-09-24";
+  var gx1 = X("2026-04-20"), gx2 = X(gapEnd);
+  if(gx2 > gx1 + 8){
+    svg += '<rect x="'+gx1+'" y="'+PT+'" width="'+(gx2-gx1)+'" height="'+ih+'" fill="#D9A441" opacity="0.13"/>'
+      + '<text x="'+((gx1+gx2)/2)+'" y="'+(PT+14)+'" text-anchor="middle" font-size="11" font-weight="700" fill="var(--ink-soft)">no data</text>';
   }
   svg += '<path d="'+path("ma30")+'" fill="none" stroke="#9AA3AF" stroke-width="2"/>';
   svg += '<path d="'+path("ma7")+'" fill="none" stroke="#D9A441" stroke-width="2"/>';
