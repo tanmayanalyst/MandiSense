@@ -1,0 +1,95 @@
+commodity,market_a,market_b,n_days,pearson_r
+Garlic,Mandsaur,Ratlam,203,0.819
+Garlic,Ratlam,Ujjain,194,0.815
+Garlic,Mandsaur,Ujjain,192,0.799
+Garlic,Indore,Ujjain,210,0.761
+Garlic,Bhopal,Mandsaur,213,0.758
+Garlic,Indore,Mandsaur,223,0.737
+Garlic,Indore,Ratlam,217,0.731
+Garlic,Bhopal,Ratlam,203,0.72
+Garlic,Bhopal,Ujjain,202,0.72
+Garlic,Bhopal,Indore,232,0.679
+Garlic,Dewas,Ratlam,116,0.286
+Garlic,Dewas,Mandsaur,122,0.263
+Garlic,Dewas,Indore,144,0.228
+Garlic,Bhopal,Dewas,125,0.217
+Garlic,Dewas,Ujjain,109,0.101
+"Gram (Chana)",Khandwa,Ratlam,187,0.357
+"Gram (Chana)",Bhopal,Khandwa,197,0.259
+"Gram (Chana)",Indore,Khandwa,222,0.172
+"Gram (Chana)",Bhopal,Ratlam,180,0.147
+"Gram (Chana)",Bhopal,Indore,211,0.117
+"Gram (Chana)",Dewas,Ujjain,169,0.103
+"Gram (Chana)",Indore,Ratlam,195,0.07
+"Gram (Chana)",Khandwa,Ujjain,175,0.05
+"Gram (Chana)",Dewas,Khandwa,194,0.039
+"Gram (Chana)",Dewas,Indore,206,0.029
+"Gram (Chana)",Dewas,Ratlam,181,0.015
+"Gram (Chana)",Ratlam,Ujjain,160,0.012
+"Gram (Chana)",Indore,Ujjain,182,0.007
+"Gram (Chana)",Bhopal,Dewas,186,-0.018
+"Gram (Chana)",Bhopal,Ujjain,167,-0.098
+Maize,Dewas,Khandwa,117,0.516
+Maize,Indore,Khandwa,107,0.475
+Onion,Bhopal,Indore,189,0.798
+Onion,Indore,Ujjain,218,0.785
+Onion,Bhopal,Ujjain,176,0.776
+Onion,Bhopal,Ratlam,166,0.748
+Onion,Mandsaur,Ujjain,180,0.739
+Onion,Indore,Mandsaur,185,0.726
+Onion,Bhopal,Mandsaur,154,0.712
+Onion,Ratlam,Ujjain,191,0.707
+Onion,Bhopal,Khandwa,190,0.65
+Onion,Indore,Ratlam,193,0.642
+Onion,Indore,Khandwa,219,0.631
+Onion,Khandwa,Ujjain,201,0.624
+Onion,Mandsaur,Ratlam,179,0.621
+Onion,Khandwa,Mandsaur,177,0.542
+Onion,Khandwa,Ratlam,190,0.507
+Onion,Dewas,Ratlam,114,0.174
+Onion,Bhopal,Dewas,133,0.036
+Onion,Dewas,Khandwa,140,0.026
+Onion,Dewas,Ujjain,120,0.015
+Onion,Dewas,Indore,124,0.01
+Soybean,Mandsaur,Ratlam,150,0.821
+Soybean,Khandwa,Ratlam,208,0.818
+Soybean,Dewas,Ratlam,204,0.794
+Soybean,Khandwa,Mandsaur,153,0.794
+Soybean,Dewas,Mandsaur,145,0.783
+Soybean,Dewas,Khandwa,209,0.774
+Soybean,Khandwa,Ujjain,213,0.759
+Soybean,Mandsaur,Ujjain,150,0.759
+Soybean,Dewas,Ujjain,213,0.751
+Soybean,Indore,Mandsaur,145,0.729
+Soybean,Ratlam,Ujjain,205,0.725
+Soybean,Bhopal,Dewas,197,0.718
+Soybean,Bhopal,Ratlam,198,0.717
+Soybean,Bhopal,Khandwa,202,0.694
+Soybean,Bhopal,Mandsaur,141,0.679
+Soybean,Bhopal,Ujjain,199,0.672
+Soybean,Indore,Ujjain,215,0.619
+Soybean,Indore,Ratlam,211,0.598
+Soybean,Bhopal,Indore,200,0.58
+Soybean,Dewas,Indore,226,0.58
+Soybean,Indore,Khandwa,212,0.574
+Wheat,Khandwa,Mandsaur,120,0.897
+Wheat,Dewas,Khandwa,242,0.882
+Wheat,Dewas,Mandsaur,122,0.876
+Wheat,Indore,Khandwa,222,0.872
+Wheat,Bhopal,Mandsaur,121,0.87
+Wheat,Indore,Mandsaur,121,0.869
+Wheat,Bhopal,Khandwa,218,0.858
+Wheat,Mandsaur,Ratlam,119,0.845
+Wheat,Dewas,Indore,240,0.832
+Wheat,Bhopal,Indore,224,0.82
+Wheat,Mandsaur,Ujjain,115,0.817
+Wheat,Bhopal,Dewas,228,0.811
+Wheat,Khandwa,Ratlam,227,0.799
+Wheat,Indore,Ujjain,225,0.771
+Wheat,Khandwa,Ujjain,224,0.754
+Wheat,Dewas,Ujjain,237,0.753
+Wheat,Indore,Ratlam,238,0.75
+Wheat,Dewas,Ratlam,251,0.745
+Wheat,Bhopal,Ratlam,228,0.743
+Wheat,Bhopal,Ujjain,214,0.722
+Wheat,Ratlam,Ujjain,232,0.719

@@ -1,0 +1,37 @@
+market,commodity,scored_days,mae_rs,mape_pct,mean_modal
+Dewas,Wheat,90,86.0,3.5,2515.0
+Indore,Wheat,90,92.0,3.7,2588.0
+Khandwa,Wheat,90,91.0,3.7,2604.0
+Bhopal,Wheat,90,100.0,4.0,2599.0
+Mandsaur,Wheat,90,105.0,4.1,2573.0
+Khandwa,"Gram (Chana)",90,280.0,5.5,5247.0
+Ratlam,Wheat,90,153.0,6.0,2665.0
+Ujjain,Wheat,90,148.0,6.1,2534.0
+Ujjain,"Gram (Chana)",90,378.0,7.1,5534.0
+Dewas,"Gram (Chana)",90,420.0,7.2,5765.0
+Mandsaur,Soybean,90,369.0,8.2,4474.0
+Dewas,Onion,90,64.0,8.9,760.0
+Dewas,Soybean,90,405.0,8.9,4558.0
+Bhopal,Soybean,90,465.0,9.5,4688.0
+Ratlam,"Gram (Chana)",90,573.0,9.6,5724.0
+Ratlam,Soybean,90,419.0,9.6,4530.0
+Indore,"Gram (Chana)",90,592.0,10.2,5665.0
+Ujjain,Soybean,90,450.0,10.3,4556.0
+Khandwa,Maize,90,165.0,11.1,1666.0
+Bhopal,"Gram (Chana)",90,741.0,11.5,5834.0
+Indore,Maize,90,201.0,11.7,1965.0
+Dewas,Maize,90,229.0,12.5,2025.0
+Indore,Soybean,90,547.0,12.5,4465.0
+Khandwa,Soybean,90,543.0,12.8,4380.0
+Dewas,Garlic,90,435.0,14.1,3524.0
+Khandwa,Onion,90,121.0,19.1,674.0
+Bhopal,Onion,90,187.0,21.8,953.0
+Indore,Onion,90,317.0,27.8,1140.0
+Ujjain,Garlic,90,731.0,28.3,2597.0
+Mandsaur,Garlic,90,1780.0,41.3,4556.0
+Bhopal,Garlic,90,1419.0,42.4,3707.0
+Indore,Garlic,90,1211.0,44.9,3149.0
+Ratlam,Garlic,90,2125.0,47.5,4716.0
+Ratlam,Onion,90,303.0,66.2,964.0
+Ujjain,Onion,90,341.0,68.4,796.0
+Mandsaur,Onion,90,336.0,98.5,733.0

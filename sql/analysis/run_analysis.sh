@@ -33,6 +33,8 @@ run 04c_mandi_best_counts.sql      mandi_best_counts.csv
 run 04d_latest_prices.sql          latest_prices.csv
 run 06_msp_comparison.sql          msp_comparison.csv
 run 07_series_coverage.sql         series_coverage.csv
+run 08_mandi_correlation.sql       mandi_correlation.csv
+run 09_forecast_baseline.sql       forecast_baseline.csv
 
 sqlite3 -header -csv "$DB" "SELECT crop, season, msp_inr_per_quintal, source_url, source_note FROM msp_reference ORDER BY season, crop;" > "$OUT/msp_reference.csv"
 echo "msp_reference.csv: $(( $(wc -l < "$OUT/msp_reference.csv") - 1 )) data rows"

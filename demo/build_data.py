@@ -200,6 +200,25 @@ msp_comp = [{
     "flag": r["coverage_flag"],
 } for r in read_csv("msp_comparison.csv")]
 
+# ---- correlation + forecast baseline ----
+import statistics as _st
+_corr = {}
+for r in read_csv("mandi_correlation.csv"):
+    _corr.setdefault(r["commodity"], []).append(r)
+correlations = {}
+for crop, rows in _corr.items():
+    rs = [float(r["pearson_r"]) for r in rows]
+    top = max(rows, key=lambda r: float(r["pearson_r"]))
+    correlations[crop] = {"pairs": len(rows), "avg_r": round(sum(rs)/len(rs), 3),
+                          "min_r": round(min(rs), 3), "max_r": round(max(rs), 3),
+                          "top_pair": f"{top['market_a']}–{top['market_b']}"}
+_fc = {}
+for r in read_csv("forecast_baseline.csv"):
+    _fc.setdefault(r["commodity"], []).append(float(r["mape_pct"]))
+forecast = {crop: {"series": len(v), "median_mape_pct": round(_st.median(v), 1),
+                   "best_mape_pct": round(min(v), 1), "worst_mape_pct": round(max(v), 1)}
+            for crop, v in _fc.items()}
+
 # ---- month names for best-window display ----
 MONTHS = ["", "जनवरी", "फ़रवरी", "मार्च", "अप्रैल", "मई", "जून",
           "जुलाई", "अगस्त", "सितंबर", "अक्टूबर", "नवंबर", "दिसंबर"]
@@ -234,6 +253,8 @@ data = {
     "volatility": vol_out,
     "spreads": spreads,
     "best_counts": best_counts,
+    "correlations": correlations,
+    "forecast_baseline": forecast,
     "msp_reference": msp_ref,
     "msp_reference_dense": msp_ref_dense,
     "msp_comparison": msp_comp,
