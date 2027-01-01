@@ -144,6 +144,11 @@ def top_n(rows, group_key, sort_key, n=3):
     return out
 
 best_monthly = top_n(read_csv("best_window_monthly.csv"), "commodity", "avg_modal")
+# mandi x month heatmap (dense window, avg modal + n per cell)
+heatmap = {}
+for r in read_csv("best_window_by_mandi_monthly.csv"):
+    heatmap.setdefault(r["commodity"], {}).setdefault(r["market"], {})[r["month_no"]] = {
+        "avg": float(r["avg_modal"]), "n": int(r["n_obs"])}
 best_weekly = top_n(read_csv("best_window_weekly.csv"), "commodity", "avg_modal")
 
 # ---- volatility ----
@@ -224,6 +229,7 @@ data = {
     "live_tail": live_tail_out,
     "latest": latest,
     "best_monthly": best_monthly,
+    "heatmap": heatmap,
     "best_weekly": best_weekly,
     "volatility": vol_out,
     "spreads": spreads,
