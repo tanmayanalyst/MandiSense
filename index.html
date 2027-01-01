@@ -206,6 +206,23 @@ button{transition:background .18s cubic-bezier(.22,1,.36,1)}
 button:active{transform:translateY(1px)}
 ::-webkit-scrollbar{width:10px;height:10px}
 ::-webkit-scrollbar-thumb{background:var(--green-2);border-radius:6px;border:2px solid var(--bg)}
+
+/* hero live board + ticker */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:start;padding:28px 0 8px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:20px}}
+.hero h2{font-family:"Fraunces","Noto Serif Devanagari",Georgia,serif;font-size:clamp(40px,6.4vw,76px);line-height:1.04;font-weight:700;margin:0;color:var(--ink)}
+.hero .sub{font-size:17px;color:var(--ink-soft);max-width:560px;margin:16px 0 0}
+.board{background:#232B36;color:#F6F1E7;border-radius:10px;padding:18px 20px}
+.board .bh{display:flex;justify-content:space-between;font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#E9A23B;border-bottom:1px solid rgba(246,241,231,.25);padding-bottom:10px;margin-bottom:6px}
+.board .brow{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid rgba(246,241,231,.14);font-size:15px}
+.board .brow:last-child{border-bottom:0}
+.board .bp{font-family:"IBM Plex Mono",monospace;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.board .bd{font-size:12px;opacity:.75}
+.ticker{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:18px 0 4px;padding:9px 0;white-space:nowrap}
+.ticker .track{display:inline-block;animation:tick 55s linear infinite;font-family:"IBM Plex Mono","Noto Sans Devanagari",monospace;font-size:13.5px}
+.ticker:hover .track{animation-play-state:paused}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.ticker .track{animation:none}}
 </style>
 </head>
 <body>
@@ -224,6 +241,15 @@ button:active{transform:translateY(1px)}
     </div>
     <div class="topnote">Real Agmarknet prices · 7 mandis · 6 crops · ₹ per quintal (100 kg). Modal price = most common traded price.</div>
   </div>
+
+  <section class="hero" aria-label="MandiSense introduction">
+    <div>
+      <h2>मध्य प्रदेश की 7 मंडियों के असली भाव।</h2>
+      <p class="sub">सरकारी Agmarknet के असली भाव — किसान के लिए सरल हिंदी में, विश्लेषक के लिए पूरा विश्लेषण। कोई भाव बनाया नहीं गया है।</p>
+    </div>
+    <div class="board" id="liveBoard" aria-label="Live mandi board"></div>
+  </section>
+  <div class="ticker" aria-hidden="true"><div class="track" id="tickerTrack"></div></div>
 
   <div class="modebar">
     <div class="toggle" role="tablist" aria-label="Mode">
@@ -906,6 +932,26 @@ function syncURL(){
   }catch(e){}
 })();
 
+
+/* hero live board + ticker (real latest data) */
+function buildBoard(){
+  var picks=[["Indore","Soybean"],["Ujjain","Wheat"],["Mandsaur","Garlic"],["Bhopal","Onion"],["Dewas","Gram (Chana)"],["Khandwa","Maize"]];
+  var html='<div class="bh"><span>Live Board · ताज़ा भाव</span><span>'+dEN(DATA.meta.latest_data_date)+'</span></div>';
+  picks.forEach(function(p){
+    var L=DATA.latest[key(p[0],p[1])]; if(!L) return;
+    html+='<div class="brow"><span>'+HI_C[p[1]]+' <span class="bd">'+HI_M[p[0]]+' · '+dHI(L.date)+'</span></span><span class="bp">'+inr(L.modal)+' '+(L.change_pct>0?'▲':(L.change_pct<0?'▼':'●'))+' '+pct(L.change_pct)+'</span></div>';
+  });
+  document.getElementById("liveBoard").innerHTML=html;
+  var items=[];
+  DATA.commodities.forEach(function(c){
+    var best=null;
+    DATA.mandis.forEach(function(m){ var L=DATA.latest[key(m,c)]; if(L && L.date===DATA.meta.latest_data_date && (!best||L.modal>best.modal)) best={m:m,modal:L.modal,chg:L.change_pct}; });
+    if(best) items.push(HI_C[c]+" "+HI_M[best.m]+" "+inr(best.modal)+" "+(best.chg>0?"▲":(best.chg<0?"▼":"●"))+" "+pct(best.chg));
+  });
+  var line=items.join(" &nbsp;·&nbsp; ")+" &nbsp;·&nbsp; ";
+  document.getElementById("tickerTrack").innerHTML=line+line;
+}
+
 /* headline KPIs + mandi x month heatmap */
 function buildKPIs(){
   var rows = Object.keys(DATA.latest).map(function(k){ var v=DATA.latest[k]; return {k:k,mandi:k.split("|")[0],crop:k.split("|")[1],date:v.date,modal:v.modal,chg:v.change_pct}; });
@@ -947,7 +993,7 @@ function buildHeatmap(){
 }
 
 /* ---------- init ---------- */
-buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls();
+buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls(); buildBoard();
 renderKisan();
 setMode(window.__urlMode==="analyst" ? "analyst" : "kisan");
 
@@ -968,7 +1014,7 @@ setMode(window.__urlMode==="analyst" ? "analyst" : "kisan");
         DATA = fresh;
         DATA_SOURCE = "live";
         refreshDerived();
-        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls();
+        buildLatest(); buildAnalystSelectors(); renderChart(); buildVol(); buildWindows(); buildSpreads(); buildMSP(); buildKPIs(); buildHeatmap(); buildCorr(); buildTransport(); wireControls(); buildBoard();
         renderKisan();
         document.getElementById("pageFooter").textContent = (mode==="kisan") ? FOOT_HI : FOOT_EN;
       }catch(e){ DATA_SOURCE = "saved"; refreshDerived(); }
