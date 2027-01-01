@@ -21,7 +21,7 @@
 <meta name="twitter:description" content="Real MP mandi prices — Hindi Kisan Mode + Analyst Mode, MSP comparison, best-selling windows." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=IBM+Plex+Mono:wght@500;600&family=Instrument+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet" />
 <style>
 :root{
   --green:#3D4451; --green-2:#5B6472; --green-soft:#ECEEF0;
@@ -164,6 +164,48 @@ input{font-family:inherit;font-size:16px;padding:10px 12px;border:1.5px solid va
 .about .links a:hover{text-decoration:underline}
 @media(max-width:480px){.about-row{flex-direction:column}.about img{width:72px;height:72px}}
 .hidden{display:none!important}
+
+/* ===== Design: Kagaz, Syahi aur Haldi (neutral editorial) ===== */
+:root{
+  --green:#2B3440; --green-2:#4A5568; --green-soft:#EFE7D8;
+  --amber:#C97B12; --amber-soft:#F7ECD2;
+  --bg:#F6F1E7; --surface:#FCF8EF; --surface-2:#EFE7D8;
+  --ink:#1E2732; --ink-soft:#55606C; --line:rgba(30,39,50,.14);
+  --up:#3E6B4F; --down:#B3352B; --warn-bg:#FDF3E0; --warn-ink:#7A4A08; --warn-line:#E3C98F;
+  --shadow:none;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --green:#E8E0CF; --green-2:#B9C0C9; --green-soft:#232A33;
+    --amber:#E9A23B; --amber-soft:#3A2F16;
+    --bg:#12161C; --surface:#1A2029; --surface-2:#232A33;
+    --ink:#EDE6D6; --ink-soft:#A9B0BA; --line:rgba(237,230,214,.16);
+    --up:#8FAE97; --down:#F08A7D; --warn-bg:#33270F; --warn-ink:#EBCB8B; --warn-line:#5C4A1E;
+  }
+}
+body{font-family:"Instrument Sans","Noto Sans Devanagari",system-ui,sans-serif;font-size:16.5px;line-height:1.6}
+.wrap{max-width:1280px;padding:0 24px 48px}
+@media(max-width:640px){.wrap{padding:0 16px 40px}}
+.brand h1,h2.sec,.k-label,.k-card h3,.about h2,.method h3{font-family:"Fraunces","Noto Serif Devanagari",Georgia,serif}
+.brand h1{font-size:34px;font-weight:700;letter-spacing:0}
+h2.sec{font-size:clamp(26px,3.4vw,38px);font-weight:700;line-height:1.08;margin:56px 0 6px;padding-top:20px;border-top:1px solid var(--line)}
+p.secsub{font-size:15px;max-width:820px}
+.card,.kpi,.tblwrap,.chartbox,.about{border-radius:10px;box-shadow:none}
+.toggle,.toggle button,.pills button,.toc a,.chip{border-radius:6px}
+.toggle button.on,.pills button.on{background:#2B3440;border-color:#2B3440;color:#F6F1E7}
+.brand .mark{background:#2B3440;border-radius:6px}
+.k-hero{background:#232B36;color:#F6F1E7;border-radius:10px;box-shadow:none}
+.k-hero .price,.kpi .v,.k-card .big{font-family:"IBM Plex Mono","Noto Sans Devanagari",monospace;font-variant-numeric:tabular-nums}
+td,th,.volrow,.heat td{font-variant-numeric:tabular-nums}
+td.num,th.num,.kpi .v{font-family:"IBM Plex Mono",monospace}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+tr:hover td{background:var(--surface-2)}
+::selection{background:#2B3440;color:#F6F1E7}
+a{text-underline-offset:3px}
+button{transition:background .18s cubic-bezier(.22,1,.36,1)}
+button:active{transform:translateY(1px)}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:var(--green-2);border-radius:6px;border:2px solid var(--bg)}
 </style>
 </head>
 <body>
